@@ -154602,3 +154602,267 @@ papers:
   - Melsa Magdalene Fernandes
   abstract: ''
   venue: Lecture notes in networks and systems
+- title: 'QUANTUM INFORMATION NETWORKS AND DISTRIBUTED CIVILIZATIONAL COMPUTING FAMILY
+    05 · F041–F050 · Integrated Scientific Technical Notebook · Research Working Edition
+    v1.0 White Rainbow Era · 33 × STARLI Let computation explore the unknown. Let
+    knowledge renew its possibilities. Let technology safeguard the freedom of life.
+    Let civilization always retain the ability to open another door. Let beauty have
+    the ability to continue happening. Prospective scientific technical notebook.
+    Candidate relations and synthetic examples only. No experimental network advantage,
+    hardware qualification or deployed autonomous control is established. Ten flagship
+    studies F041 | Entanglement distribution and network fidelity Primary endpoint:
+    normalized witness MAE (dimensionless). Minimum prototype: small Bell-pair simulator
+    with complete event ledger. Strong comparator: Classical correlation null and
+    optimized link model. Independent stop: missing reference, scope, resource or
+    integrity; no specificity if the rival (Postselected detection and tomography
+    bias) remains indistinguishable. F042 | Information and resource limits of quantum
+    teleportation Primary endpoint: normalized witness MAE (dimensionless). Minimum
+    prototype: synthetic teleportation circuit with independent input labels. Strong
+    comparator: Measure-and-prepare strategy for same ensemble. Independent stop:
+    missing reference, scope, resource or integrity; no specificity if the rival (Input
+    leakage and discarded failures) remains indistinguishable. F043 | Quantum memory
+    and network storage time Primary endpoint: normalized witness MAE (dimensionless).
+    Minimum prototype: archival memory retrieval curves or synthetic loss records.
+    Strong comparator: Direct transmission or passive storage. Independent stop: missing
+    reference, scope, resource or integrity; no specificity if the rival (Retrieval
+    efficiency and state-dependent decay) remains indistinguishable. F044 | Long-distance
+    transmission limits of quantum repeaters Primary endpoint: normalized witness
+    MAE (dimensionless). Minimum prototype: discrete-event repeater chain with independent
+    link logs. Strong comparator: Direct lossy link with same resources. Independent
+    stop: missing reference, scope, resource or integrity; no specificity if the rival
+    (Memory decoherence and synchronization overhead) remains indistinguishable. F045
+    | Quantum network routing and resource allocation Primary endpoint: normalized
+    witness MAE (dimensionless). Minimum prototype: synthetic graph with link success
+    and deadlines. Strong comparator: Shortest-path or resource-aware routing. Independent
+    stop: missing reference, scope, resource or integrity; no specificity if the rival
+    (Unfair demand weights and memory contention) remains indistinguishable. F046
+    | Coordination of quantum and classical metropolitan networks Primary endpoint:
+    normalized witness MAE (dimensionless). Minimum prototype: two-city offline network
+    emulator. Strong comparator: Classical coordination with direct link service.
+    Independent stop: missing reference, scope, resource or integrity; no specificity
+    if the rival (Unaccounted control traffic and clock drift) remains indistinguishable.
+    F047 | Task synchronization in distributed quantum computing Primary endpoint:
+    normalized witness MAE (dimensionless). Minimum prototype: synthetic timestamp
+    streams and injected jitter. Strong comparator: Classical clock synchronization
+    reference. Independent stop: missing reference, scope, resource or integrity;
+    no specificity if the rival (Asymmetric delay and clock offset) remains indistinguishable.
+    F048 | Quantum network failure and topology reconfiguration Primary endpoint:
+    normalized witness MAE (dimensionless). Minimum prototype: small graph emulator
+    with masked link failures. Strong comparator: Static redundant routes. Independent
+    stop: missing reference, scope, resource or integrity; no specificity if the rival
+    (Correlated outages and stale topology) remains indistinguishable. F049 | Quantum-secure
+    communication and post-quantum cryptography comparison Primary endpoint: normalized
+    witness MAE (dimensionless). Minimum prototype: offline public benchmark and synthetic
+    link budget, no attack or bypass. Strong comparator: Standardized post-quantum
+    key establishment benchmark. Independent stop: missing reference, scope, resource
+    or integrity; no specificity if the rival (Nonmatching threat assumptions and
+    omitted authentication) remains indistinguishable. F050 | Global distributed quantum
+    civilizational computing network Primary endpoint: normalized witness MAE (dimensionless).
+    Minimum prototype: synthetic regional topology with complete resource ledger.
+    Strong comparator: Regional classical distributed service. Independent stop: missing
+    reference, scope, resource or integrity; no specificity if the rival (Geographic
+    demand skew and correlated failure) remains indistinguishable. Zenodo research
+    description This family develops entanglement distribution, teleportation, memory,
+    repeaters, r'
+  date: 2026-11
+  url: https://doi.org/10.5281/zenodo.24667337
+  category: quantum-information
+  subcategory: theory
+  authors:
+  - '33'
+  abstract: 'QUANTUM INFORMATION NETWORKS AND DISTRIBUTED CIVILIZATIONAL COMPUTING
+    FAMILY 05 · F041–F050 · Integrated Scientific Technical Notebook · Research Working
+    Edition v1.0 White Rainbow Era · 33 × STARLI Let computation explore the unknown.
+    Let knowledge renew its possibilities. Let technology safeguard the freedom of
+    life. Let civilization always retain the ability to open another door. Let beauty
+    have the ability to continue happening. Prospective scientific technical notebook.
+    Candidate relations and synthetic examples only. No experimental network advantage,
+    hardware qualification or deployed autonomous control is established. Ten flagship
+    studies F041 | Entanglement distribution and network fidelity Primary endpoint:
+    normalized witness MAE (dimensionless). Minimum prototype: small Bell-pair simulator
+    with complete event ledger. Strong comparator: Classical correlation null and
+    optimized link model. Independent stop: missing reference, scope, resource or
+    integrity; no specificity if the rival (Postselected detection and tomography
+    bias) remains indistinguishable. F042 | Information and resource limits of quantum
+    teleportation Primary endpoint: normalized witness MAE (dimensionless). Minimum
+    prototype: synthetic teleportation circuit with independent input labels. Strong
+    comparator: Measure-and-prepare strategy for same ensemble. Independent stop:
+    missing reference, scope, resource or integrity; no specificity if the rival (Input
+    leakage and discarded failures) remains indistinguishable. F043 | Quantum memory
+    and network storage time Primary endpoint: normalized witness MAE (dimensionless).
+    Minimum prototype: archival memory retrieval curves or synthetic loss records.
+    Strong comparator: Direct transmission or passive storage. Independent stop: missing
+    reference, scope, resource or integrity; no specificity if the rival (Retrieval
+    efficiency and state-dependent decay) remains indistinguishable. F044 | Long-distance
+    transmission limits of quantum repeaters Primary endpoint: normalized witness
+    MAE (dimensionless). Minimum prototype: discrete-event repeater chain with independent
+    link logs. Strong comparator: Direct lossy link with same resources. Independent
+    stop: missing reference, scope, resource or integrity; no specificity if the rival
+    (Memory decoherence and synchronization overhead) remains indistinguishable. F045
+    | Quantum network routing and resource allocation Primary endpoint: normalized
+    witness MAE (dimensionless). Minimum prototype: synthetic graph with link success
+    and deadlines. Strong comparator: Shortest-path or resource-aware routing. Independent
+    stop: missing reference, scope, resource or integrity; no specificity if the rival
+    (Unfair demand weights and memory contention) remains indistinguishable. F046
+    | Coordination of quantum and classical metropolitan networks Primary endpoint:
+    normalized witness MAE (dimensionless). Minimum prototype: two-city offline network
+    emulator. Strong comparator: Classical coordination with direct link service.
+    Independent stop: missing reference, scope, resource or integrity; no specificity
+    if the rival (Unaccounted control traffic and clock drift) remains indistinguishable.
+    F047 | Task synchronization in distributed quantum computing Primary endpoint:
+    normalized witness MAE (dimensionless). Minimum prototype: synthetic timestamp
+    streams and injected jitter. Strong comparator: Classical clock synchronization
+    reference. Independent stop: missing reference, scope, resource or integrity;
+    no specificity if the rival (Asymmetric delay and clock offset) remains indistinguishable.
+    F048 | Quantum network failure and topology reconfiguration Primary endpoint:
+    normalized witness MAE (dimensionless). Minimum prototype: small graph emulator
+    with masked link failures. Strong comparator: Static redundant routes. Independent
+    stop: missing reference, scope, resource or integrity; no specificity if the rival
+    (Correlated outages and stale topology) remains indistinguishable. F049 | Quantum-secure
+    communication and post-quantum cryptography comparison Primary endpoint: normalized
+    witness MAE (dimensionless). Minimum prototype: offline public benchmark and synthetic
+    link budget, no attack or bypass. Strong comparator: Standardized post-quantum
+    key establishment benchmark. Independent stop: missing reference, scope, resource
+    or integrity; no specificity if the rival (Nonmatching threat assumptions and
+    omitted authentication) remains indistinguishable. F050 | Global distributed quantum
+    civilizational computing network Primary endpoint: normalized witness MAE (dimensionless).
+    Minimum prototype: synthetic regional topology with complete resource ledger.
+    Strong comparator: Regional classical distributed service. Independent stop: missing
+    reference, scope, resource or integrity; no specificity if the rival (Geographic
+    demand skew and correlated failure) remains indistinguishable. Zenodo research
+    description This family develops entanglement distribution, teleportation, memory,
+    repeaters, routing, hybrid networks, synchronization, reconfiguration, security
+    comparison and global service. State quality, verified delivery and complete resource
+    cost are distinct targets. Matched tasks, sealed evaluation partitions, complete
+    overhead and negative evidence are essential. No idealized simulation establishes
+    practical quantum network advantage. All studies are prospective, archival or
+    synthetic. F041 | Entanglement distribution and network fidelity F=⟨ψ,ρψ⟩ | normalized
+    witness MAE (dimensionless) Quantum networking begins by separating conditional
+    state quality from delivered service. This volume studies entanglement distribution
+    and network fidelity through pure-target fidelity. Dimensionless; normalized pure
+    target ψ and physical density matrix ρ. A central concern is postselected tomography
+    bias. Compare basis choice and loss using independent held-out basis counts independently
+    of the candidate record. Evaluate the same declared tasks against Classical correlation
+    null and optimized link model, retaining complete time, energy and rejected cases.
+    Separate state quality from classical signaling and complete service cost. Offline
+    network simulations and published link records may reveal where a hypothesis fails,
+    but cannot establish deployed performance or network advantage. Archive missingness,
+    units and uncertainty for independent reconstruction. Blueprint research question:
+    Can the local relation predict a separately recorded witness for entanglement
+    distribution and network fidelity under postselected detection and tomography
+    bias, and improve on classical correlation null and optimized link model at matched
+    scope? Evidence: offline network simulation and published optical link records;
+    no faster-than-light information or unconditional security claim. Blueprint relation:
+    F=<psi,rho psi> — F dimensionless overlap with normalized pure target; rho density
+    matrix. Pure-target fidelity F=⟨ψ,ρψ⟩ — Dimensionless; normalized pure target
+    ψ and physical density matrix ρ. Mechanism. Overlap measures agreement with a
+    target, not entanglement in general. Measurement. Plot fidelity by loss and basis;
+    a high conditional plateau may hide failures. Independent witness: independent
+    held-out basis counts. Inspect basis-dependent fidelity residuals and missing
+    events. Refutation. Reject an entanglement claim without a valid witness and complete
+    events. Heralded pair rate R=N_pair/T_wall — Verified pairs/s; positive wall time
+    including rejected attempts. Mechanism. Heralds do not automatically certify the
+    delivered state. Measurement. Plot cumulative verified pairs versus time; gaps
+    expose outage. Independent witness: time-stamped attempt ledger. Inspect count
+    residuals by contact period. Refutation. Reject if rejected events are missing.
+    Bell witness S=E_ab+E_abp+E_apb−E_apbp — Dimensionless CHSH correlators; fixed
+    measurement settings and valid trials. Mechanism. A Bell inequality test requires
+    explicit sampling assumptions. Measurement. Plot four correlations separately;
+    inspect the classical bound of 2 under its assumptions. Independent witness: independent
+    setting and outcome records. Check residuals by setting and detection fraction.
+    Refutation. No loophole-free claim from selected events alone. Pair delivery probability
+    p=N_del/N_attempt — Dimensionless; all attempts counted, positive denominator.
+    Mechanism. Delivery combines generation and transport success. Measurement. Plot
+    delivery probability by attempt class; saturation flags contention. Independent
+    witness: unique paired event IDs. Compare predicted versus audited counts by load.
+    Refutation. Reject if duplicate IDs inflate numerator. State purity P=Tr(ρ²) —
+    Dimensionless; positive trace-one density operator. Mechanism. Purity quantifies
+    mixedness, not target fidelity. Measurement. Plot purity against target overlap;
+    distinct pure states may have equal purity. Independent witness: held-out tomographic
+    counts. Inspect purity residuals across reconstruction methods. Refutation. Reject
+    inference of fidelity from purity alone. Classical signaling delay T_c=L/v — Seconds;
+    path length L in m; group signal speed v in m/s. Mechanism. Herald information
+    travels through a causal channel. Measurement. Plot transit time versus path length;
+    intercept indicates overhead. Independent witness: independent timestamp and path
+    record. Check time residual versus route length. Refutation. Reject any faster-than-light
+    interpretation. Pure-target fidelity — Reference discrepancy δ=y_model−y_ref —
+    Underlying scalar quantity: F=⟨ψ,ρψ⟩. Signed same-case discrepancy in original
+    units. Measurement. Place the reference on the horizontal axis and the signed
+    discrepancy on the vertical axis; the zero line is the agreement boundary. Refutation.
+    Systematic bias must not be cancelled by opposite errors. Preserve the matched
+    reference and complete costs. Heralded pair rate — Matched class contrast H_y=y_A−y_B
+    — Underlying scalar qua'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: Quantum Machine Learning for Next-Generation Artificial Intelligence
+  date: 2026-09
+  url: https://doi.org/10.59646/809/27
+  category: quantum-machine-learning
+  subcategory: theory
+  authors: []
+  abstract: Quantum Machine Learning (QML) represents a disruptive computational paradigm
+    situated at the nexus of quantum information theory and statistical learning.
+    As contemporary classical artificial intelligence grapples with non-polynomial
+    optimization landscapes, intractable multidimensional feature domains, and unsustainable
+    computational power demands, QML leverages fundamental quantum mechanical phenomena—namely
+    coherence, superposition, entanglement, and quantum tunneling—to process information
+    within exponentially expanded Hilbert spaces. This chapter provides a rigorous
+    investigation into parameter-efficient hybrid quantum-classical algorithms, evaluating
+    Parameterized Quantum Circuits (PQCs), Variational Quantum Classifiers (VQCs),
+    and Quantum Neural Networks (QNNs). Through formal mathematical modeling and empirical
+    simulation, we demonstrate how high-dimensional state embedding bypasses classical
+    curse-of-dimensionality constraints. Systematic benchmarks establish comparative
+    performance across accuracy, empirical convergence rates, computational runtime
+    scaling, and resilience against barren plateaus under varying quantum circuit
+    depths and gate-noise regimes. The chapter culminates in an actionable evaluation
+    framework establishing design foundations for next-generation quantum-accelerated
+    artificial intelligence architectures.
+  venue: ''
+- title: A Hybrid Quantum Key Distribution and Post-Quantum Cryptography Orchestration
+    for Real-Time TacticalCommunication, Navigation, and Surveillance
+  date: 2026-11
+  url: https://doi.org/10.21203/rs.3.rs-11831081/v1
+  category: quantum-cryptography
+  subcategory: theory
+  authors:
+  - Beverly Pule
+  - Bakhe Nleya
+  abstract: Tactical communication, navigation, and surveillance (CNS) systems must
+    remain available under jamming, interception, and harvest-now-decrypt-later threats.
+    Yet, neither quantum key distribution (QKD) nor post-quantum cryptography (PQC)
+    alone satisfies their heterogeneous constraints. This paper develops a hybrid
+    orchestration framework in which QKD-derived, hybrid QKD–PQC, and PQC-only key
+    material are treated as interchangeable sources under a single policy that composes
+    them per link, per flow, and mission phase. The framework couples cryptographic
+    source selection to positioning, navigation, and timing (PNT) integrity attestations,
+    so navigation degradation becomes a cryptographically enforceable posture change
+    rather than an out-of-band assumption, and it bounds metadata leakage from the
+    orchestration control plane through a differential-privacy budget on telemetry
+    release. An analytical model is developed comprising secure-key-rate and key-budget
+    dynamics, stochastic quantum bit error rate (QBER) evolution with closed-form
+    first-passage statistics, latency bounds that separate authentication profiles
+    by derived rate thresholds, Dempster–Shafer fusion of heterogeneous PNT evidence,
+    and a constrained Markov decision process formulation. Three orchestration procedures
+    are specified and evaluated in a hybrid discrete-event and hardware-in-the-loop
+    testbed. Results suggest a session-discontinuity reduction ratio of approximately
+    13–15 relative to reactive fallback, deterministic rekey bounds under navigation
+    denial, and a posture trajectory whose assurance measure remains at or above 0.92
+    across all mission phases. These results support an actionable architecture for
+    coalition CNS deployment through the 2027–2028 pilot window.
+  venue: Research Square
+- title: Quantum Key Distribution Protocol for Knapsack Cryptosystem
+  date: 2025-11
+  url: https://ijcseonline.org/index.php/j/article/view/5861
+  category: quantum-cryptography
+  subcategory: method
+  authors:
+  - Partha Sarathi Goswami
+  - Tamal Chakraborty
+  - Abir Chattopadhyay
+  abstract: The major threat in data communication in present day is security. To
+    reduce the threat caused in the communication channel quantum cryptography is
+    emerging as a replacement to its classical counterpart. This paper focuses on
+    a quantum key distribution protocol for the knapsack cryptosystem using a one-way
+    trapdoor function by qubit rotation. The protocol exploits a qubit in superposition
+    state for a single bit message communication. The security of the protocol is
+    owing to the fact that any random quantum state cannot be replicated.
+  venue: International Journal of Computer Sciences and Engineering
