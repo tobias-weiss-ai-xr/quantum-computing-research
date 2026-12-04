@@ -154866,3 +154866,184 @@ papers:
     state for a single bit message communication. The security of the protocol is
     owing to the fact that any random quantum state cannot be replicated.
   venue: International Journal of Computer Sciences and Engineering
+- title: 'Spectral Resonance Control: Algorithm, Statistical Theory, and Experimental
+    Protocols for Measurement-Timing Optimization in Open Quantum Systems'
+  date: 2026-12
+  url: https://doi.org/10.5281/zenodo.24702861
+  category: quantum-hardware
+  subcategory: theory
+  authors:
+  - Dima Gretsky
+  abstract: 'Paper 0 of this series characterized partial spectral resonance — transient
+    fidelity peaks arising from Liouvillian eigenmode interference — and showed when
+    a timing advantage is an alignment effect of a prescribed target and when it is
+    an intrinsic dynamical gain. This paper develops the resulting Spectral Resonance
+    Control (SRC) algorithm into an operational protocol. We give a closed form for
+    the optimal measurement time of a damped mode and a Cramér–Rao bound for estimating
+    it from binary outcomes, which a least-squares estimator attains to within a few
+    percent in simulation for a single damped mode; a distinguishability criterion
+    and a frequency-resolution scaling for spectral estimation, with the general sample-complexity
+    constant stated as a conjecture; and spectral filtering and mode-selection criteria.
+    For hardware we prove that the optimal time is exactly invariant under any affine
+    readout error, and derive exact peak shifts from finite readout windows and Gaussian
+    timing jitter. Probing budgets for superconducting, trapped-ion, and neutral-atom
+    platforms follow from the timing Cramér–Rao bound. We extend the framework to
+    multi-qubit and slowly varying non-Markovian dynamics, and formulate a benchmark
+    protocol for comparison with GRAPE/CRAB. In an equal-budget benchmark on a driven
+    qubit, SRC locates the optimal time with a median error of 0.02–0.06 ns, against
+    0.3–0.6 ns for a grid search that, in addition, often returns a later, nearly
+    degenerate peak; its bootstrap intervals have coverage 0.930 (interval [0.912,
+    0.945], 1000 runs). An extension with data-driven choice of the number of modes
+    and targeted refinement (SRC-U) stays reliable on multi-mode responses, including
+    a nearby competing mode for which a single-mode fit selects the wrong peak in
+    every tested run, and at equal budget is more accurate than Bayesian optimization
+    and than parametric sequential Bayesian design with a fixed model. Paper 1 of
+    a five-paper series on measurement timing in open quantum systems. Paper 0: doi:10.5281/zenodo.24702947
+    (all versions). Code: doi:10.5281/zenodo.24702896 (all versions). Version 2: bootstrap
+    coverage recomputed with 1000 runs (0.930, interval [0.912, 0.945]; previously
+    0.935 from 200 runs); SRC fidelity-loss range corrected (2×10⁻⁵–2×10⁻⁴); Figure
+    3 redrawn for φ = π as stated in its caption and in the budget table; legend of
+    Figure 2 corrected (Paper 0, Def. 3.5); the code link points to the complete code
+    for Papers 0–4.'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: Freeriding on Entanglement Distillation to Achieve Quantum Network Tomography
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.00714
+  category: quantum-information
+  subcategory: method
+  authors:
+  - Mengmeng Wang
+  - Xuchuang Wang
+  - Maoli Liu
+  abstract: 'Entanglement distillation and quantum network tomography (QNT) address
+    complementary needs in noisy quantum networks: the former improves the fidelity
+    of distributed entanglement, while the latter estimates the noisy parameters of
+    a quantum network. Both require local measurements, yet they are typically treated
+    as separate tasks. In this paper, we integrate QNT into end-to-end entanglement
+    distillation by reusing the measurement statistics of the double-selection protocol,
+    collected at peripheral monitors, for link-level characterization, so that distillation
+    measurements come for free with respect to tomography. For a three-link star network
+    with unknown Pauli channels, we combine Unicast and modified Mergecast preparations
+    with Clifford dressing to identify all three Pauli channels. On this basis, we
+    develop two estimators: the Joint-Coincidence Estimator (JCE), which exploits
+    joint $X/Z$ coincidence statistics under a source-state fidelity condition $F
+    > 1/2$, and the Marginal-Coincidence Estimator (MCE), which uses only Z-basis
+    coincidence statistics with uniform Clifford dressing and removes the fidelity
+    condition. We prove that both estimators uniquely identify all three Pauli channels
+    without access to measurement outcomes at the central (internal) node. Qiskit
+    simulations show that JCE and MCE recover channel parameters accurately while
+    retaining entangled pairs with improved fidelity, and that retaining joint coincidence
+    information improves estimation accuracy. We further extend JCE to a more general
+    network, demonstrating applicability to more general network topologies beyond
+    the three-link star topology.'
+  venue: arXiv
+- title: 'Implementation of a Hybrid Scheme Combining Post-Quantum Cryptography and
+    Quantum Key Distribution: A Case Study of ETSI Specifications'
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.38056
+  category: quantum-cryptography
+  subcategory: method
+  authors:
+  - Abel C. H. Chen
+  abstract: With the increasing maturity of quantum computing and quantum communication
+    technologies, Quantum Key Distribution (QKD) has gradually become an important
+    approach for establishing shared secret keys between communicating parties. The
+    European Telecommunications Standards Institute (ETSI) QKD Working Group has developed
+    a series of group specifications (GSs) for QKD technologies. For instance, ETSI
+    GS QKD 014 specifies the communication interface between the Secure Application
+    Entity (SAE) and the Key Management Entity (KME), providing a foundation for the
+    implementation and interoperability of QKD-related communication interfaces in
+    industry. However, although ETSI GS QKD 014 defines the relevant communication
+    interface, the overall solution does not yet fully achieve a quantum-safe level
+    of security. Therefore, this study proposes a quantum-safe QKD network architecture
+    to establish quantum-safe communications between SAEs and KMEs. Furthermore, the
+    study proposes a QKD-based Transport Layer Security (TLS) scheme and a hybrid
+    TLS scheme integrating Elliptic Curve Cryptography (ECC), Post-Quantum Cryptography
+    (PQC), and QKD. These approaches are intended to provide applications with a more
+    secure communication foundation. Experimental evaluations are conducted to compare
+    the proposed approaches with state-of-the-art (SOTA) methods from multiple perspectives,
+    including security and message size. The results provide an assessment of the
+    security characteristics and communication overhead of the proposed approaches
+    in comparison with existing solutions.
+  venue: arXiv
+- title: Quantum Key Distribution (QKD) Framework for Secure Military and Strategic
+    Communication Networks
+  date: 2026-03
+  url: https://doi.org/10.1109/esci68015.2026.11493240
+  category: quantum-cryptography
+  subcategory: theory
+  authors:
+  - L. Sherin Beevi
+  - Ponsy R. K. Sathia Bhama
+  - P. M. Joe Prathap
+  abstract: 'The growing reliance on secure communication infrastructures for military
+    and strategic operations has highlighted the limitations of conventional cryptographic
+    systems in the face of emerging quantum attacks. To address this challenge, this
+    paper proposes a Quantum Key Distribution (QKD) Framework for Secure Military
+    and Strategic Communication Networks, integrating quantum-layer key generation
+    with a blockchain-based Key Management System (KMS) and hybrid cryptographic techniques.
+    The framework employs single-photon sources and detectors for quantum key generation,
+    ensuring randomness and unpredictability in the generated keys, while protocols
+    such as BB84 are applied for secure key exchange. The KMS module manages dual
+    key pairs: a classical ECDSA pair for backward compatibility and a post-quantum
+    cryptographic (PQC) pair for long-term security, thereby enabling both transaction
+    verification and future-proof protection. Key management functions—including key
+    storage, rotation, and revocation—are embedded within the KMS to enhance reliability,
+    while a hybrid signature mechanism ensures interoperability between legacy and
+    quantum-resistant systems. To evaluate the framework, performance was analyzed
+    across four critical metrics: key generation rate vs. number of qubits, key distribution
+    success rate vs. distance, encryption/decryption latency vs. number of military
+    nodes, and system resilience vs. attack intensity. Results demonstrate that the
+    framework achieves high throughput in quantum key generation, reliable distribution
+    across extended distances with satellite-assisted QKD, low latency in multi-node
+    encryption processes, and strong resilience under increasing cyber and physical
+    attack intensities. Furthermore, the integration of Quantum Forward Defense (QFD)
+    modules within Army, Navy, and Air Force units ensures robust battlefield security
+    for real-time applications such as drone communication, command exchange, and
+    secure intelligence sharing. Overall, the proposed architecture establishes a
+    scalable and mission-ready communication framework that combines quantum advantages
+    with classical interoperability, providing a viable pathway for next-generation
+    military cybersecurity.'
+  venue: International Conference on Emerging Smart Computing and Informatics (ESCI)
+- title: 'Improve Secure Communication with Entanglement-Based Encryption Methods:
+    Cybersecurity for Quantum Key Distribution'
+  date: 2025-11
+  url: https://doi.org/10.1109/icft66708.2025.11336281
+  category: quantum-cryptography
+  subcategory: theory
+  authors:
+  - Karthikeyan Gurunathan
+  - Sandhya Murali Parthasarathy
+  - Sathiyandrakumar Srinivasan
+  abstract: The appearance of quantum computers has expanded what is considered feasible
+    in computational complexity, and becomes a non-negligible threat to classic cryptographic
+    algorithms, like RSA, ECC, and symmetric ciphers. Quantum algorithms such as Shor's
+    and Grover's suggest that it may be practical to defeat current public-key infrastructures
+    within reasonable future timeframes, which raises the need for quantum-safe communication
+    solutions. Quantum Key Distribution (QKD) has gained attention as one of the most
+    interesting post-quantum cryptographic solution, that uses the laws of quantum
+    mechanics to achieve information-theoretic security. Entanglement-secured encryption
+    protocols are among the QKD schemes one finds best suited for key exchange, with
+    highest guarantee of safety from eavesdropping and interception. Entanglement-based
+    quantum key distribution (QKD) makes use of the quantum mechanical relationship
+    that the state of one particle is defined with respect to the state of the other
+    one, even if separated continuously in space. In this work, we demonstrate reliability
+    and scalability of secure communication by combining entanglement-based encryption,
+    advanced noise-resilient error correction algorithms, and real-time quantum state
+    verification. The proposed model mitigates the adverse effects of photon loss,
+    channel noise, and imperfect detectors that commonly impair the system performance.
+    To verify the structure, simulation models and experimental setups of optical
+    fiber and free-space channels are researched under some attack types such as photon
+    number splitting attacks, intercept-resend attacks and Trojan horse attacks. We
+    analyze performance parameters and metrics such as QBER (Quantum Bit Error Rate),
+    secure key generation rate, antistringency, resistance to quantum channel perturbation
+    etc. We find that entanglement-based encryption with embedded QEC achieves large
+    reduction in QBER, higher secure key rate, and robustness against high noise.
+    The work relates to the next-generation quantum-secure communication infrastructures
+    by providing a scalable, practical, security-oriented entanglement-based QKD system.
+    Applications of MONTGOMERY are in key areas such as governmental communication,
+    defense networks, banking systems and control of critical infrastructures where
+    long-term confidentiality and data integrity is essential. The combination of
+    theoretical cryptographic security and pragmatic deployment challenges solves
+    a path for global adoption of quantum-resistant communication technologies.
+  venue: International Conference on Future Technologies (ICFT)
