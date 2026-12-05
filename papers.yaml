@@ -155047,3 +155047,140 @@ papers:
     theoretical cryptographic security and pragmatic deployment challenges solves
     a path for global adoption of quantum-resistant communication technologies.
   venue: International Conference on Future Technologies (ICFT)
+- title: 'Quantum Cryptography: Exploring the Future of Secure Communication'
+  date: 2026-06
+  url: https://doi.org/10.56726/irjmets79543
+  category: quantum-cryptography
+  subcategory: theory
+  authors: []
+  abstract: Quantum cryptography is poised to revolutionize secure communication by
+    utilizing the principles of quantum mechanics to achieve virtually unbreakable
+    encryption. Central to this advancement is Quantum Key Distribution (QKD), which
+    allows two parties to securely share encryption keys, even over insecure channels.
+    This paper provides a comprehensive overview of the theoretical foundations of
+    quantum cryptography, with an emphasis on the BB84 protocol-the first and most
+    prominent QKD scheme [1]-as well as other notable QKD protocols. We examine the
+    key advantages of quantum cryptography over traditional approaches, particularly
+    its superior security and resistance to threats posed by quantum computing [3].
+    The paper also delves into the practical challenges associated with implementing
+    QKD, including limitations in transmission distance, photon loss, and technological
+    constraints.
+  venue: International Research Journal of Modernization in Engineering Technology
+    and Science
+- title: From the Fundamental Principles of Quantum Cryptography to Practical Quantum-Secure
+    Communication
+  date: 2026-12
+  url: https://doi.org/10.4018/979-8-2600-0191-2.ch001
+  category: quantum-cryptography
+  subcategory: development
+  authors:
+  - Ragini Mokkapati
+  - Venkata Lakshmi Dasari
+  - Srilakshmi ramya Sakamudi
+  abstract: The rapid advancements in quantum computing technology have greatly impacted
+    the domain of cybersecurity, specifically with respect to cryptography. The recent
+    advancements in quantum cryptography provide a promising solution to conventional
+    systems, specifically with respect to communication security, based on the principles
+    of quantum mechanics, including superposition, entanglement, and the uncertainty
+    principle. The chapter aims to provide an in-depth understanding of quantum cryptography
+    systems, specifically with respect to quantum key distribution, along with the
+    quantum hardware used to implement quantum cryptography systems. Furthermore,
+    the chapter discusses the practical implementations of quantum secure communication
+    infrastructures such as quantum key distribution via satellites and fiber optics
+    and also the challenges that come with these implementations. This chapter is
+    beneficial to researchers and security professionals as it gives them a glimpse
+    of the practical implementations of quantum cryptography in the development of
+    secure communication systems.
+  venue: IGI Global eBooks
+- title: 'Securing Communications in the Quantum Era: Post-Quantum Cryptography, Quantum
+    Key Distribution, and Hybrid Security Models'
+  date: 2026-12
+  url: https://doi.org/10.4018/979-8-2600-0191-2.ch006
+  category: quantum-cryptography
+  subcategory: method
+  authors:
+  - Sri Hartanto
+  abstract: Quantum communication security systems provide a necessary response to
+    the security vulnerabilities posed by the rapid advancement of quantum computing.
+    Current cryptographic standards rely heavily on integer factorization and discrete
+    logarithms. With the advent of quantum computing, cryptographic standards that
+    use integer factorization and discrete logarithms become less reliable. The emergence
+    of Shor's algorithm allows quantum processors to quickly interpret conventional
+    cryptography based on integer factorization and discrete logarithms. This capability
+    makes the current public key infrastructure vulnerable to security exploits. To
+    secure public key infrastructure, post-quantum cryptography (PQC) and quantum
+    key distribution (QKD) have emerged as key solutions. PQC utilizes mathematical
+    structures such as lattices or multivariate equations that are resistant to quantum
+    cryptanalysis. QKD uses the physical properties of light to facilitate secure
+    key exchange. The effective application of PQC and QKD has led to a shift towards
+    hybrid cryptographic models.
+  venue: IGI Global eBooks
+- title: QUANTUM CRYPTOGRAPHY BASED SECURE COMMUNICATION DEVICE FOR MILITARY AND DEFENSE
+    COMMUNICATION
+  date: 2026-05
+  url: https://doi.org/10.56726/irjmets79825
+  category: quantum-cryptography
+  subcategory: theory
+  authors: []
+  abstract: Advancements in quantum technology also extend to encrypt and key distribution
+    methods. In this paper we will describe a Quantum Key Distribution (QKD) based
+    secure communication system designed for military/defense operations. QKD methods
+    are hailed as having theoretically unbreakable encryption based on quantum features
+    such as quantum superposition, entanglement, and no-cloning. QKD is a continuous
+    evolution of quantum technologies building on previous inventions with a determination
+    of sophistication and intention to ensure a secure encrypted communication in
+    a hostile cyber warfare environment that may include future quantum computing
+    attacks. The hardware design included a commercial available single-photon source,
+    superconducting nanowire single-photon detectors (SNSPD) and polarization modulators
+    that facilitated BB84 and E91 protocols and used telecom wave-lengths and channel
+    types, which include fiber optic and free-space. Our field tests demonstrated
+    >99.9% eavesdropping at distances of 150 km over fiber and >50km for freespace
+    satellite link and sustaining a key rate of 1 Mbps. Our secure communication system
+    had tamper-resistant hardware design, real-time photon-number-decoy analysis to
+    mitigate photon-number-splitting (PNS) attack as well as NATO interoperable encryption
+    communications. We deployed the hardware systems into battlefield simulation environments
+    and were able to achieve a 98% reduction of compromise (breach) of the protocol
+    as compared to AES-256 mechanisms. The study contributes to the implementation
+    of quantum cryptography from lab-scale and research and development to defense
+    and military applications providing opportunities for a quantum leap in securing
+    an evolving and resilient command-and-control network in a contested environment.
+  venue: International Research Journal of Modernization in Engineering Technology
+    and Science
+- title: Integrating Quantum Key Distribution into Email Systems for NextGeneration
+    Communication Security
+  date: 2025-09
+  url: https://ajaccm.com/journal/index.php/ajaccm/article/view/987
+  category: quantum-cryptography
+  subcategory: theory
+  authors:
+  - Ella Srividya
+  - N. Anjali
+  - Nallamothu Satyanarayana
+  abstract: In today’s digital era, where sensitive data is frequently transmitted
+    over email, ensuring secure communication has become a pressing concern. This
+    paper aims to integrate the principles of quantum cryptography to redefine email
+    security. Quantum Key Distribution (QKD) leverages the laws of quantum mechanics
+    to create cryptographic keys that are virtually unbreakable, offering an unprecedented
+    level of protection against modern cyber threats. Historically, email security
+    evolved alongside the rise of the internet. Initial systems lacked robust protection,
+    relying on basic passwords or unencrypted messages. The introduction of Secure/Multipurpose
+    Internet Mail Extensions (S/MIME) and Pretty Good Privacy (PGP) marked significant
+    advancements, providing encryption for email content. However, traditional encryption
+    techniques depend heavily on the computational complexity of algorithms, making
+    them vulnerable to advances in processing power, particularly with the advent
+    of quantum computing. Traditional email security systems have several limitations.
+    While methods like TLS and end-to-end encryption mitigate some risks, they cannot
+    guarantee long-term security against quantum-level decryption techniques. The
+    motivation for this paper stems from the need to address these vulnerabilities
+    and enhance trust in digital communication systems. Increasingly sophisticated
+    cyberattacks, data breaches, and the potential threats posed by quantum computing
+    have inspired the development of a revolutionary solution that combines quantum
+    cryptography with email systems. The goal is to proactively safeguard sensitive
+    communication against evolving threats, ensuring data integrity and confidentiality.
+    The proposed system integrates QKD to secure email communications. By generating
+    encryption keys based on quantum states, it ensures that any attempt to intercept
+    the keys is detectable. This system also encrypts email content and attachments
+    with these quantum-generated keys, providing enhanced security against interception
+    and decryption attempts. With features like quantum-encrypted file storage and
+    robust authentication mechanisms, this system sets a new standard for email security.
+  venue: American Journal of AI Cyber Computing Management
