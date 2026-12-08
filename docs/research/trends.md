@@ -1,34 +1,35 @@
 # Trends (12-Month View)
 
-**Generated:** 2026-12-05  
-**Window:** since 2025-12 — 4212 of 5416 papers
+**Generated:** 2026-12-08  
+**Window:** since 2025-12 — 4566 of 5781 papers
 
 ## 🔥 Keyword Bursts
 
 | Keyword | Recent | Total | Burst |
 |---------|--------|-------|-------|
-| fidelity | 464 | 512 | 1.2× |
-| quantum error correction | 335 | 373 | 1.2× |
-| logical qubit | 145 | 162 | 1.2× |
-| stabilizer code | 100 | 104 | 1.2× |
-| silicon spin | 22 | 24 | 1.2× |
-| photonic qubit | 17 | 18 | 1.2× |
+| fidelity | 498 | 546 | 1.2× |
+| stabilizer code | 112 | 116 | 1.2× |
+| silicon spin | 24 | 26 | 1.2× |
+| photonic qubit | 19 | 20 | 1.2× |
 | topological qubit | 10 | 11 | 1.2× |
-| entanglement | 790 | 961 | 1.1× |
-| benchmark | 641 | 739 | 1.1× |
-| quantum information | 432 | 496 | 1.1× |
-| quantum simulation | 367 | 414 | 1.1× |
-| fault-tolerant | 354 | 424 | 1.1× |
-| quantum channel | 208 | 240 | 1.1× |
-| surface code | 163 | 185 | 1.1× |
-| tomography | 161 | 184 | 1.1× |
+| entanglement | 852 | 1023 | 1.1× |
+| benchmark | 676 | 774 | 1.1× |
+| quantum information | 470 | 534 | 1.1× |
+| quantum simulation | 399 | 447 | 1.1× |
+| fault-tolerant | 393 | 463 | 1.1× |
+| quantum error correction | 366 | 404 | 1.1× |
+| quantum channel | 218 | 250 | 1.1× |
+| surface code | 172 | 194 | 1.1× |
+| tomography | 171 | 194 | 1.1× |
+| logical qubit | 166 | 183 | 1.1× |
 
 ## 📈 Fastest-Growing Cells
 
 | Cell | Recent | Total | Recent Share |
 |------|--------|-------|--------------|
+| `application/non-agentic` | 10 | 10 | 100% |
 | `quantum-algorithms/application` | 1 | 1 | 100% |
-| `quantum-information/development` | 2 | 2 | 100% |
+| `quantum-information/development` | 3 | 3 | 100% |
 | `quantum-simulation/development` | 1 | 1 | 100% |
 | `quantum-information/systems` | 1 | 1 | 100% |
 | `quantum-simulation/systems` | 1 | 1 | 100% |
@@ -38,9 +39,8 @@
 | `survey/application` | 1 | 1 | 100% |
 | `quantum-simulation/review` | 1 | 1 | 100% |
 | `survey/systems` | 1 | 1 | 100% |
-| `quantum-software/development` | 158 | 159 | 99% |
-| `quantum-information/theory` | 354 | 362 | 98% |
-| `quantum-cryptography/application` | 327 | 336 | 97% |
-| `quantum-hardware/systems` | 341 | 353 | 97% |
+| `quantum-software/development` | 161 | 162 | 99% |
+| `quantum-information/theory` | 378 | 386 | 98% |
+| `quantum-cryptography/application` | 346 | 355 | 97% |
 
 Regenerate with `python3 tools/trend_scanner.py --months 12`.

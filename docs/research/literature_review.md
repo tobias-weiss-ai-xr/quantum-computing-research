@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-05  
-**Corpus:** 5,416 papers across 9 categories
+**Generated:** 2026-12-08  
+**Corpus:** 5,781 papers across 10 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,17 +11,17 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Quantum Cryptography & Communication | 1389 |
-| 2 | Quantum Algorithms & Complexity | 1053 |
-| 3 | Quantum Machine Learning | 887 |
-| 4 | Quantum Hardware & Architecture | 460 |
-| 5 | Quantum Error Correction | 422 |
-| 6 | Quantum Simulation | 393 |
-| 7 | Quantum Information Theory | 384 |
-| 8 | Surveys & Taxonomies | 268 |
+| 1 | Quantum Cryptography & Communication | 1469 |
+| 2 | Quantum Algorithms & Complexity | 1134 |
+| 3 | Quantum Machine Learning | 934 |
+| 4 | Quantum Hardware & Architecture | 483 |
+| 5 | Quantum Error Correction | 464 |
+| 6 | Quantum Simulation | 426 |
+| 7 | Quantum Information Theory | 411 |
+| 8 | Surveys & Taxonomies | 287 |
 
-**Time span:** 2007–2026 (median year 2019)
-**Dominant aspects:** Method (2359), Theory (1886), Systems & Technology (373)
+**Time span:** 2007–2026 (median year 2020)
+**Dominant aspects:** Method (2510), Theory (2024), Systems & Technology (394)
 
 ---
 
@@ -29,15 +29,16 @@
 
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
-| Quantum Software | 160 | 158 | 1 | +15700% | 99% | 13.2 |
-| Quantum Information | 384 | 367 | 9 | +3978% | 96% | 30.6 |
-| Quantum Error Correction | 422 | 395 | 16 | +2369% | 94% | 32.9 |
-| Survey | 268 | 236 | 12 | +1867% | 88% | 19.7 |
-| Quantum Simulation | 393 | 345 | 25 | +1280% | 88% | 28.8 |
-| Quantum Hardware | 460 | 409 | 35 | +1069% | 89% | 34.1 |
-| Quantum Algorithms | 1053 | 789 | 133 | +493% | 75% | 65.8 |
-| Quantum Cryptography | 1389 | 951 | 251 | +279% | 68% | 79.2 |
-| Quantum Machine Learning | 887 | 562 | 189 | +197% | 63% | 46.8 |
+| Quantum Software | 163 | 161 | 1 | +16000% | 99% | 13.4 |
+| Quantum Information | 411 | 394 | 9 | +4278% | 96% | 32.8 |
+| Quantum Error Correction | 464 | 437 | 16 | +2631% | 94% | 36.4 |
+| Survey | 287 | 247 | 13 | +1800% | 86% | 20.6 |
+| Quantum Simulation | 426 | 377 | 26 | +1350% | 88% | 31.4 |
+| Quantum Hardware | 483 | 432 | 35 | +1134% | 89% | 36.0 |
+| Quantum Algorithms | 1134 | 869 | 134 | +548% | 77% | 72.4 |
+| Quantum Cryptography | 1469 | 1031 | 251 | +311% | 70% | 85.9 |
+| Quantum Machine Learning | 934 | 608 | 189 | +222% | 65% | 50.7 |
+| Application | 10 | 10 | 0 | — | 100% | 0.8 |
 
 ---
 
@@ -61,109 +62,121 @@
 
 ### Quantum Cryptography & Communication (`quantum-cryptography`)
 
-**Corpus size:** 1389 papers
+**Corpus size:** 1469 papers
 
 **Recent papers:**
 
-- [2026-12] From the Fundamental Principles of Quantum Cryptography to Practical Quantum-Secure Communicati — https://doi.org/10.4018/979-8-2600-0191-2.ch001
-- [2026-12] Securing Communications in the Quantum Era: Post-Quantum Cryptography, Quantum Key Distribution — https://doi.org/10.4018/979-8-2600-0191-2.ch006
-- [2026-12] An epsilon-framework analysis of the split-trust AY19 protocol — https://arxiv.org/abs/2612.04107
+- [2026-12] Single Photons Carry the Clock: Deterministic Quantum Synchronization over an Intercity Fiber L — https://arxiv.org/abs/2612.01548v1
+- [2026-12] Thermodynamic limits of a quasi-polynomial quantum algorithm for module lattices — https://arxiv.org/abs/2612.02416v1
+- [2026-12] Optimal Codes in $D\ge 3$ Dimensions — https://arxiv.org/abs/2612.02151v1
 
 ---
 
 ### Quantum Algorithms & Complexity (`quantum-algorithms`)
 
-**Corpus size:** 1053 papers
+**Corpus size:** 1134 papers
 
 **Recent papers:**
 
-- [2026-12] Efficient Classical Algorithm for Non-Unital Noisy Quantum Circuit Sampling — https://arxiv.org/abs/2612.01582
-- [2026-12] Mitigating Barren Plateaus with Measurement Normalization — https://arxiv.org/abs/2612.02989
-- [2026-12] An Efficient, Universal and Scalable Quantum Compiler — https://arxiv.org/abs/2612.04231
+- [2026-12] Efficient Classical Algorithm for Non-Unital Noisy Quantum Circuit Sampling — https://arxiv.org/abs/2612.01582v1
+- [2026-12] Pretrained Neural Generation of Quantum Circuits for Many-Body Dynamics — https://arxiv.org/abs/2612.01203v1
+- [2026-12] Classical Regularization in Variational Quantum Eigensolvers: from Noiseless Landscapes to Real — https://arxiv.org/abs/2612.01779v1
 
 ---
 
 ### Quantum Machine Learning (`quantum-machine-learning`)
 
-**Corpus size:** 887 papers
+**Corpus size:** 934 papers
 
 **Recent papers:**
 
-- [2026-12] Adaptive Quantum Kernels for Small-Data Classification — https://arxiv.org/abs/2612.02666
-- [2026-11] Which data samples matter when training a quantum model? — https://arxiv.org/abs/2611.13103
-- [2026-11] Symmetry-guided algorithms for variational quantum optimization — https://arxiv.org/abs/2611.05865
+- [2026-12] First Quantization Encoding Algorithms for Molecular Systems with Operator-Level Fermionic Cons — https://arxiv.org/abs/2612.01835v1
+- [2026-12] Channel Trade-offs and Hardware Boundaries in Symmetry-Breaking Variational Quantum Eigensolver — https://arxiv.org/abs/2612.00806v1
+- [2026-12] Adaptive Quantum Kernels for Small-Data Classification — https://arxiv.org/abs/2612.02666v1
 
 ---
 
 ### Quantum Hardware & Architecture (`quantum-hardware`)
 
-**Corpus size:** 460 papers
+**Corpus size:** 483 papers
 
 **Recent papers:**
 
-- [2026-12] Spectral Resonance Control: Algorithm, Statistical Theory, and Experimental Protocols for Measu — https://doi.org/10.5281/zenodo.24702861
-- [2026-12] Evolutionary optimization of micromagnet geometry for balancing spin qubit performance and addr — https://arxiv.org/abs/2612.01272
-- [2026-12] An Out-of-Lamb-Dicke Optimization Scheme for Multi-Level Trapped-Ion Gates — https://arxiv.org/abs/2612.06039
+- [2026-12] Evolutionary optimization of micromagnet geometry for balancing spin qubit performance and addr — https://arxiv.org/abs/2612.01272v1
+- [2026-12] Structure-dependent squeezing and readout performance of Josephson array parametric amplifiers: — https://arxiv.org/abs/2612.02174v1
+- [2026-12] Spectral Resonance Control: Algorithm, Statistical Theory, and Experimental Protocols for Measu — https://doi.org/10.5281/zenodo.24702862
 
 ---
 
 ### Quantum Error Correction (`quantum-error-correction`)
 
-**Corpus size:** 422 papers
+**Corpus size:** 464 papers
 
 **Recent papers:**
 
-- [2026-12] Constructive examples of superadditivity of classical communication via quantum error correctin — https://arxiv.org/abs/2612.06131
-- [2026-11] QECert: Formal Foundations for Quantum Error-Correction Theory in Lean — https://arxiv.org/abs/2611.05047
-- [2026-11] Achievability of CSS codes performance limits over Pauli channels under separate ML decoding wi — https://arxiv.org/abs/2611.02339
+- [2026-12] Scaling Laws for Neural Quantum Error Decoding — https://arxiv.org/abs/2612.02250v1
+- [2026-12] Finiteness of Shallow Logical Operators and a Sharp Depth Threshold — https://arxiv.org/abs/2612.02000v1
+- [2026-12] Constructive examples of superadditivity of classical communication via quantum error correctin — https://arxiv.org/abs/2612.06131v1
 
 ---
 
 ### Quantum Simulation (`quantum-simulation`)
 
-**Corpus size:** 393 papers
+**Corpus size:** 426 papers
 
 **Recent papers:**
 
-- [2026-12] A digital twin of non-equilibrium flow in a strongly interacting Fermi gas — https://arxiv.org/abs/2612.04514
-- [2026-12] Quantum computer simulation of critical mean-field systems: Third-order exceptional point and K — https://arxiv.org/abs/2612.05713
-- [2026-12] A tensor is all you need: resolving quantum field theory to four loops and beyond — https://arxiv.org/abs/2612.06299
+- [2026-12] A digital twin of non-equilibrium flow in a strongly interacting Fermi gas — https://arxiv.org/abs/2612.04514v1
+- [2026-12] Quantum computer simulation of critical mean-field systems: Third-order exceptional point and K — https://arxiv.org/abs/2612.05713v1
+- [2026-12] A tensor is all you need: resolving quantum field theory to four loops and beyond — https://arxiv.org/abs/2612.06299v1
 
 ---
 
 ### Quantum Information Theory (`quantum-information`)
 
-**Corpus size:** 384 papers
+**Corpus size:** 411 papers
 
 **Recent papers:**
 
-- [2026-12] Freeriding on Entanglement Distillation to Achieve Quantum Network Tomography — https://arxiv.org/abs/2612.00714
-- [2026-12] The success probability of quantum teleportation based on the elegant joint measurement — https://arxiv.org/abs/2612.03022
-- [2026-12] Second-order classical capacity of entanglement-breaking quantum channels — https://arxiv.org/abs/2612.05246
+- [2026-12] Learning Verifiable Entanglement Witnesses in High-Dimensional Systems — https://arxiv.org/abs/2612.01217v1
+- [2026-12] The success probability of quantum teleportation based on the elegant joint measurement — https://arxiv.org/abs/2612.03022v1
+- [2026-12] Characterization of equal-entanglement subspaces — https://arxiv.org/abs/2612.03033v1
 
 ---
 
 ### Surveys & Taxonomies (`survey`)
 
-**Corpus size:** 268 papers
+**Corpus size:** 287 papers
 
 **Recent papers:**
 
-- [2026-11] Quantum-Assisted Counterfactual Regret Minimization for Bounded-Payoff Imperfect-Information Ga — https://arxiv.org/abs/2611.14182
-- [2026-11] Quantum Computing for Entanglement Asymmetry and the Quantum Mpemba Effect in Field Theory — https://arxiv.org/abs/2611.05987
-- [2026-11] Zero noise extrapolation of transport coefficients — https://arxiv.org/abs/2611.05481
+- [2026-12] Quarkonium in the Quark-Gluon Plasma — https://arxiv.org/abs/2612.02109v1
+- [2026-12] qibocal-mcp: connecting LLM agents to an open-source calibration framework for superconducting  — https://arxiv.org/abs/2612.01515v1
+- [2026-12] On Benchmarking Quantum Algorithms Without Quantum Computers — https://arxiv.org/abs/2612.01736v1
 
 ---
 
 ### Quantum Software & Tools (`quantum-software`)
 
-**Corpus size:** 160 papers
+**Corpus size:** 163 papers
 
 **Recent papers:**
 
-- [2026-12] QPUTwin: Calibration-Faithful, Service-Oriented Digital Twins of Trapped-Ion and Superconductin — https://arxiv.org/abs/2612.00700
-- [2026-12] Harness or Fine-Tuning? Execution-Verified Agents for Qiskit-to-CUDA-Q Porting — https://arxiv.org/abs/2612.04403
-- [2026-12] Nonlinear amplitude transformations on unknown quantum states: the standard QSVT phase factors  — https://arxiv.org/abs/2612.03372
+- [2026-12] QPUTwin: Calibration-Faithful, Service-Oriented Digital Twins of Trapped-Ion and Superconductin — https://arxiv.org/abs/2612.00700v1
+- [2026-12] Freeriding on Entanglement Distillation to Achieve Quantum Network Tomography — https://arxiv.org/abs/2612.00714v1
+- [2026-12] Nonlinear amplitude transformations on unknown quantum states: the standard QSVT phase factors  — https://arxiv.org/abs/2612.03372v1
+
+---
+
+### Application (`application`)
+
+**Corpus size:** 10 papers
+
+**Recent papers:**
+
+- [2026-01] A local sequence alignment approach to recognizing fixed poetic forms across languages. — https://doi.org/10.1371/journal.pone.0340514
+- [2026-01] Assessment of the consistency between YouTube videos and scientific evidence on paediatric myop — https://doi.org/10.1371/journal.pone.0357587
+- [2026-01] First person – Fabienne Dreier — https://europepmc.org/article/pmc/PMC13602369
 
 ---
 
