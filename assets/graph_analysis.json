@@ -1,167 +1,148 @@
 {
  "categories": [
   {
-   "id": "application",
-   "name": "application",
-   "count": 10,
-   "trajectory": {
-    "2026": 10
-   },
-   "momentum": {
-    "id": "application",
-    "name": "Application",
-    "total": 10,
-    "recent": 10,
-    "prior": 0,
-    "growth_pct": null,
-    "recent_share": 1.0,
-    "papers_per_month": 0.8,
-    "score": 100.0
-   }
-  },
-  {
    "id": "quantum-algorithms",
    "name": "Quantum Algorithms & Complexity",
-   "count": 1134,
+   "count": 1132,
    "trajectory": {
     "2013": 1,
     "2014": 1,
     "2023": 30,
     "2024": 108,
-    "2025": 140,
-    "2026": 854
+    "2025": 139,
+    "2026": 853
    },
    "momentum": {
     "id": "quantum-algorithms",
     "name": "Quantum Algorithms",
-    "total": 1134,
-    "recent": 869,
-    "prior": 134,
-    "growth_pct": 548.5,
-    "recent_share": 0.766,
-    "papers_per_month": 72.4,
-    "score": 625.1
+    "total": 1132,
+    "recent": 868,
+    "prior": 133,
+    "growth_pct": 552.6,
+    "recent_share": 0.767,
+    "papers_per_month": 72.3,
+    "score": 629.3
    }
   },
   {
    "id": "quantum-cryptography",
    "name": "Quantum Cryptography & Communication",
-   "count": 1466,
+   "count": 1460,
    "trajectory": {
     "2023": 28,
     "2024": 185,
     "2025": 242,
-    "2026": 1011
+    "2026": 1005
    },
    "momentum": {
     "id": "quantum-cryptography",
     "name": "Quantum Cryptography",
-    "total": 1466,
-    "recent": 1030,
+    "total": 1460,
+    "recent": 1024,
     "prior": 250,
-    "growth_pct": 312.0,
-    "recent_share": 0.703,
-    "papers_per_month": 85.8,
-    "score": 382.3
+    "growth_pct": 309.6,
+    "recent_share": 0.701,
+    "papers_per_month": 85.3,
+    "score": 379.7
    }
   },
   {
    "id": "quantum-error-correction",
    "name": "Quantum Error Correction",
-   "count": 464,
+   "count": 461,
    "trajectory": {
     "2012": 1,
     "2014": 1,
     "2023": 2,
     "2024": 8,
     "2025": 17,
-    "2026": 435
+    "2026": 432
    },
    "momentum": {
     "id": "quantum-error-correction",
     "name": "Quantum Error Correction",
-    "total": 464,
-    "recent": 437,
+    "total": 461,
+    "recent": 434,
     "prior": 16,
-    "growth_pct": 2631.2,
-    "recent_share": 0.942,
-    "papers_per_month": 36.4,
-    "score": 2725.4
+    "growth_pct": 2612.5,
+    "recent_share": 0.941,
+    "papers_per_month": 36.2,
+    "score": 2706.6
    }
   },
   {
    "id": "quantum-hardware",
    "name": "Quantum Hardware & Architecture",
-   "count": 483,
+   "count": 480,
    "trajectory": {
     "2019": 1,
     "2022": 1,
     "2023": 6,
     "2024": 7,
     "2025": 43,
-    "2026": 424
+    "2026": 422
    },
    "momentum": {
     "id": "quantum-hardware",
     "name": "Quantum Hardware",
-    "total": 483,
-    "recent": 432,
+    "total": 480,
+    "recent": 430,
     "prior": 35,
-    "growth_pct": 1134.3,
-    "recent_share": 0.894,
-    "papers_per_month": 36.0,
-    "score": 1223.7
+    "growth_pct": 1128.6,
+    "recent_share": 0.896,
+    "papers_per_month": 35.8,
+    "score": 1218.2
    }
   },
   {
    "id": "quantum-information",
    "name": "Quantum Information Theory",
-   "count": 411,
+   "count": 407,
    "trajectory": {
     "2023": 3,
     "2024": 5,
     "2025": 10,
-    "2026": 393
+    "2026": 389
    },
    "momentum": {
     "id": "quantum-information",
     "name": "Quantum Information",
-    "total": 411,
-    "recent": 394,
+    "total": 407,
+    "recent": 390,
     "prior": 9,
-    "growth_pct": 4277.8,
-    "recent_share": 0.959,
-    "papers_per_month": 32.8,
-    "score": 4373.7
+    "growth_pct": 4233.3,
+    "recent_share": 0.958,
+    "papers_per_month": 32.5,
+    "score": 4329.1
    }
   },
   {
    "id": "quantum-machine-learning",
    "name": "Quantum Machine Learning",
-   "count": 931,
+   "count": 928,
    "trajectory": {
     "2016": 1,
-    "2023": 22,
+    "2023": 21,
     "2024": 124,
     "2025": 198,
-    "2026": 586
+    "2026": 584
    },
    "momentum": {
     "id": "quantum-machine-learning",
     "name": "Quantum Machine Learning",
-    "total": 931,
-    "recent": 606,
+    "total": 928,
+    "recent": 604,
     "prior": 189,
-    "growth_pct": 220.6,
+    "growth_pct": 219.6,
     "recent_share": 0.651,
-    "papers_per_month": 50.5,
-    "score": 285.7
+    "papers_per_month": 50.3,
+    "score": 284.7
    }
   },
   {
    "id": "quantum-simulation",
    "name": "Quantum Simulation",
-   "count": 426,
+   "count": 416,
    "trajectory": {
     "2007": 1,
     "2019": 2,
@@ -169,46 +150,46 @@
     "2022": 1,
     "2023": 3,
     "2024": 16,
-    "2025": 31,
-    "2026": 371
+    "2025": 30,
+    "2026": 362
    },
    "momentum": {
     "id": "quantum-simulation",
     "name": "Quantum Simulation",
-    "total": 426,
-    "recent": 377,
-    "prior": 26,
-    "growth_pct": 1350.0,
+    "total": 416,
+    "recent": 368,
+    "prior": 25,
+    "growth_pct": 1372.0,
     "recent_share": 0.885,
-    "papers_per_month": 31.4,
-    "score": 1438.5
+    "papers_per_month": 30.7,
+    "score": 1460.5
    }
   },
   {
    "id": "quantum-software",
    "name": "Quantum Software & Tools",
-   "count": 163,
+   "count": 162,
    "trajectory": {
     "2024": 1,
     "2025": 1,
-    "2026": 161
+    "2026": 160
    },
    "momentum": {
     "id": "quantum-software",
     "name": "Quantum Software",
-    "total": 163,
-    "recent": 161,
+    "total": 162,
+    "recent": 160,
     "prior": 1,
-    "growth_pct": 16000.0,
+    "growth_pct": 15900.0,
     "recent_share": 0.988,
-    "papers_per_month": 13.4,
-    "score": 16098.8
+    "papers_per_month": 13.3,
+    "score": 15998.8
    }
   },
   {
    "id": "survey",
    "name": "Surveys & Taxonomies",
-   "count": 287,
+   "count": 284,
    "trajectory": {
     "2012": 3,
     "2014": 1,
@@ -224,13 +205,13 @@
    "momentum": {
     "id": "survey",
     "name": "Survey",
-    "total": 287,
+    "total": 284,
     "recent": 247,
     "prior": 13,
     "growth_pct": 1800.0,
-    "recent_share": 0.861,
+    "recent_share": 0.87,
     "papers_per_month": 20.6,
-    "score": 1886.1
+    "score": 1887.0
    }
   }
  ],
@@ -238,12 +219,12 @@
   {
    "id": "application",
    "name": "Application",
-   "count": 390
+   "count": 401
   },
   {
    "id": "development",
    "name": "Development",
-   "count": 190
+   "count": 189
   },
   {
    "id": "evaluation",
@@ -251,34 +232,24 @@
    "count": 5
   },
   {
-   "id": "hybrid",
-   "name": "hybrid",
-   "count": 9
-  },
-  {
    "id": "method",
    "name": "Method",
-   "count": 2506
-  },
-  {
-   "id": "non-agentic",
-   "name": "non-agentic",
-   "count": 10
+   "count": 2486
   },
   {
    "id": "review",
    "name": "Reviews & Surveys",
-   "count": 249
+   "count": 248
   },
   {
    "id": "systems",
    "name": "Systems & Technology",
-   "count": 394
+   "count": 392
   },
   {
    "id": "theory",
    "name": "Theory",
-   "count": 2022
+   "count": 2009
   }
  ],
  "timeline": [
@@ -290,12 +261,12 @@
   [
    "2012-01",
    "survey",
-   "hybrid"
+   "application"
   ],
   [
    "2012-01",
    "survey",
-   "hybrid"
+   "application"
   ],
   [
    "2012-08",
@@ -305,7 +276,7 @@
   [
    "2012-10",
    "survey",
-   "hybrid"
+   "application"
   ],
   [
    "2013-04",
@@ -320,7 +291,7 @@
   [
    "2014-01",
    "survey",
-   "hybrid"
+   "theory"
   ],
   [
    "2014-11",
@@ -335,7 +306,7 @@
   [
    "2018-01",
    "survey",
-   "hybrid"
+   "application"
   ],
   [
    "2018-01",
@@ -345,7 +316,7 @@
   [
    "2019-02",
    "survey",
-   "hybrid"
+   "application"
   ],
   [
    "2019-07",
@@ -365,7 +336,7 @@
   [
    "2020-01",
    "survey",
-   "hybrid"
+   "review"
   ],
   [
    "2021-08",
@@ -634,11 +605,6 @@
   ],
   [
    "2023-10",
-   "quantum-machine-learning",
-   "method"
-  ],
-  [
-   "2023-10",
    "survey",
    "review"
   ],
@@ -3875,7 +3841,7 @@
   [
    "2025-01",
    "survey",
-   "hybrid"
+   "application"
   ],
   [
    "2025-01",
@@ -5001,11 +4967,6 @@
    "2025-06",
    "quantum-machine-learning",
    "theory"
-  ],
-  [
-   "2025-06",
-   "quantum-simulation",
-   "method"
   ],
   [
    "2025-06",
@@ -5241,11 +5202,6 @@
    "2025-08",
    "quantum-algorithms",
    "method"
-  ],
-  [
-   "2025-08",
-   "quantum-algorithms",
-   "theory"
   ],
   [
    "2025-08",
@@ -6679,53 +6635,38 @@
   ],
   [
    "2026-01",
-   "application",
-   "non-agentic"
+   "quantum-algorithms",
+   "application"
   ],
   [
    "2026-01",
-   "application",
-   "non-agentic"
+   "quantum-algorithms",
+   "application"
   ],
   [
    "2026-01",
-   "application",
-   "non-agentic"
+   "quantum-algorithms",
+   "application"
   ],
   [
    "2026-01",
-   "application",
-   "non-agentic"
+   "quantum-algorithms",
+   "application"
   ],
   [
    "2026-01",
-   "application",
-   "non-agentic"
+   "quantum-algorithms",
+   "application"
   ],
   [
    "2026-01",
-   "application",
-   "non-agentic"
+   "quantum-algorithms",
+   "application"
   ],
   [
    "2026-01",
-   "application",
-   "non-agentic"
-  ],
-  [
-   "2026-01",
-   "application",
-   "non-agentic"
-  ],
-  [
-   "2026-01",
-   "application",
-   "non-agentic"
-  ],
-  [
-   "2026-01",
-   "application",
-   "non-agentic"
+   "quantum-algorithms",
+   "development"
   ],
   [
    "2026-01",
@@ -6826,6 +6767,21 @@
    "2026-01",
    "quantum-algorithms",
    "method"
+  ],
+  [
+   "2026-01",
+   "quantum-algorithms",
+   "method"
+  ],
+  [
+   "2026-01",
+   "quantum-algorithms",
+   "method"
+  ],
+  [
+   "2026-01",
+   "quantum-algorithms",
+   "systems"
   ],
   [
    "2026-01",
@@ -7734,11 +7690,6 @@
   ],
   [
    "2026-02",
-   "quantum-error-correction",
-   "method"
-  ],
-  [
-   "2026-02",
    "quantum-hardware",
    "systems"
   ],
@@ -7766,11 +7717,6 @@
    "2026-02",
    "quantum-hardware",
    "theory"
-  ],
-  [
-   "2026-02",
-   "quantum-information",
-   "application"
   ],
   [
    "2026-02",
@@ -7855,11 +7801,6 @@
   [
    "2026-02",
    "quantum-machine-learning",
-   "method"
-  ],
-  [
-   "2026-02",
-   "quantum-machine-learning",
    "review"
   ],
   [
@@ -8219,16 +8160,6 @@
   ],
   [
    "2026-03",
-   "quantum-algorithms",
-   "theory"
-  ],
-  [
-   "2026-03",
-   "quantum-algorithms",
-   "theory"
-  ],
-  [
-   "2026-03",
    "quantum-cryptography",
    "application"
   ],
@@ -9061,11 +8992,6 @@
    "2026-03",
    "quantum-machine-learning",
    "theory"
-  ],
-  [
-   "2026-03",
-   "quantum-simulation",
-   "method"
   ],
   [
    "2026-03",
@@ -9410,21 +9336,6 @@
   [
    "2026-04",
    "quantum-algorithms",
-   "method"
-  ],
-  [
-   "2026-04",
-   "quantum-algorithms",
-   "method"
-  ],
-  [
-   "2026-04",
-   "quantum-algorithms",
-   "theory"
-  ],
-  [
-   "2026-04",
-   "quantum-algorithms",
    "theory"
   ],
   [
@@ -10065,11 +9976,6 @@
   [
    "2026-04",
    "quantum-information",
-   "development"
-  ],
-  [
-   "2026-04",
-   "quantum-information",
    "method"
   ],
   [
@@ -10356,11 +10262,6 @@
    "2026-04",
    "quantum-machine-learning",
    "theory"
-  ],
-  [
-   "2026-04",
-   "quantum-simulation",
-   "method"
   ],
   [
    "2026-04",
@@ -10750,11 +10651,6 @@
   [
    "2026-05",
    "quantum-algorithms",
-   "method"
-  ],
-  [
-   "2026-05",
-   "quantum-algorithms",
    "theory"
   ],
   [
@@ -10976,11 +10872,6 @@
    "2026-05",
    "quantum-cryptography",
    "systems"
-  ],
-  [
-   "2026-05",
-   "quantum-cryptography",
-   "theory"
   ],
   [
    "2026-05",
@@ -11680,16 +11571,6 @@
   [
    "2026-05",
    "quantum-simulation",
-   "method"
-  ],
-  [
-   "2026-05",
-   "quantum-simulation",
-   "method"
-  ],
-  [
-   "2026-05",
-   "quantum-simulation",
    "review"
   ],
   [
@@ -12139,16 +12020,6 @@
   ],
   [
    "2026-06",
-   "quantum-algorithms",
-   "theory"
-  ],
-  [
-   "2026-06",
-   "quantum-algorithms",
-   "theory"
-  ],
-  [
-   "2026-06",
    "quantum-cryptography",
    "application"
   ],
@@ -12464,21 +12335,6 @@
   ],
   [
    "2026-06",
-   "quantum-cryptography",
-   "theory"
-  ],
-  [
-   "2026-06",
-   "quantum-cryptography",
-   "theory"
-  ],
-  [
-   "2026-06",
-   "quantum-error-correction",
-   "method"
-  ],
-  [
-   "2026-06",
    "quantum-error-correction",
    "method"
   ],
@@ -12675,11 +12531,6 @@
   [
    "2026-06",
    "quantum-hardware",
-   "systems"
-  ],
-  [
-   "2026-06",
-   "quantum-hardware",
    "theory"
   ],
   [
@@ -12695,11 +12546,6 @@
   [
    "2026-06",
    "quantum-information",
-   "method"
-  ],
-  [
-   "2026-06",
-   "quantum-information",
    "theory"
   ],
   [
@@ -12776,16 +12622,6 @@
    "2026-06",
    "quantum-information",
    "theory"
-  ],
-  [
-   "2026-06",
-   "quantum-information",
-   "theory"
-  ],
-  [
-   "2026-06",
-   "quantum-machine-learning",
-   "method"
   ],
   [
    "2026-06",
@@ -13145,17 +12981,7 @@
   [
    "2026-06",
    "quantum-simulation",
-   "method"
-  ],
-  [
-   "2026-06",
-   "quantum-simulation",
    "theory"
-  ],
-  [
-   "2026-06",
-   "quantum-software",
-   "development"
   ],
   [
    "2026-06",
@@ -14174,11 +14000,6 @@
   ],
   [
    "2026-07",
-   "quantum-cryptography",
-   "theory"
-  ],
-  [
-   "2026-07",
    "quantum-error-correction",
    "application"
   ],
@@ -14186,11 +14007,6 @@
    "2026-07",
    "quantum-error-correction",
    "development"
-  ],
-  [
-   "2026-07",
-   "quantum-error-correction",
-   "method"
   ],
   [
    "2026-07",
@@ -16114,11 +15930,6 @@
   ],
   [
    "2026-08",
-   "quantum-algorithms",
-   "theory"
-  ],
-  [
-   "2026-08",
    "quantum-cryptography",
    "application"
   ],
@@ -16436,16 +16247,6 @@
    "2026-08",
    "quantum-cryptography",
    "method"
-  ],
-  [
-   "2026-08",
-   "quantum-cryptography",
-   "theory"
-  ],
-  [
-   "2026-08",
-   "quantum-cryptography",
-   "theory"
   ],
   [
    "2026-08",
@@ -17195,11 +16996,6 @@
   [
    "2026-08",
    "quantum-hardware",
-   "systems"
-  ],
-  [
-   "2026-08",
-   "quantum-hardware",
    "theory"
   ],
   [
@@ -17796,11 +17592,6 @@
    "2026-08",
    "quantum-machine-learning",
    "theory"
-  ],
-  [
-   "2026-08",
-   "quantum-simulation",
-   "method"
   ],
   [
    "2026-08",
@@ -18715,16 +18506,6 @@
   [
    "2026-09",
    "quantum-algorithms",
-   "method"
-  ],
-  [
-   "2026-09",
-   "quantum-algorithms",
-   "method"
-  ],
-  [
-   "2026-09",
-   "quantum-algorithms",
    "theory"
   ],
   [
@@ -21301,16 +21082,6 @@
    "2026-09",
    "quantum-machine-learning",
    "theory"
-  ],
-  [
-   "2026-09",
-   "quantum-simulation",
-   "method"
-  ],
-  [
-   "2026-09",
-   "quantum-simulation",
-   "method"
   ],
   [
    "2026-09",
@@ -24941,11 +24712,6 @@
    "2026-10",
    "quantum-machine-learning",
    "theory"
-  ],
-  [
-   "2026-10",
-   "quantum-simulation",
-   "method"
   ],
   [
    "2026-10",
@@ -29141,7 +28907,7 @@
  "venues": [
   {
    "name": "arXiv (Cornell University)",
-   "papers": 289
+   "papers": 283
   },
   {
    "name": "Zenodo (CERN European Organization for Nuclear Research)",
@@ -29203,10 +28969,10 @@
  "keyword_bursts": [
   {
    "keyword": "stabilizer code",
-   "recent": 112,
-   "total": 116,
+   "recent": 110,
+   "total": 114,
    "burst_score": 1.22,
-   "recent_share": 0.0245
+   "recent_share": 0.0243
   },
   {
    "keyword": "photonic qubit",
@@ -29224,24 +28990,24 @@
   },
   {
    "keyword": "fidelity",
-   "recent": 498,
-   "total": 546,
+   "recent": 496,
+   "total": 544,
    "burst_score": 1.15,
-   "recent_share": 0.1091
+   "recent_share": 0.1096
   },
   {
    "keyword": "quantum error correction",
-   "recent": 366,
-   "total": 404,
+   "recent": 362,
+   "total": 400,
    "burst_score": 1.15,
-   "recent_share": 0.0802
+   "recent_share": 0.08
   },
   {
    "keyword": "logical qubit",
    "recent": 166,
    "total": 183,
    "burst_score": 1.15,
-   "recent_share": 0.0364
+   "recent_share": 0.0367
   },
   {
    "keyword": "topological qubit",
@@ -29252,59 +29018,59 @@
   },
   {
    "keyword": "quantum simulation",
-   "recent": 399,
-   "total": 447,
+   "recent": 390,
+   "total": 437,
    "burst_score": 1.13,
-   "recent_share": 0.0874
+   "recent_share": 0.0862
   },
   {
    "keyword": "surface code",
-   "recent": 172,
-   "total": 194,
+   "recent": 170,
+   "total": 192,
    "burst_score": 1.12,
-   "recent_share": 0.0377
-  },
-  {
-   "keyword": "tomography",
-   "recent": 171,
-   "total": 194,
-   "burst_score": 1.12,
-   "recent_share": 0.0375
-  },
-  {
-   "keyword": "benchmark",
-   "recent": 675,
-   "total": 773,
-   "burst_score": 1.11,
-   "recent_share": 0.1479
+   "recent_share": 0.0376
   },
   {
    "keyword": "quantum information",
-   "recent": 470,
-   "total": 534,
+   "recent": 467,
+   "total": 531,
    "burst_score": 1.11,
-   "recent_share": 0.103
+   "recent_share": 0.1032
+  },
+  {
+   "keyword": "tomography",
+   "recent": 168,
+   "total": 191,
+   "burst_score": 1.11,
+   "recent_share": 0.0371
   },
   {
    "keyword": "magic state",
-   "recent": 43,
-   "total": 49,
+   "recent": 42,
+   "total": 48,
    "burst_score": 1.11,
-   "recent_share": 0.0094
+   "recent_share": 0.0093
+  },
+  {
+   "keyword": "benchmark",
+   "recent": 671,
+   "total": 769,
+   "burst_score": 1.1,
+   "recent_share": 0.1483
   },
   {
    "keyword": "quantum channel",
-   "recent": 218,
-   "total": 250,
+   "recent": 216,
+   "total": 248,
    "burst_score": 1.1,
-   "recent_share": 0.0478
+   "recent_share": 0.0477
   },
   {
    "keyword": "quantum repeater",
    "recent": 82,
    "total": 94,
    "burst_score": 1.1,
-   "recent_share": 0.018
+   "recent_share": 0.0181
   }
  ]
 }

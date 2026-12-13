@@ -302,7 +302,6 @@
 - [2026] **Good Stabilizer Codes from Shallow Clifford Circuits with Random Matchings** [[paper](https://arxiv.org/abs/2608.18536)]
 - [2026] **Hardness of approximation for minimum-weight decoding of two-dimensional topological quantum codes** [[paper](https://arxiv.org/abs/2608.17109)]
 - [2026] **Improved Quantum Algorithms for Subset Sum and k-SUM** [[paper](https://arxiv.org/abs/2608.07309)]
-- [2026] **Improved Quantum Algorithms for Subset Sum and k-SUM** [[paper](https://arxiv.org/abs/2608.07309)]
 - [2026] **Iterative Interpolation Schedules for Quantum Approximate Optimization Algorithm** *ACM Transactions on Quantum Computing* [[paper](https://doi.org/10.1145/3815778)]
 - [2026] **Learning Clifford-structured quantum unitaries and Hamiltonians** [[paper](https://arxiv.org/abs/2608.09912)]
 - [2026] **Near-Optimal Gap Amplification for Nonnegative Unentangled Quantum Proofs** [[paper](https://arxiv.org/abs/2608.07986)]
@@ -367,7 +366,6 @@
 - [2026] **Collision Resistance of Single-Layer Neural Nets** [[paper](https://arxiv.org/abs/2606.03807)]
 - [2026] **Configurable Algorithms for Histopathologic Cancer Detection on Quantum Hardware** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2606.21752)]
 - [2026] **Exponential Quantum Space Advantage for Approximating Max-kSAT in the Streaming Setting** [[paper](https://arxiv.org/abs/2606.05366)]
-- [2026] **Exponential Quantum Space Advantage for Approximating Max-kSAT in the Streaming Setting** [[paper](https://arxiv.org/abs/2606.05366)]
 - [2026] **Faster algorithm for achieving minimal-size quantum decision diagrams** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2606.24789)]
 - [2026] **Genuine Global Kochen-Specker Contextuality as Classical Coordination Cost** [[paper](https://arxiv.org/abs/2606.23577)]
 - [2026] **N-K UNIVERSAL COMPUTER AND HARD COMPUTING PROBLEMS** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20735293)]
@@ -375,7 +373,6 @@
 - [2026] **Probabilistically Checking Quantum Proofs, with Interaction** [[paper](https://arxiv.org/abs/2606.09588)]
 - [2026] **Quantum Advantage in Tolerant Junta Testing** [[paper](https://arxiv.org/abs/2606.23194)]
 - [2026] **Quantum amplitude estimation for Wright–Fisher parameter inference: Theoretical query complexity advantages conditional on efficient oracle construction** *International Journal of Modern Physics C* [[paper](https://doi.org/10.1142/s0129183126430047)]
-- [2026] **Quantum Kravchuk Transform using \mathfrak{su}(2) fast-forwarding** [[paper](https://arxiv.org/abs/2606.08443)]
 - [2026] **Quantum Kravchuk Transform using \mathfrak{su}(2) fast-forwarding** [[paper](https://arxiv.org/abs/2606.08443)]
 - [2026] **Quantum Lazy Sampling and Path Recording for Any Group** [[paper](https://arxiv.org/abs/2606.30281)]
 - [2026] **Quantum Machine Learning for Robotics: A Comprehensive Review of Algorithms, Applications, and Future Directions** [[paper](https://doi.org/10.65218/jius.2026.13)]
@@ -419,7 +416,6 @@
 - [2026] **Learning and Generating Mixed States Prepared by Shallow Channel Circuits** [[paper](https://arxiv.org/abs/2604.01197)]
 - [2026] **On quantum functionals for higher-order tensors** [[paper](https://arxiv.org/abs/2604.18283)]
 - [2026] **Parity \notin QAC0 \iff QAC0 is Fourier-Concentrated** [[paper](https://arxiv.org/abs/2604.02793)]
-- [2026] **Parity \notin QAC0 \iff QAC0 is Fourier-Concentrated** [[paper](https://arxiv.org/abs/2604.02793)]
 - [2026] **Partial oracles quantum algorithm framework -- Part I: Analysis of in-place operations** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2604.21788)]
 - [2026] **Quantum embedding of graphs for subgraph counting** [[paper](https://arxiv.org/abs/2604.18754)]
 - [2026] **Quantum polymorphism characterisation of commutativity gadgets in all quantum models** [[paper](https://arxiv.org/abs/2604.01408)]
@@ -437,7 +433,6 @@
 - [2026] **A Perfectly Distributable Quantum-Classical Algorithm for Estimating Triangular Balance in a Signed Edge Stream** [[paper](https://arxiv.org/abs/2603.16029)]
 - [2026] **Certifying and learning local quantum Hamiltonians** [[paper](https://arxiv.org/abs/2603.29809)]
 - [2026] **Classical simulability of quantum circuits followed by sparse classical post-processing** [[paper](https://arxiv.org/abs/2603.05920)]
-- [2026] **Complexity of Quadratic Bosonic Hamiltonian Simulation: \mathsf{BQP}-Completeness and \mathsf{PostBQP}-Hardness** [[paper](https://arxiv.org/abs/2603.26561)]
 - [2026] **Complexity of Quadratic Bosonic Hamiltonian Simulation: \mathsf{BQP}-Completeness and \mathsf{PostBQP}-Hardness** [[paper](https://arxiv.org/abs/2603.26561)]
 - [2026] **Exponential Separation of Quantum and Classical One-Way Numbers-on-Forehead Communication** [[paper](https://arxiv.org/abs/2603.22795)]
 - [2026] **Fractal Correction Engine Applied to Integer Factorization: A Comprehensive Investigation of Classical Period-Finding and Its Fundamental Limits** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18945844)]
@@ -457,7 +452,6 @@
 - [2026] **Random tensor isomorphism under orthogonal and unitary actions** [[paper](https://arxiv.org/abs/2603.27128)]
 - [2026] **Risk Analysis of Information Security Violations and Vulnerabilities in Information Processing Systems: Grover's Algorithm** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.18865592)]
 - [2026] **RotorMap and Quantum Fingerprints of DNA Sequences via Rotary Position Embeddings** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2603.22245)]
-- [2026] **Search-Driven Clause Learning for Product-State Quantum k-SAT (PRODSAT-QSAT)** [[paper](https://arxiv.org/abs/2603.20038)]
 - [2026] **Search-Driven Clause Learning for Product-State Quantum k-SAT (PRODSAT-QSAT)** [[paper](https://arxiv.org/abs/2603.20038)]
 - [2026] **The color code, the surface code, and the transversal CNOT: NP-hardness of minimum-weight decoding** [[paper](https://arxiv.org/abs/2603.22064)]
 - [2026] **Towards Exponential Quantum Improvements in Solving Cardinality-Constrained Binary Optimization** [[paper](https://arxiv.org/abs/2603.14744)]
@@ -523,7 +517,6 @@
 - [2025] **Editorial: Realizing quantum utility: grand challenges of secure & trustworthy quantum computing** *Frontiers in Computer Science* [[paper](https://doi.org/10.3389/fcomp.2025.1693260)]
 - [2025] **Quantum-Enhanced Artificial Intelligence: Framework for Hybrid Computing and Natural Language Processing** *International Journal For Multidisciplinary Research* [[paper](https://doi.org/10.36948/ijfmr.2025.v07i05.69408)]
 - [2025] **Solving Linear Systems of Equations with the Quantum HHL Algorithm: A Tutorial on the Physical and Mathematical Foundations for Undergraduate Students** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2509.16640)]
-- [2025] **Sublinear Classical-to-Quantum Data Encoding Using n-Toffoli Gates** [[paper](https://arxiv.org/abs/2505.06054)]
 - [2025] **Sublinear Classical-to-Quantum Data Encoding Using n-Toffoli Gates** [[paper](https://arxiv.org/abs/2505.06054)]
 - [2025] **Test of System Stability on Quantum Computer** [[paper](https://doi.org/10.1109/mmar65820.2025.11150962)]
 - [2025] **On the quantum circuit model of a kind of quantum adiabatic evolution** *Quantum Information Processing* [[paper](https://doi.org/10.1007/s11128-025-04850-2)]
@@ -829,7 +822,6 @@
 - [2026] **A New Method For Manipulating Circuits, Application To Quantum Adders** [[paper](https://arxiv.org/abs/2609.26591)]
 - [2026] **A Quantum Circuit for Gaussian Elimination** [[paper](https://arxiv.org/abs/2609.28901)]
 - [2026] **A quantum representation of π fragmentation functions through variational quantum circuits** [[paper](https://arxiv.org/abs/2609.20557)]
-- [2026] **A quantum representation of π fragmentation functions through variational quantum circuits** [[paper](https://arxiv.org/abs/2609.20557)]
 - [2026] **A Width-Matched Comparison of Hybrid Quantum-Classical Self-Supervised Learning for Fingerprint Recognition** [[paper](https://arxiv.org/abs/2609.39172)]
 - [2026] **Algebraic Operator Decomposition: A Partitioned Architecture for Noise-Resilient Quantum Computing** [[paper](https://arxiv.org/abs/2609.04076)]
 - [2026] **All causally separable quantum processes are quantum circuits with classical control of causal order** [[paper](https://arxiv.org/abs/2609.20774)]
@@ -844,7 +836,6 @@
 - [2026] **Evaluating the Effect of the Order of Optimization Passes in Quantum Circuit Optimization** [[paper](https://arxiv.org/abs/2609.29406)]
 - [2026] **Evaluation-efficient quantum architecture search with ZX-calculus-based topological reuse** [[paper](https://arxiv.org/abs/2609.29098)]
 - [2026] **Explicit block encodings of rate matrices for simulating polymerization kinetics on quantum computers** [[paper](https://arxiv.org/abs/2609.08432)]
-- [2026] **Exponential quantum speedup for \mathbb{F}_3^n-Subset-Sum? Or, rigorous classical algorithms for Binary-Error LWE** [[paper](https://arxiv.org/abs/2609.40321)]
 - [2026] **Exponential quantum speedup for \mathbb{F}_3^n-Subset-Sum? Or, rigorous classical algorithms for Binary-Error LWE** [[paper](https://arxiv.org/abs/2609.40321)]
 - [2026] **Fault-tolerant cost of shallow QAOA on near-symmetric optimization problems** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2609.39922)]
 - [2026] **Feature-Adaptive Fusion in Hybrid Quantum-Classical Neural Networks for Robust Biomedical Image Classification** [[paper](https://arxiv.org/abs/2609.15267)]
@@ -1021,7 +1012,6 @@
 - [2026] **Second-Order FALQON Parameter Transfer for the Max-Cut Problem on 3-Regular Graphs** [[paper](https://arxiv.org/abs/2605.04253)]
 - [2026] **Shortest Path in Pauli Forest -- An Algorithm for Decomposing Pauli Exponentials to Quantum Circuits** [[paper](https://arxiv.org/abs/2605.03545)]
 - [2026] **Structural f-divergence: Tight universal bounds for cost function moments and gradients in parameterized quantum circuits** [[paper](https://arxiv.org/abs/2605.18051)]
-- [2026] **Structural f-divergence: Tight universal bounds for cost function moments and gradients in parameterized quantum circuits** [[paper](https://arxiv.org/abs/2605.18051)]
 - [2026] **Variational Quantum Models for Knowledge Graph Embeddings on NISQ Devices** [[paper](https://arxiv.org/abs/2605.28723)]
 - [2026] **Zero-shot Quantum Neural Architecture Search** [[paper](https://arxiv.org/abs/2605.27410)]
 - [2026] **Reversible Computing Foundations in Quantum Computation: From Classical Logic to Quantum Algorithms** *Advances in intelligent systems research/Advances in Intelligent Systems Research* [[paper](https://doi.org/10.2991/978-94-6239-678-4_33)]
@@ -1032,7 +1022,6 @@
 - [2026] **Computing the free energy of quantum Coulomb gases and molecules via quantum Gibbs sampling** [[paper](https://arxiv.org/abs/2604.15263)]
 - [2026] **Database Reordering for Compact Grover Oracles with ESOP Minimization** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2604.06578)]
 - [2026] **Efficient n-qubit entangling operations via a superconducting quantum router** [[paper](https://arxiv.org/abs/2604.15432)]
-- [2026] **Efficient n-qubit entangling operations via a superconducting quantum router** [[paper](https://arxiv.org/abs/2604.15432)]
 - [2026] **Explicit Quantum Search Algorithm for the Densest k-Subgraph Problem** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2604.27782)]
 - [2026] **Exploring Quantum-Enhanced AI Models in Distributed Cloud Systems** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.19660283)]
 - [2026] **Exponentially-improved effective descriptions of physical bosonic systems** [[paper](https://arxiv.org/abs/2604.18720)]
@@ -1042,7 +1031,6 @@
 - [2026] **Large-Scale Quantum Circuit Simulation on HPC Cluster via Cache Blocking, Boosting, and Gate Fusion Optimization** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2604.12256)]
 - [2026] **Learning error suppression strategies for dynamic quantum circuits** [[paper](https://arxiv.org/abs/2604.18734)]
 - [2026] **On the importance of hyperparameters in initializing parameterized quantum circuits** [[paper](https://arxiv.org/abs/2604.21266)]
-- [2026] **Polylogarithmic-Weight Dicke States in QAC^0 and Arbitrary Symmetric States in QAC^0_f** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2604.15298)]
 - [2026] **Polylogarithmic-Weight Dicke States in QAC^0 and Arbitrary Symmetric States in QAC^0_f** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2604.15298)]
 - [2026] **Q-LINK: Quantum Layerwise Information Residual Network via a Messenger Qubit for Barren Plateaus Mitigation** [[paper](https://arxiv.org/abs/2604.11831)]
 - [2026] **QMC-Net: Data-Aware Quantum Representations for Remote Sensing Image Classification** [[paper](https://arxiv.org/abs/2604.11817)]
@@ -1087,6 +1075,7 @@
 - [2026] **FPGA Acceleration of Quantum Circuit Primitives: Fixed-Point Microcoded Design and CPU Comparison** [[paper](https://doi.org/10.1109/icecte69292.2026.11429464)]
 - [2026] **Improving Decision Diagram-Based Quantum Circuit Simulation Using Static Variable Ordering and Multinode Ring Communication** *IEEE Transactions on Quantum Engineering* [[paper](https://doi.org/10.1109/tqe.2026.3654543)]
 - [2026] **Iterative Matrix Product State Simulation for Scalable Grover's Algorithm** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2601.03832)]
+- [2026] **Mixed methods investigation into provision of family rooms and support for parents admitted to psychiatric inpatient units and their children: Study protocol.** *MED* [[paper](https://doi.org/10.1371/journal.pone.0355693)]
 - [2026] **Novel Algorithm for Adaptive Circuit Construction for Quantum Kernel Methods** *Lecture notes in computer science* [[paper](https://doi.org/10.1007/978-3-032-22221-3_42)]
 - [2026] **On the Practicality of Quantum Sieving Algorithms for the Shortest Vector Problem** *Lecture notes in computer science* [[paper](https://arxiv.org/abs/2410.13759)]
 - [2026] **qfusion-opt: Profile-Informed Gate Scheduling and Fusion Optimization for Accelerating Quantum Circuit Simulation** *IEEE Transactions on Computer-Aided Design of Integrated Circuits and Systems* [[paper](https://doi.org/10.1109/tcad.2026.3680784)]
@@ -1099,6 +1088,7 @@
 - [2026] **Quantum-Inspired Algorithms beyond Unitary Circuits: the Laplace Transform** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2601.17724)]
 - [2026] **Simulation-Based Comparison of Classical Linear Search and Grover’s Quantum Algorithm** *Lecture notes in networks and systems* [[paper](https://doi.org/10.1007/978-3-032-24810-7_15)]
 - [2026] **Spectral Properties as Universal Predictors of Quantum Gate Performance: Discovery of Perfect Correlation in Quantum Phase Estimation** *Preprints.org* [[paper](https://doi.org/10.20944/preprints202601.0796.v1)]
+- [2026] **Youth insights on menstrual health and hygiene in Burkina Faso; a comparison of written versus spoken qualitative text.** *MED* [[paper](https://doi.org/10.1371/journal.pgph.0006804)]
 - [2026] **Quantum Algorithmic Modelling: Mathematical Formulation and Simulation of Shor and Grover for Cryptographic Security Evaluation** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.7430698)]
 
 ##### 2025
@@ -1263,10 +1253,20 @@
 ##### 2026
 
 - [2026] **Application and optimization of quantum-powered generative models for job shop scheduling in semiconductor manufacturing** *Journal of Industrial Information Integration* [[paper](https://doi.org/10.1016/j.jii.2026.101115)]
+- [2026] **A local sequence alignment approach to recognizing fixed poetic forms across languages.** *MED* [[paper](https://doi.org/10.1371/journal.pone.0340514)]
+- [2026] **Assessment of the consistency between YouTube videos and scientific evidence on paediatric myopia control.** *MED* [[paper](https://doi.org/10.1371/journal.pone.0357587)]
+- [2026] **First person – Fabienne Dreier** *PMC* [[paper](https://europepmc.org/article/pmc/PMC13602369)]
+- [2026] **Practical guide to structuring the Background section in clinical and epidemiological studies.** *MED* [[paper](https://doi.org/10.1186/s12998-026-00643-1)]
+- [2026] **Practical guide to structuring the Discussion section in clinical and epidemiological studies.** *MED* [[paper](https://doi.org/10.1186/s12998-026-00645-z)]
+- [2026] **Representation of drug addiction in Pakistani print media: A Latent Dirichlet Allocation analysis.** *MED* [[paper](https://doi.org/10.1371/journal.pone.0356760)]
 
 [⬆ Back to top](#paper-list)
 
 #### Development
+
+##### 2026
+
+- [2026] **Quantitative assessment of china's policies on the online sale of prescription drugs.** *MED* [[paper](https://doi.org/10.1371/journal.pone.0358484)]
 
 ##### 2024
 
@@ -1275,6 +1275,10 @@
 [⬆ Back to top](#paper-list)
 
 #### Systems & Technology
+
+##### 2026
+
+- [2026] **Unmasking conversational bias in AI multiagent systems.** *MED* [[paper](https://doi.org/10.1371/journal.pone.0355458)]
 
 ##### 2025
 
@@ -1640,7 +1644,6 @@
 - [2026] **MDQEC-QAS: Meta-Decoding for Quantum Error Correction with Hardware-Aware VQC Search and Confidence-Gated Recovery** [[paper](https://arxiv.org/abs/2607.10707)]
 - [2026] **Minimal Counterexamples of the MacWilliams Extension Theorem for Stabilizer Codes** [[paper](https://arxiv.org/abs/2607.26214)]
 - [2026] **Nishimori Threshold Estimation for Bayesian Inference and \mathbb{Z}_q Surface Code Decoding** [[paper](https://arxiv.org/abs/2607.18374)]
-- [2026] **Nishimori Threshold Estimation for Bayesian Inference and \mathbb{Z}_q Surface Code Decoding** [[paper](https://arxiv.org/abs/2607.18374)]
 - [2026] **Noise-resilient and Scalable Quantum Error Correction for Nuclear Spin Qubits in Silicon with Electron Shuttling** [[paper](https://arxiv.org/abs/2607.27527)]
 - [2026] **Numerical Modeling of Quasiparticle-Induced Dissipation in Fluxonium Qubits** [[paper](https://arxiv.org/abs/2607.24946)]
 - [2026] **QAdapt: A Noise-Adaptive Neural Pre-Decoding Framework for Quantum Error Correction** [[paper](https://arxiv.org/abs/2607.28422)]
@@ -1661,7 +1664,6 @@
 - [2026] **Bunny Codes: Broadening Superconducting Quantum Error Correction Capability through Advanced Control Engineering** [[paper](https://arxiv.org/abs/2606.22853)]
 - [2026] **Chutes and Ladders: Dynamical Automorphisms via the ZX-Calculus** [[paper](https://arxiv.org/abs/2606.02542)]
 - [2026] **Demystifying Objectivity with Operator Algebra Quantum Error Correction** [[paper](https://arxiv.org/abs/2606.06588)]
-- [2026] **Efficient Magic State Cultivation for \sqrt{T} Gates** [[paper](https://arxiv.org/abs/2606.10430)]
 - [2026] **Efficient Magic State Cultivation for \sqrt{T} Gates** [[paper](https://arxiv.org/abs/2606.10430)]
 - [2026] **Efficient Magic State Factory Via Transversal Non-Clifford Gate** [[paper](https://arxiv.org/abs/2606.16199)]
 - [2026] **Hybrid Clifford Codes via Operator Algebra Quantum Error Correction and Projective Representation Theory** [[paper](https://arxiv.org/abs/2606.02531)]
@@ -1729,7 +1731,6 @@
 - [2026] **Velocity-Enabled Quantum Computing with Neutral Atoms** [[paper](https://arxiv.org/abs/2603.15561)]
 - [2026] **CQM: Cyclic Qubit Mappings** [[paper](https://arxiv.org/abs/2602.20123)]
 - [2026] **Quantum Error Correction and Dynamical Decoupling: Better Together or Apart?** [[paper](https://arxiv.org/abs/2602.19042)]
-- [2026] **Qudit stabiliser codes for \mathbb{Z}_N lattice gauge theories with matter** [[paper](https://arxiv.org/abs/2602.20661)]
 - [2026] **Qudit stabiliser codes for \mathbb{Z}_N lattice gauge theories with matter** [[paper](https://arxiv.org/abs/2602.20661)]
 - [2026] **A dataset of publications and patents on quantum error correction (1995-2025).** *MED* [[paper](https://doi.org/10.1016/j.dib.2026.113149)]
 - [2026] **Designing and Simulating Quantum LDPC Codes for Superconducting Qubits** *KTH Publication Database DiVA (KTH Royal Institute of Technology)* [[paper](https://urn.kb.se/resolve?urn=urn:nbn:se:uu:diva-590258)]
@@ -2237,7 +2238,6 @@
 - [2026] **Interface phases and dynamics in two-dimensional quantum magnets: A "holographic" approach from universality to quantum simulation** [[paper](https://arxiv.org/abs/2608.12312)]
 - [2026] **Ion trap on borosilicate substrate with integrated femtosecond-laser-written waveguide** [[paper](https://arxiv.org/abs/2608.13207)]
 - [2026] **Mid-circuit ground-state cooling and ancilla readout in the omg architecture** [[paper](https://arxiv.org/abs/2608.13181)]
-- [2026] **Mid-circuit ground-state cooling and ancilla readout in the omg architecture** [[paper](https://arxiv.org/abs/2608.13181)]
 - [2026] **Minimization of micromotion for nanoparticles in a Paul trap** [[paper](https://arxiv.org/abs/2608.21011)]
 - [2026] **Neutral atom quantum computing** [[paper](https://arxiv.org/abs/2608.30783)]
 - [2026] **PaQit: Energy-Runtime-Fidelity Co-Optimization for Neutral Atom Quantum Computers** [[paper](https://arxiv.org/abs/2608.02815)]
@@ -2311,7 +2311,6 @@
 - [2026] **Simulation of Two-qubit Gate Variability and Fidelity of Spin Qubits Built on Nanosheet Technology** [[paper](https://arxiv.org/abs/2606.32030)]
 - [2026] **Suppressing Intrinsic Spin-Phonon Errors in Trapped-Ion Quantum Simulation** [[paper](https://arxiv.org/abs/2606.15518)]
 - [2026] **Suppression of Quasiparticle Poisoning to 10^{-11} Levels in Superconducting Qubits via Infrared Shielding** [[paper](https://arxiv.org/abs/2606.07339)]
-- [2026] **Suppression of Quasiparticle Poisoning to 10^{-11} Levels in Superconducting Qubits via Infrared Shielding** [[paper](https://arxiv.org/abs/2606.07339)]
 - [2026] **Tensor-Network-Based Distributed Quantum Dynamics on Independent Quantum Computers** [[paper](https://arxiv.org/abs/2606.11579)]
 - [2026] **The SQU, TriQ, and SevenQ: Standard Hardware for the Origami ISA** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20581486)]
 - [2026] **Cryogenic Time-Division-Multiplexed Voltage Control for Scalable Trapped-Ion Quantum Processors** [[paper](https://arxiv.org/abs/2605.17824)]
@@ -2382,10 +2381,6 @@
 ##### 2022
 
 - [2022] **Scaling of the quantum approximate optimization algorithm on superconducting qubit based hardware** *Quantum* [[paper](https://doi.org/10.22331/q-2022-12-07-870)]
-
-##### 
-
-- [] **Measuring and suppressing superconducting qubit populations** [[paper](https://doi.org/10.14264/a1c7ce2)]
 
 [⬆ Back to top](#paper-list)
 
@@ -2712,7 +2707,6 @@
 - [2026] **Optimizing Entanglement Distillation Policies via Markov Decision Process Formulation** [[paper](https://arxiv.org/abs/2606.14908)]
 - [2026] **Quantum Illumination with Symmetry-Constrained Random Unitaries** [[paper](https://arxiv.org/abs/2606.15586)]
 - [2026] **Quantum learning with a single-atom sensor** [[paper](https://arxiv.org/abs/2606.15071)]
-- [2026] **Λ\bar Λ spin correlations in high-energy collisions from quantum channels: an open quantum system view of hadronization** [[paper](https://arxiv.org/abs/2606.30737)]
 - [2026] **Analytical Investigation of Two-Spin Entanglement Generated by Different Types of Bosonic Environments** [[paper](https://arxiv.org/abs/2605.28898)]
 - [2026] **Asymptotic Limits of Entanglement Transmission** [[paper](https://arxiv.org/abs/2605.23443)]
 - [2026] **Entanglement in quantum channel discrimination: sometimes less is more** [[paper](https://arxiv.org/abs/2605.31519)]
@@ -2805,7 +2799,6 @@
 - [2026] **Robust characterization of quantum memory in superconducting qubits** *Physical Review A* [[paper](https://doi.org/10.1103/jwmn-b6th)]
 - [2026] **Scalable Operating Strategies for Spin-Based Quantum Processors in Silicon** *UNSWorks (University of New South Wales, Sydney, Australia)* [[paper](https://hdl.handle.net/1959.4/109054)]
 - [2026] **Tripartite Entanglement in e^+ e^- \to t \bar{t} Z** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2606.11296)]
-- [2026] **Tripartite Entanglement in e^+ e^- \to t \bar{t} Z** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2606.11296)]
 - [2026] **Discrete and Continuous Wigner Functions in Open Quantum Systems: Non-Markovian and Thermodynamic Effects** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2605.29717)]
 - [2026] **Quantum-enhanced Network Tomography** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2604.25194)]
 - [2026] **Modulator-free frequency-bin entanglement certification over multimode channels** [[paper](https://doi.org/10.1117/12.3079739)]
@@ -2837,7 +2830,6 @@
 ##### 2026
 
 - [2026] **Quantum Tomography of Fermion Pairs in e^+e^- Collisions: Longitudinal Beam Polarization Effects** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2602.02719)]
-- [2026] **Quantum Tomography of Fermion Pairs in e^+e^- Collisions: Longitudinal Beam Polarization Effects** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2602.02719)]
 
 ##### 2023
 
@@ -2849,7 +2841,6 @@
 
 ##### 2026
 
-- [2026] **Quantum Tomography and Entanglement in Semi-Leptonic h\to VV^* Decays at Higher Orders** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2604.16218)]
 - [2026] **Quantum Tomography and Entanglement in Semi-Leptonic h\to VV^* Decays at Higher Orders** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2604.16218)]
 - [2026] **Chip-Integrated Broadband Multi-Photon Source for Wavelength-Multiplexed Quantum Networks** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2603.09397)]
 
@@ -2966,7 +2957,6 @@
 - [2026] **A Rydberg atom array coupled to a high-cooperativity optical cavity** [[paper](https://arxiv.org/abs/2610.20889)]
 - [2026] **An efficient Hamiltonian-based quantum algorithm for characters of the symmetric group** [[paper](https://arxiv.org/abs/2610.05752)]
 - [2026] **Analog quantum simulation of φ^4 field theory with a superconducting transmission line** [[paper](https://arxiv.org/abs/2610.11071)]
-- [2026] **Analog quantum simulation of φ^4 field theory with a superconducting transmission line** [[paper](https://arxiv.org/abs/2610.11071)]
 - [2026] **Demonstration of subspace-search variational quantum eigensolver using photonic orbital angular momentum qudits** [[paper](https://arxiv.org/abs/2610.11026)]
 - [2026] **Dissipation-Enabled Operator-Norm Locality Bounds for Bose-Hubbard Hamiltonians** [[paper](https://arxiv.org/abs/2610.01669)]
 - [2026] **Exact first-detection probability in a locally monitored solvable quantum circuit** [[paper](https://arxiv.org/abs/2610.01703)]
@@ -3048,10 +3038,8 @@
 - [2026] **Matrix Holography on an Optical Lattice** [[paper](https://arxiv.org/abs/2609.05613)]
 - [2026] **Momentum-Space-Engineered Spatial Photonic Ising Machine for Long-Range Interactions** [[paper](https://arxiv.org/abs/2609.07297)]
 - [2026] **MORE Thermal Gauge Theories at Finite θ and μ from Real-Time Quantum Simulation** [[paper](https://arxiv.org/abs/2609.38569)]
-- [2026] **MORE Thermal Gauge Theories at Finite θ and μ from Real-Time Quantum Simulation** [[paper](https://arxiv.org/abs/2609.38569)]
 - [2026] **Near-optimal quantum simulation of lattice Lindbladian dynamics** [[paper](https://arxiv.org/abs/2609.36203)]
 - [2026] **No-go theorems for dual Hamiltonians of Non-Abelian Lattice Gauge Theories** [[paper](https://arxiv.org/abs/2609.39780)]
-- [2026] **Non-abelian quantum cellular automata: 1{+}1-dimensional SU(2) Yang--Mills with fermions** [[paper](https://arxiv.org/abs/2609.30285)]
 - [2026] **Non-abelian quantum cellular automata: 1{+}1-dimensional SU(2) Yang--Mills with fermions** [[paper](https://arxiv.org/abs/2609.30285)]
 - [2026] **Nonorthogonal variational quantum simulation for quantum chemistry** [[paper](https://arxiv.org/abs/2609.29337)]
 - [2026] **Observable-targeted variational quantum simulation of Hamiltonian dynamics** [[paper](https://arxiv.org/abs/2609.24794)]
@@ -3098,7 +3086,6 @@
 - [2026] **Engineering two-qubit gates via anisotropic exchange in germanium spin qubits** [[paper](https://arxiv.org/abs/2608.16716)]
 - [2026] **Exact and Efficient Circuit Construction for Block Encoding Matrix Polynomials** [[paper](https://arxiv.org/abs/2608.15161)]
 - [2026] **Exploring the Relaxation Landscape of a 2D Quantum Magnet on a 256-Qubit Processor** [[paper](https://arxiv.org/abs/2608.07178)]
-- [2026] **Exponential-in-N_c^2 cost reduction of product-formula-based quantum simulations of quantum chromodynamics** [[paper](https://arxiv.org/abs/2608.21258)]
 - [2026] **Exponential-in-N_c^2 cost reduction of product-formula-based quantum simulations of quantum chromodynamics** [[paper](https://arxiv.org/abs/2608.21258)]
 - [2026] **Fast-forwarding quantum algorithms for weakly nonlinear dissipative differential equations and beyond** [[paper](https://arxiv.org/abs/2608.25822)]
 - [2026] **Gate-Efficient Implementation of the Query-Optimal Time-Dependent Hamiltonian Simulation** [[paper](https://arxiv.org/abs/2608.30629)]
@@ -3191,7 +3178,6 @@
 - [2026] **Measuring Non-Stabilizerness in an SU(2) Lattice Gauge Theory** [[paper](https://arxiv.org/abs/2606.14842)]
 - [2026] **Multimode Cavities for Quantum Science** *University of Chicago* [[paper](https://doi.org/10.6082/pk56z-mec90)]
 - [2026] **Photonic Analog Quantum Simulation of (1+1)-Dimensional U(1) Lattice Gauge Theory with Dynamical Matter** [[paper](https://arxiv.org/abs/2606.02756)]
-- [2026] **Photonic Analog Quantum Simulation of (1+1)-Dimensional U(1) Lattice Gauge Theory with Dynamical Matter** [[paper](https://arxiv.org/abs/2606.02756)]
 - [2026] **Practical Estimation of Trotter Error for Hamiltonian Simulation** [[paper](https://arxiv.org/abs/2606.30738)]
 - [2026] **Quantum algorithms for viscosity solutions to nonlinear Hamilton–Jacobi equations based on an entropy penalization method** *Proceedings of the National Academy of Sciences* [[paper](https://doi.org/10.1073/pnas.2607144123)]
 - [2026] **Quantum simulation of neutrino oscillations with bosonic encoding** [[paper](https://arxiv.org/abs/2606.18755)]
@@ -3209,7 +3195,6 @@
 - [2026] **Beyond Unitary Quantum Simulation: Open-System Approaches to Quantum Chemistry toward Quantum Advantage** [[paper](https://arxiv.org/abs/2605.15277)]
 - [2026] **Bridging Krylov Complexity and Universal Analog Quantum Simulator** [[paper](https://arxiv.org/abs/2605.07668)]
 - [2026] **Digital Quantum Simulation of the quantum β-FPUT Lattice: Formulation and Resource Estimation** [[paper](https://arxiv.org/abs/2605.28206)]
-- [2026] **Digital Quantum Simulation of the quantum β-FPUT Lattice: Formulation and Resource Estimation** [[paper](https://arxiv.org/abs/2605.28206)]
 - [2026] **Fast, accurate, high-resolution simulation of large-scale Fermi-Hubbard models on a digital quantum processor** [[paper](https://arxiv.org/abs/2605.04025)]
 - [2026] **Fibonacci many-body scars in a decorated Rule-54 quantum cellular automaton** [[paper](https://arxiv.org/abs/2605.18622)]
 - [2026] **Mid-Circuit Measurements for Clifford Noise Reduction in Hamiltonian Simulations** [[paper](https://arxiv.org/abs/2605.06792)]
@@ -3217,7 +3202,6 @@
 - [2026] **Near-Optimal Quantum Time Evolution Circuits via Provably Convergent Compression** [[paper](https://arxiv.org/abs/2605.17067)]
 - [2026] **On Performance and Limitations of NISQ Hardware for Simulations of Quantum Wave Packet Dynamics** [[paper](https://arxiv.org/abs/2605.20078)]
 - [2026] **Permutation Matrix Representation for Quantum Simulation: Comparative Resource Analysis** [[paper](https://arxiv.org/abs/2605.29279)]
-- [2026] **Quantum dynamics of two XX interacting PT-symmetric non-Hermitian qubits: enhancement of quantum annealing** [[paper](https://arxiv.org/abs/2605.13008)]
 - [2026] **Quantum dynamics of two XX interacting PT-symmetric non-Hermitian qubits: enhancement of quantum annealing** [[paper](https://arxiv.org/abs/2605.13008)]
 - [2026] **Scalable Measurement-Based Quantum Simulation Patterns for Benchmarking** [[paper](https://arxiv.org/abs/2605.12502)]
 - [2026] **The Quantum Hamiltonian Analysis Toolkit: Lowering the Barrier to Quantum Computing with Hamiltonians** [[paper](https://arxiv.org/abs/2605.11162)]
@@ -3233,7 +3217,6 @@
 - [2026] **Hybrid Quantum-Classical Algorithm for Hamiltonian Simulation** [[paper](https://arxiv.org/abs/2604.05881)]
 - [2026] **MonteQ: A Monte Carlo Tree Search Based Quantum Circuit Synthesis Framework** [[paper](https://arxiv.org/abs/2604.19029)]
 - [2026] **Non-normality and dissipation in Markovian quantum dynamics: Implications for quantum simulation** [[paper](https://arxiv.org/abs/2604.16869)]
-- [2026] **Observation of glueball excitations and string breaking in a 2+1D \mathbb{Z}_2 lattice gauge theory on a trapped-ion quantum computer** [[paper](https://arxiv.org/abs/2604.07435)]
 - [2026] **Observation of glueball excitations and string breaking in a 2+1D \mathbb{Z}_2 lattice gauge theory on a trapped-ion quantum computer** [[paper](https://arxiv.org/abs/2604.07435)]
 - [2026] **Programming long-range interactions in analog quantum simulators** [[paper](https://arxiv.org/abs/2604.22483)]
 - [2026] **qSHIFT: An Adaptive Sampling Protocol for Higher-Order Quantum Simulation** [[paper](https://arxiv.org/abs/2604.26263)]
@@ -3258,7 +3241,6 @@
 - [2026] **Realizing the Emery Model in Optical Lattices for Quantum Simulation of Cuprates and Nickelates** [[paper](https://arxiv.org/abs/2603.11037)]
 - [2026] **Robust high-order quantum simulation using finite-width pulses** [[paper](https://arxiv.org/abs/2603.15502)]
 - [2026] **Scalable quantum resources with short-range interacting spin-\frac12 chains** [[paper](https://arxiv.org/abs/2603.17071)]
-- [2026] **Scalable quantum resources with short-range interacting spin-\frac12 chains** [[paper](https://arxiv.org/abs/2603.17071)]
 - [2026] **Symmetric Trotterization in digital quantum simulation of quantum spin dynamics** [[paper](https://arxiv.org/abs/2603.07903)]
 - [2026] **Trotter Scars: Trotter Error Suppression in Quantum Simulation** [[paper](https://arxiv.org/abs/2603.29857)]
 - [2026] **Entanglement-Induced Resilience of Quantum Dynamics** [[paper](https://arxiv.org/abs/2602.20987)]
@@ -3279,7 +3261,6 @@
 - [2025] **Quantum Simulation Programming via Typing** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2509.17343)]
 - [2025] **Microwave engineering of tunable spin interactions with superconducting qubits** *Applied Physics Letters* [[paper](https://arxiv.org/abs/2505.16286)]
 - [2025] **Simulating electron transfer on noisy quantum computers** *Nature Communications* [[paper](https://arxiv.org/abs/2508.18141)]
-- [2025] **Kibble-Zurek dynamical scaling hypothesis in the Google analog-digital quantum simulator of the XX model** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2506.10771)]
 - [2025] **Kibble-Zurek dynamical scaling hypothesis in the Google analog-digital quantum simulator of the XX model** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2506.10771)]
 - [2025] **Benchmarking digital–analog quantum computation for the inhomogeneous two-body Ising model** *Quantum Science and Technology* [[paper](https://doi.org/10.1088/2058-9565/add8b6)]
 - [2025] **Single photon coherent Ising machines for constrained optimization problems** *Quantum Science and Technology* [[paper](https://doi.org/10.1088/2058-9565/addde5)]
@@ -3978,7 +3959,6 @@
 - [2026] **Quantum–AI for High-Dimensional Learning: Graph Neural Networks, Topological Data Analysis, Tensor Networks, and Sparse Predictive Modelling** *International Journal of Academic and Industrial Research Innovations(IJAIRI)* [[paper](https://doi.org/10.62311/nesx/rpj2-30062026)]
 - [2026] **Shallow Quantum Circuits for Deep Chemistry via Valence Bond Embeddings** [[paper](https://arxiv.org/abs/2606.26882)]
 - [2026] **Symmetries and overparametrization properties of Hamiltonian variational ansatzes for the (1+1)d \mathbb{Z}_2 lattice gauge theory** [[paper](https://arxiv.org/abs/2606.05719)]
-- [2026] **Symmetries and overparametrization properties of Hamiltonian variational ansatzes for the (1+1)d \mathbb{Z}_2 lattice gauge theory** [[paper](https://arxiv.org/abs/2606.05719)]
 - [2026] **Tailor Made Embeddings for Quantum Machine Learning** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2606.26312)]
 - [2026] **Tree-Structured Commutativity Packing in Adaptive Variational Quantum Simulation: Measurement Overhead and Representation Limits** [[paper](https://arxiv.org/abs/2606.13387)]
 - [2026] **Variational Quantum Eigensolver-Based Quantum Bootstrap Embedding for Molecules** [[paper](https://arxiv.org/abs/2606.17095)]
@@ -4071,7 +4051,6 @@
 - [2026] **Scalable Quantum Machine Learning via Multi-layer Fully-Connected Variational Quantum Circuits** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2602.16623)]
 - [2026] **Spectral Phase Encoding for Quantum Kernel Methods** [[paper](https://arxiv.org/abs/2602.19644)]
 - [2026] **Stochastic Neural Networks for Quantum Devices** [[paper](https://arxiv.org/abs/2602.22241)]
-- [2026] **σ-VQE: Excited-state preparation of quantum many-body scars with shallow circuits** [[paper](https://arxiv.org/abs/2602.20881)]
 - [2026] **A Hybrid Quantum-Classical Machine Learning Framework for Early and Accurate Diagnosis of Chronic Diseases** *Preprints.org* [[paper](https://doi.org/10.20944/preprints202601.0376.v1)]
 - [2026] **A Hybrid Quantum-Enhanced Sandwich Convolutional Neural Network for Medical Image Classification** *Current Bioinformatics* [[paper](https://doi.org/10.2174/0115748936418250251104114256)]
 - [2026] **Enhancing credit scoring with hybrid quantum machine learning architectures** *eNTUKhPIIR Repository (Kharkiv Polytechnic Institute)* [[paper](https://repository.kpi.kharkov.ua/handle/KhPI-Press/103810)]
@@ -4282,7 +4261,6 @@
 - [2023] **Experimental Benchmarking of Quantum Machine Learning Classifiers** [[paper](https://doi.org/10.1109/icspis60075.2023.10343811)]
 - [2023] **Financial fraud detection: A comparative study of quantum machine learning models** *International Journal of Quantum Information* [[paper](https://doi.org/10.1142/s0219749923500442)]
 - [2023] **Towards Transfer Learning for Large-Scale Image Classification Using Annealing-based Quantum Boltzmann Machines** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2311.15966)]
-- [2023] **Approximately Equivariant Quantum Neural Network for p4m Group Symmetries in Images** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2310.02323)]
 - [2023] **Approximately Equivariant Quantum Neural Network for p4m Group Symmetries in Images** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2310.02323)]
 - [2023] **Hybrid framework for respiratory lung diseases detection based on classical CNN and quantum classifiers from chest X-rays** *Biomedical Signal Processing and Control* [[paper](https://doi.org/10.1016/j.bspc.2023.105567)]
 - [2023] **Hybrid quantum-classical graph neural networks for tumor classification in digital pathology** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2310.11353)]
@@ -4643,7 +4621,6 @@
 - [2026] **Diversity in Coded TE-QKD Channels: Achieving Infinite Diversity out of Finite System Resources** [[paper](https://arxiv.org/abs/2608.05432)]
 - [2026] **Efficient semi-quantum authenticated key agreement for dual-mode communication of multicast and unicast in smart grids** *Journal of King Saud University - Computer and Information Sciences* [[paper](https://doi.org/10.1007/s44443-026-01220-5)]
 - [2026] **Entanglement assisted quantum (r,δ)-locally recoverable codes** [[paper](https://arxiv.org/abs/2608.17118)]
-- [2026] **Entanglement assisted quantum (r,δ)-locally recoverable codes** [[paper](https://arxiv.org/abs/2608.17118)]
 - [2026] **Entanglement-assisted quantum locally recoverable codes: bounds and constructions with availability** [[paper](https://arxiv.org/abs/2608.09886)]
 - [2026] **Entanglement-Assisted Quantum Locally Recoverable Codes: Bounds, Optimal Constructions, and Achievability** [[paper](https://arxiv.org/abs/2608.06854)]
 - [2026] **EXISTENTIAL STRUCTURAL GEOMETRY OF INFORMATION (RDG-EULER) MO-ADEL** [[paper](https://github.com/mm911224dd-dd/RDG-Euler-Existential-Geometry-Mo-Adel)]
@@ -4652,7 +4629,6 @@
 - [2026] **Fault-tolerant quantum computation cannot be achieved with constant spacetime overhead** [[paper](https://arxiv.org/abs/2608.26272)]
 - [2026] **Fault-Tolerant Quantum Computation with Adversarial Errors** [[paper](https://arxiv.org/abs/2608.16857)]
 - [2026] **From key distribution to direct transmission: a comprehensive review of quantum image security via QKD and QSDC** *Frontiers in Physics* [[paper](https://doi.org/10.3389/fphy.2026.1878327)]
-- [2026] **Geodesic Quantum f-Divergences** [[paper](https://arxiv.org/abs/2608.15833)]
 - [2026] **Geodesic Quantum f-Divergences** [[paper](https://arxiv.org/abs/2608.15833)]
 - [2026] **Improved Quantum Codes with Transversal T Gates** [[paper](https://arxiv.org/abs/2608.24000)]
 - [2026] **Improved Transversal Non-Clifford Gates from Cup Products** [[paper](https://arxiv.org/abs/2609.27801)]
@@ -4709,7 +4685,6 @@
 - [2026] **Four classes of few-weight self-orthogonal codes and their applications for LCD codes and quantum codes** [[paper](https://arxiv.org/abs/2607.07181)]
 - [2026] **High-Performance Reinforcement-Learned BP Decoding of Quantum LDPC Codes** [[paper](https://arxiv.org/abs/2607.24891)]
 - [2026] **Hockey stick f-divergences** [[paper](https://arxiv.org/abs/2607.08760)]
-- [2026] **Hockey stick f-divergences** [[paper](https://arxiv.org/abs/2607.08760)]
 - [2026] **Hybrid Quantum–Classical Anomaly Detection for 5G Roaming Signalling with QKD/QSDC Support** *Future Internet* [[paper](https://doi.org/10.3390/fi18080396)]
 - [2026] **Keyless Covert Communication Over Quantum MACs with General Message Sets** [[paper](https://arxiv.org/abs/2607.08898)]
 - [2026] **Lattice-Induced Key Exchange with Optimized Polynomial Sampling** *Journal of Intelligent Decision Making and Information Science* [[paper](https://doi.org/10.59543/jidmis.v3.926)]
@@ -4753,14 +4728,12 @@
 - [2026] **Asymptotic Compression of Interactive Quantum Communication using Type-Constrained de Finetti Reduction** [[paper](https://arxiv.org/abs/2606.24746)]
 - [2026] **Certification of Network Quantum Sensing** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2606.10700)]
 - [2026] **Constructions of Quantum (r,δ)-LRCs from cyclic codes** [[paper](https://arxiv.org/abs/2606.09522)]
-- [2026] **Constructions of Quantum (r,δ)-LRCs from cyclic codes** [[paper](https://arxiv.org/abs/2606.09522)]
 - [2026] **Digital signature schemes based on code equivalence and syndrome decoding from restricted errors** [[paper](https://arxiv.org/abs/2606.31601)]
 - [2026] **Estimating Fidelity to a Reference Quantum State** [[paper](https://arxiv.org/abs/2606.26034)]
 - [2026] **From Bits to Mixed-Radix Keys: Horner Decomposition, Uniform Sampling, and the Information-Theoretic QKD Interface of the MR-OTP** [[paper](https://arxiv.org/abs/2606.18526)]
 - [2026] **Handbook of Error-Correcting Codes** [[paper](https://arxiv.org/abs/2606.11484)]
 - [2026] **Multidimensional Reconciliation in Continuous-Variable QKD: Review, Coding Schemes, and Open Source Simulation** [[paper](https://arxiv.org/abs/2606.02323)]
 - [2026] **Multiple Quantum Hypothesis Testing: One-Shot Pairwise Bounds and Sharp Asymptotics** [[paper](https://arxiv.org/abs/2606.06246)]
-- [2026] **QEC and EAQEC Codes from Hermitian Sums and Hulls of Cyclic Codes over \mathbb{F}_2 \times (\mathbb{F}_2+v\mathbb{F}_2)** [[paper](https://arxiv.org/abs/2606.02137)]
 - [2026] **QEC and EAQEC Codes from Hermitian Sums and Hulls of Cyclic Codes over \mathbb{F}_2 \times (\mathbb{F}_2+v\mathbb{F}_2)** [[paper](https://arxiv.org/abs/2606.02137)]
 - [2026] **Quantum conditional mutual information and channel capacity** [[paper](https://arxiv.org/abs/2606.25264)]
 - [2026] **Quantum group codes for non-Clifford logic: enhanced decoding, addressability and parallelizability** [[paper](https://arxiv.org/abs/2606.27211)]
@@ -4796,7 +4769,6 @@
 - [2026] **Quantum Meets Statistical-Physical Secrecy: A Novel Hybrid Key Distribution Architecture** [[paper](https://arxiv.org/abs/2605.15247)]
 - [2026] **Selective Placement of Hollow-Core Fibers for QKD and Classical Communication Coexistence** [[paper](https://arxiv.org/abs/2605.10724)]
 - [2026] **Self-Orthogonal Twisted Generalized Reed-Solomon Codes and Their Application to Quantum Error-Correcting Codes** [[paper](https://arxiv.org/abs/2605.23460)]
-- [2026] **Tight Contraction Rates for Primitive Channels under Quantum f-Divergences** [[paper](https://arxiv.org/abs/2605.06452)]
 - [2026] **Tight Contraction Rates for Primitive Channels under Quantum f-Divergences** [[paper](https://arxiv.org/abs/2605.06452)]
 - [2026] **Toward Machine-Checked Post-Quantum Cryptography:Formal Verification of Digital Signature Schemes and Key Encapsulation Mechanisms** *TU/e Research Portal* [[paper](https://research.tue.nl/en/publications/f7469ea1-3786-483c-b71d-6622aaaa8fc7)]
 - [2026] **Universal quantum resource distillation via composite generalised quantum Stein's lemma** [[paper](https://arxiv.org/abs/2605.15174)]
@@ -6073,7 +6045,6 @@
 - [2026] **Matrix Product Operators In The Age of Block Encoding** [[paper](https://arxiv.org/abs/2606.19083)]
 - [2026] **QBugLM: An Agentic Benchmarking Framework for LLM-based Quantum Software Debugging** [[paper](https://arxiv.org/abs/2606.07314)]
 - [2026] **Quantum Divide-and-Conquer for the Traveling Salesman Problem: Surpassing the 2^n Barrier** [[paper](https://arxiv.org/abs/2606.07322)]
-- [2026] **Quantum Divide-and-Conquer for the Traveling Salesman Problem: Surpassing the 2^n Barrier** [[paper](https://arxiv.org/abs/2606.07322)]
 - [2026] **Quantum Multi-Party Threshold Private Set Intersection with Explicit Cardinality Testing** [[paper](https://arxiv.org/abs/2606.27996)]
 - [2026] **Quasilinear Equivalence Checking for Detector Error Models** [[paper](https://arxiv.org/abs/2606.14677)]
 - [2026] **SPICE-Q and Large-Scale Quantum Chip Production** [[paper](https://arxiv.org/abs/2606.17907)]
@@ -6157,6 +6128,10 @@
 - [2024] **The Role of Quantum Computing in Future Big Data Processing: A Comprehensive Review** *Journal of Engineering and Computational Intelligence Review* [[paper](https://jecir.com/index.php/jecir/article/view/16)]
 - [2024] **A Comprehensive Review of Emerging Challenges in Cloud Computing Security** *Journal of Engineering and Computational Intelligence Review* [[paper](https://jecir.com/index.php/jecir/article/view/18)]
 
+##### 2014
+
+- [2014] **Do You Have Some Idea How You Will Study Your Topic? Bridging Topic and Methods** *Writing your Doctoral Dissertation or Thesis Faster: A Proven Map to Success* [[paper](https://doi.org/10.4135/9781506374727.n3)]
+
 [⬆ Back to top](#paper-list)
 
 #### Method
@@ -6192,6 +6167,24 @@
 ##### 2026
 
 - [2026] **Quantum generative adversarial networks: a comprehensive survey of theories, applications, and challenges in the NISQ era** *Quantum Information Processing* [[paper](https://doi.org/10.1007/s11128-026-05186-1)]
+
+##### 2025
+
+- [2025] **Refining Your Research Topic** *Planning Your Research Project: Getting Started* [[paper](https://doi.org/10.4135/9798348839635)]
+
+##### 2019
+
+- [2019] **From your topic to your question** *Academic Skills for Interdisciplinary Studies* [[paper](https://doi.org/10.2307/j.ctvkwnn1t.8)]
+
+##### 2018
+
+- [2018] **Choosing Your Topic** [[paper](https://doi.org/10.4135/9781529768060)]
+
+##### 2012
+
+- [2012] **Identifying Your Dissertation Topic and Your Research Questions** *Writing Your Doctoral Dissertation* [[paper](https://doi.org/10.4324/9780203024577-13)]
+- [2012] **Choosing Your Topic and Designing the Research** *Achieving Success with Your Leadership Project* [[paper](https://doi.org/10.4135/9781446288788.n2)]
+- [2012] **Selecting Your Topic/Adapting Your Work** *Publishing Journal Articles* [[paper](https://doi.org/10.4135/9781446288139.n2)]
 
 [⬆ Back to top](#paper-list)
 
@@ -6458,14 +6451,13 @@
 - [2022] **A Survey on Quantum Reinforcement Learning** [[paper](https://arxiv.org/abs/2211.03464)]
 - [2022] **Quantum Computing: The latest development in computing** *Journal of Survey in Fisheries Science* [[paper](https://doi.org/10.53555/sfs.v9i1.1965)]
 
+##### 2020
+
+- [2020] **Doing Your Literature Review, Forming Original Ideas and Defining Your Research Topic** *Your Research Project* [[paper](https://doi.org/10.4135/9781036233853.n5)]
+
 ##### 2018
 
 - [2018] **Quantum Computing in the NISQ Era and Beyond** *Quantum 2, 79 (2018)* [[paper](https://arxiv.org/abs/1801.00862)]
-
-##### 
-
-- [] **From Quantum Computing to Quantum-inspired Computation for Neuromorphic Advancement -- A Survey** [[paper](https://doi.org/10.36227/techrxiv.24053250.v1)]
-- [] **Navigating the Quantum Computing Threat Landscape for Blockchains: A Comprehensive Survey** [[paper](https://doi.org/10.36227/techrxiv.24136440)]
 
 [⬆ Back to top](#paper-list)
 

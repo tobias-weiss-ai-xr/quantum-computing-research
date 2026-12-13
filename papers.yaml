@@ -768,8 +768,8 @@ papers:
     a domain-specific adaptation of HHL that reformulates tracking from matrix inversion
     to binary ground-state filtering. By replacing high-precision phase estimation
     with a single-ancilla spectral threshold and exploiting the Hamiltonian’s sparsity,
-    we achieve an asymptotic gate complexity of ${{\mathscr{O}}}(\sqrt{N}\log N)$
-    O ( N log N ) , given Hamiltonian dimension N . We validate this approach on LHCb
+    we achieve an asymptotic gate complexity of {{\mathscr{O}}}(\sqrt{N}\log N) O
+    ( N log N ) , given Hamiltonian dimension N . We validate this approach on LHCb
     Monte Carlo events, demonstrating segment finding efficiency highly competitive
     with the classical state-of-the-art methods. Furthermore, we benchmark performance
     using the Quantinuum System Model H2 trapped-ion processor and IBM Heron R3 superconducting
@@ -3955,8 +3955,8 @@ papers:
     languages.
   date: 2026-01
   url: https://doi.org/10.1371/journal.pone.0340514
-  category: application
-  subcategory: non-agentic
+  category: quantum-algorithms
+  subcategory: application
   authors:
   - Plecháč P
   - Šeļa A
@@ -6319,37 +6319,6 @@ papers:
     encoding of bit strings, we develop a method to optimize the Toffoli-count of
     circuits, specially those consisting of multi-controlled-NOT gates.'
   venue: Scientific Reports
-- title: A quantum representation of π fragmentation functions through variational
-    quantum circuits
-  date: 2026-09
-  url: https://arxiv.org/abs/2609.20557
-  category: quantum-algorithms
-  subcategory: method
-  authors:
-  - David F. Rentería-Estrada
-  - Roger J. Hernández-Pinto
-  - Germán Rodrigo
-  - Rodolfo Sassot
-  - German F. R. Sborlini
-  venue: ''
-  code_url: ''
-  project_url: ''
-  abstract: We present a variational quantum-circuit model for fragmentation functions
-    (FFs). Isospin and charge-conjugation symmetries are imposed to construct an independent
-    six-flavor basis describing charged and neutral pion production, while physics-inspired
-    Ansätze, including logarithmic feature maps and mass thresholds, encode the relevant
-    kinematics. This quantum architecture substantially reduces the quantum circuit
-    redundancies and improve optimization convergence. Using the DSS14 pion FF set
-    as a benchmark, we first develop a one-dimensional variational representation
-    (FF-VQR) in the momentum fraction at fixed energy scale, and show how entanglement
-    between quark and gluon FFs yields a significant improvement, with accurate results
-    already obtained using just two variational layers. A spectral analysis further
-    demonstrates that the quantum model achieves high expressivity with a limited
-    number of Fourier modes, supporting its use as a compact non-perturbative parametrization
-    suitable for DGLAP evolution. We then extend the FF-VQR to two dimensions by incorporating
-    the energy-scale dependence. By encoding all flavor channels within a single entangled
-    quantum circuit, the quantum model provides a unified representation with higher
-    accuracy than an independent encoding for each partonic species.
 - title: A quantum representation of π fragmentation functions through variational
     quantum circuits
   date: 2026-09
@@ -13330,37 +13299,6 @@ papers:
     This also raises the possibility that some PDEs may be simulated directly on analog
     quantum systems by using Hamiltonians natural for those quantum systems.
   venue: Quantum Science and Technology
-- title: Analog quantum simulation of φ^4 field theory with a superconducting transmission
-    line
-  date: 2026-10
-  url: https://arxiv.org/abs/2610.11071
-  category: quantum-simulation
-  subcategory: method
-  authors:
-  - Ilan T. Rosen
-  - Neill C. Warrington
-  - Max Hays
-  - Christopher McNally
-  - Joshua Lin
-  venue: ''
-  code_url: ''
-  project_url: ''
-  abstract: Understanding the dynamics of interacting quantum fields remains a fundamental
-    challenge. We propose a superconducting transmission line for analog quantum simulation
-    of (1+1)-dimensional φ^4 field theory. The transmission line comprises fluxonium-like
-    circuit elements whose continuous and unbounded phase variables encode a scalar
-    field without Hilbert-space truncation. Their anharmonic potentials provide strong
-    interactions. Tuning the circuit parameters provides access to two distinct regimes.
-    In the first, the transmission line emulates φ^4 field theory with a single-well
-    potential. We confirm this correspondence through lattice Monte Carlo calculations
-    of the low-energy spectra of both the circuit and lattice φ^4 theory. This regime
-    enables scattering experiments between counter-propagating particle wave packets.
-    The second parameter set yields a double-well potential that emulates φ^4 theory
-    in the symmetry-broken phase and hosts degenerate vacua. Interfaces between the
-    two vacua form topological kinks, and the transmission line can simulate kink-antikink
-    collisions. We present state preparation and measurement protocols for both collision
-    experiments, enabling spatially resolved, real-time studies of particle and soliton
-    scattering in an interacting quantum field theory.
 - title: Analog-Digital Quantum Computing with Quantum Annealing Processors
   date: 2026-03
   url: https://arxiv.org/abs/2603.15534
@@ -14318,33 +14256,6 @@ papers:
     with the non-equivariant model, proving that the equivariance fosters better generalization
     of the model.
   venue: arXiv (Cornell University)
-- title: Approximately Equivariant Quantum Neural Network for p4m Group Symmetries
-    in Images
-  date: 2023-10
-  url: https://arxiv.org/abs/2310.02323
-  category: quantum-machine-learning
-  subcategory: method
-  authors:
-  - Su Yeon Chang
-  - Michele Grossi
-  - Bertrand Le Saux
-  abstract: Quantum Neural Networks (QNNs) are suggested as one of the quantum algorithms
-    which can be efficiently simulated with a low depth on near-term quantum hardware
-    in the presence of noises. However, their performance highly relies on choosing
-    the most suitable architecture of Variational Quantum Algorithms (VQAs), and the
-    problem-agnostic models often suffer issues regarding trainability and generalization
-    power. As a solution, the most recent works explore Geometric Quantum Machine
-    Learning (GQML) using QNNs equivariant with respect to the underlying symmetry
-    of the dataset. GQML adds an inductive bias to the model by incorporating the
-    prior knowledge on the given dataset and leads to enhancing the optimization performance
-    while constraining the search space. This work proposes equivariant Quantum Convolutional
-    Neural Networks (EquivQCNNs) for image classification under planar p4m symmetry,
-    including reflectional and 90^\circ rotational symmetry. We present the results
-    tested in different use cases, such as phase detection of the 2D Ising model and
-    classification of the extended MNIST dataset, and compare them with those obtained
-    with the non-equivariant model, proving that the equivariance fosters better generalization
-    of the model.
-  venue: arXiv (Cornell University)
 - title: Approximation Algorithm for Noisy Quantum Circuit Simulation
   date: 2024-03
   url: https://dx.doi.org/10.23919/date58400.2024.10546657
@@ -15157,8 +15068,8 @@ papers:
     on paediatric myopia control.
   date: 2026-01
   url: https://doi.org/10.1371/journal.pone.0357587
-  category: application
-  subcategory: non-agentic
+  category: quantum-algorithms
+  subcategory: application
   authors:
   - Pérez-Mañá L
   - Ortiz C
@@ -20219,14 +20130,14 @@ papers:
   date: 2018-01
   url: https://doi.org/10.4135/9781529768060
   category: survey
-  subcategory: hybrid
+  subcategory: application
   authors: []
   doi: 10.4135/9781529768060
 - title: Choosing Your Topic and Designing the Research
   date: 2012-01
   url: https://doi.org/10.4135/9781446288788.n2
   category: survey
-  subcategory: hybrid
+  subcategory: application
   authors: []
   doi: 10.4135/9781446288788.n2
   venue: Achieving Success with Your Leadership Project
@@ -22907,31 +22818,6 @@ papers:
     problem. This reveals a sharp transition in the complexity of simulating large
     quantum systems on a quantum computer, as well as in the difference in complexity
     between their simulation on classical and quantum computers.'
-- title: 'Complexity of Quadratic Bosonic Hamiltonian Simulation: \mathsf{BQP}-Completeness
-    and \mathsf{PostBQP}-Hardness'
-  date: 2026-03
-  url: https://arxiv.org/abs/2603.26561
-  category: quantum-algorithms
-  subcategory: theory
-  authors:
-  - Lilith Zschetzsche
-  - Refik Mansuroglu
-  - Norbert Schuch
-  venue: ''
-  code_url: ''
-  project_url: ''
-  abstract: 'The computational complexity of simulating the dynamics of physical quantum
-    systems is a central question at the interface of quantum physics and computer
-    science. In this work, we address this question for the simulation of exponentially
-    large bosonic Hamiltonians with quadratic interactions. We present two results:
-    First, we introduce a broad class of quadratic bosonic problems for which we prove
-    that they are \mathsf{BQP}-complete. Importantly, this class includes two known
-    \mathsf{BQP}-complete problems as special cases: Classical oscillator networks
-    and continuous-time quantum walks. Second, we show that extending the aforementioned
-    class to even more general quadratic Hamiltonians results in a \mathsf{PostBQP}-hard
-    problem. This reveals a sharp transition in the complexity of simulating large
-    quantum systems on a quantum computer, as well as in the difference in complexity
-    between their simulation on classical and quantum computers.'
 - title: Complexity of Quantum Circuits via Sensitivity, Magic, and Coherence
   date: 2024-06
   url: https://doi.org/10.1007/s00220-024-05030-6
@@ -24319,29 +24205,6 @@ papers:
     pure, thereby providing optimal examples. Additionally, the codes presented in
     Constructions 2 and 3 have no bound on their lengths with respect to the field
     size required to obtain these codes.
-- title: Constructions of Quantum (r,δ)-LRCs from cyclic codes
-  date: 2026-06
-  url: https://arxiv.org/abs/2606.09522
-  category: quantum-cryptography
-  subcategory: theory
-  authors:
-  - Rajendra Prasad Rajpurohit
-  - Maheshanand Bhaintwal
-  venue: ''
-  code_url: ''
-  project_url: ''
-  abstract: Classical (r,δ) locally recoverable codes (LRCs) play a central role in
-    distributed data storage systems as they enable an efficient recovery from erasures
-    by accessing a small number of surviving symbols. Motivated by their prospective
-    use in future quantum data storage and by recent theoretical progress on quantum
-    locally recoverable codes (qLRCs), we investigate the construction of qLRCs from
-    classical cyclic (r,δ)-LRCs. Our approach identifies cyclic LRCs whose defining
-    sets satisfy a dual-containing condition, allowing them to serve as valid CSS
-    ingredients. We present three explicit families of (r,δ)-qLRCs, two of which are
-    optimal with respect to the quantum Singleton-like bound, whenever the codes are
-    pure, thereby providing optimal examples. Additionally, the codes presented in
-    Constructions 2 and 3 have no bound on their lengths with respect to the field
-    size required to obtain these codes.
 - title: Context-Aware Battery Health Modelling Using an Entangled Variational Quantum
     Model
   date: 2026-07
@@ -24365,7 +24228,7 @@ papers:
     and high charging rates reduce battery lifespan. Our findings show that the entangled
     VQNN achieves a superior performance, with an Area Under the Receiver Operating
     Characteristic Curve (AUC-ROC) of 0.95, an F1-score of 0.82, and an accuracy of
-    $88.52\%$ . It outperforms baseline models such as Random Forests, Decision Trees,
+    88.52\% . It outperforms baseline models such as Random Forests, Decision Trees,
     Support Vector Machines (SVM) and non-entangled VQNN which achieve AUC-ROC scores
     of 0.94, 0.93, 0.90 and 0.92, respectively. We conclude that entangled quantum
     models improve the representation of latent contextual interactions, which translates
@@ -26946,7 +26809,7 @@ papers:
     epochs. Moreover, a comparative study of full-classical and hybrid quantum neural
     networks is discussed to understand these two approaches’ performance, advantages,
     and disadvantages to deep Q-learning problems, especially on larger-scale maze
-    problems larger than 4 $\times $ × 4.
+    problems larger than 4 \times × 4.
   venue: Quantum Machine Intelligence
 - title: Deep quantum Monte Carlo approach for polaritonic chemistry
   date: 2025-07
@@ -29514,38 +29377,6 @@ papers:
     within a fault-tolerant workflow. These results establish a concrete algorithmic
     blueprint for simulating quantum transport dynamics in nonlinear low-dimensional
     lattice models on fault-tolerant quantum hardware.
-- title: 'Digital Quantum Simulation of the quantum β-FPUT Lattice: Formulation and
-    Resource Estimation'
-  date: 2026-05
-  url: https://arxiv.org/abs/2605.28206
-  category: quantum-simulation
-  subcategory: method
-  authors:
-  - Kiratholly Nandakumar Madhav Sharma
-  - Juan Manuel Aguiar Hualde
-  - Julian van Velzen
-  - Phalgun Lolur
-  venue: ''
-  code_url: ''
-  project_url: ''
-  abstract: Heat conduction in low-dimensional systems exhibits strong deviations
-    from Fourier behavior due to anharmonicity and long-lived vibrational correlations,
-    challenging conventional computational approaches. The β-Fermi--Pasta--Ulam--Tsingou
-    (β-FPUT) chain provides a minimal nonlinear lattice model for studying anomalous
-    transport, yet its quantum real-time dynamics remain difficult to access with
-    classical methods. We develop a first-quantized digital quantum-simulation framework
-    for the quantum β-FPUT lattice, targeting fault-tolerant quantum computers. By
-    working directly with discretized lattice displacements rather than truncated
-    phonon occupation spaces, the approach captures anharmonic interactions while
-    avoiding bosonic encoding overheads. We construct Trotterized circuit blocks for
-    real-time evolution and introduce a Hermitian quadrature decomposition of Fourier-mode
-    displacement operators that enables shallow quantum circuits for mode-resolved
-    displacement correlators. We analyze the quantum resources required for the full
-    simulation and measurement workflow, providing qubit counts, gate complexity,
-    circuit-depth and resource estimates as functions of system size and resolution
-    within a fault-tolerant workflow. These results establish a concrete algorithmic
-    blueprint for simulating quantum transport dynamics in nonlinear low-dimensional
-    lattice models on fault-tolerant quantum hardware.
 - title: Digital quantum state preparation by nucleation
   date: 2026-09
   url: https://arxiv.org/abs/2609.37527
@@ -31021,12 +30852,11 @@ papers:
     to maximize TCNOT concurrency within the available decoder resources. Our evaluation
     shows the trade-off between quantum acceleration and classical decoding cost,
     revealing the limitations of current decoding systems for TCNOT-based FTQC.
-- title: "Do You Have Some Idea How You\n\t\t\t\t\t\tWill Study Your Topic? Bridging\
-    \ Topic and Methods"
+- title: Do You Have Some Idea How You Will Study Your Topic? Bridging Topic and Methods
   date: 2014-01
   url: https://doi.org/10.4135/9781506374727.n3
   category: survey
-  subcategory: hybrid
+  subcategory: theory
   authors: []
   doi: 10.4135/9781506374727.n3
   venue: 'Writing your Doctoral Dissertation or Thesis Faster: A Proven Map to Success'
@@ -31064,7 +30894,7 @@ papers:
   date: 2020-01
   url: https://doi.org/10.4135/9781036233853.n5
   category: survey
-  subcategory: hybrid
+  subcategory: review
   authors: []
   doi: 10.4135/9781036233853.n5
   venue: Your Research Project
@@ -33511,34 +33341,6 @@ papers:
     \sqrt{T}\left| + \right&gt;_L cultivation, incorporating the STAR architecture
     and T gates, for early fault-tolerant quantum computing and its potential to shorten
     gate synthesis in the fully fault-tolerant quantum computing era.
-- title: Efficient Magic State Cultivation for \sqrt{T} Gates
-  date: 2026-06
-  url: https://arxiv.org/abs/2606.10430
-  category: quantum-error-correction
-  subcategory: method
-  authors:
-  - I-Chi Chen
-  - Matheus da Silva Fonseca
-  - Andrew Sornborger
-  venue: ''
-  code_url: ''
-  project_url: ''
-  abstract: Recently, experimental and theoretical quantum error correction methodology
-    has seen remarkable breakthroughs. In particular, magic state cultivation has
-    been shown to simplify magic-state preparation and make it feasible for near-term
-    devices. However, recent research on magic state cultivation has focused primarily
-    on the cultivation of T\left| + \right&gt;_L. Only a few other magic state cultivation
-    methods beyond T\left| + \right&gt;_L have been investigated. Here, we generalize
-    phase kickback checks for magic states at arbitrary Clifford hierarchy levels
-    in specific codes. We provide an example of cultivation of \sqrt{T}\left| + \right&gt;_L
-    in the doubled color code and the corresponding escape strategy using lattice
-    surgery from the color code to large rotated surface codes. Using state vector
-    simulation for un-grown cultivation, we observe a strong consistence between S\left|
-    + \right&gt;_L and \sqrt{T}\left| + \right&gt;_L cultivation's performance on
-    the doubled color code. Finally, we discuss the application of the corresponding
-    \sqrt{T}\left| + \right&gt;_L cultivation, incorporating the STAR architecture
-    and T gates, for early fault-tolerant quantum computing and its potential to shorten
-    gate synthesis in the fully fault-tolerant quantum computing era.
 - title: Efficient Magic State Factory Via Transversal Non-Clifford Gate
   date: 2026-06
   url: https://arxiv.org/abs/2606.16199
@@ -33667,36 +33469,6 @@ papers:
     redundant mutant circuits. Extensive experimental evaluation demonstrates that
     our approach generates a more diverse and representative set of mutants, effectively
     addressing faults that traditional techniques fail to expose.
-- title: Efficient n-qubit entangling operations via a superconducting quantum router
-  date: 2026-04
-  url: https://arxiv.org/abs/2604.15432
-  category: quantum-algorithms
-  subcategory: method
-  authors:
-  - Xuntao Wu
-  - Haoxiong Yan
-  - Gustav Andersson
-  - Alexander Anferov
-  - Christopher R. Conner
-  venue: ''
-  code_url: ''
-  project_url: ''
-  abstract: Quantum algorithms on near-term quantum processors are typically executed
-    using shallow quantum circuits composed of one- and two-qubit gates. However,
-    as circuit depth and gate number increase, gate imperfections and qubit decoherence
-    begin to dominate, limiting algorithmic complexity. An alternative approach is
-    to explore gates involving more than two qubits. In previous work (X. Wu et al.,
-    Physical Review X 14, 041030 (2024)), we demonstrated a new superconducting qubit
-    architecture with user-selectable two-qubit interactions via a reconfigurable
-    router, used to connect pairs of qubits. Here, we leverage this novel architecture
-    to realize programmable and efficient multi-qubit operations involving more than
-    two qubits, resulting in faster preparation of multi-qubit entangled states with
-    good fidelities. We also successfully apply model-free reinforcement learning
-    to perform multi-qubit gates, including training a two-qubit controlled-Z gate
-    as well as three-qubit controlled-SWAP and controlled-controlled-phase (Fredkin
-    and Toffoli) gates. Higher nth-order gates may also be feasible, using our high-connectivity
-    router design. This could provide a more efficient and higher-fidelity implementation
-    of complex quantum algorithms and a more practical approach to quantum computation.
 - title: Efficient Optimization of Variational Quantum Algorithms via Gradient-Free
     Parameter Prediction
   date: 2026-01
@@ -36745,30 +36517,6 @@ papers:
     quantum mechanics. It asks whether a specific boundary-persistence architecture
     survives a set of pre-registered operational tests.'
   venue: Zenodo (CERN European Organization for Nuclear Research)
-- title: Entanglement assisted quantum (r,δ)-locally recoverable codes
-  date: 2026-08
-  url: https://arxiv.org/abs/2608.17118
-  category: quantum-cryptography
-  subcategory: theory
-  authors:
-  - Carlos Galindo
-  - Fernando Hernando
-  - Helena Martín-Cruz
-  - Ryutaroh Matsumoto
-  venue: ''
-  code_url: ''
-  project_url: ''
-  abstract: Quantum (r,δ)-locally recoverable codes are quantum error-correcting codes
-    capable of correcting δ-1 qudit erasures within one subset of qudits of cardinality
-    at most r+δ-1. In this paper, we introduce the more general framework of entanglement-assisted
-    quantum (r,δ)-locally recoverable codes, assuming that the local recovery operation
-    is assisted by receiver-held qudits that remain unaffected by erasures. We establish
-    necessary and sufficient conditions for these codes to satisfy this property.
-    For codes derived from Hermitian or Euclidean constructions, we establish connections
-    between entanglement-assisted quantum and classical notions of (r,δ)-local recoverability,
-    and derive a Singleton-like bound. Furthermore, we construct optimal pure entan\-gle\-ment-assisted
-    quantum (r,δ)-locally recoverable codes from several families of classical codes,
-    including bivariate J-affine variety codes, BCH codes, and homothetic-BCH codes.
 - title: Entanglement assisted quantum (r,δ)-locally recoverable codes
   date: 2026-08
   url: https://arxiv.org/abs/2608.17118
@@ -42017,29 +41765,6 @@ papers:
     0.7425-approximation on instances with n variables. Combining with the known results,
     it gives a complete classification of quantum space advantages for all Boolean
     Max-2CSPs.
-- title: Exponential Quantum Space Advantage for Approximating Max-kSAT in the Streaming
-    Setting
-  date: 2026-06
-  url: https://arxiv.org/abs/2606.05366
-  category: quantum-algorithms
-  subcategory: theory
-  authors:
-  - Haoyu Wang
-  - Guangxu Yang
-  venue: ''
-  code_url: ''
-  project_url: ''
-  abstract: In this paper, we give a one-pass quantum streaming algorithm for Max-kSAT
-    that uses \operatorname{polylog}(n) space and achieves a 0.7172-approximation
-    on instances with n variables. In contrast, prior work by Chou, Golovnev, and
-    Velusamy (FOCS 2020) implies that achieving an approximation ratio better than
-    \sqrt{2}/2 \approx 0.7071 for Max-kSAT requires Ω(\sqrt{n}) space for any classical
-    streaming algorithm. Therefore, it yields an exponential quantum space advantage
-    for Max-kSAT in the streaming setting. We further give a one-pass quantum streaming
-    algorithm for Max-2OR that uses \operatorname{polylog}(n) space and achieves a
-    0.7425-approximation on instances with n variables. Combining with the known results,
-    it gives a complete classification of quantum space advantages for all Boolean
-    Max-2CSPs.
 - title: Exponential quantum space advantage in random data streams
   date: 2026-10
   url: https://arxiv.org/abs/2610.03645
@@ -42127,39 +41852,6 @@ papers:
     the remaining n-3 absent variables dominate the success probability, yielding
     a slow decay rate of (8/9)^n.'
   venue: Zenodo (CERN European Organization for Nuclear Research)
-- title: Exponential quantum speedup for \mathbb{F}_3^n-Subset-Sum? Or, rigorous classical
-    algorithms for Binary-Error LWE
-  date: 2026-09
-  url: https://arxiv.org/abs/2609.40321
-  category: quantum-algorithms
-  subcategory: method
-  authors:
-  - Robin Kothari
-  - Tony Metger
-  - Ryan O'Donnell
-  - Noah Shutty
-  - Kewen Wu
-  venue: ''
-  code_url: ''
-  project_url: ''
-  abstract: 'We study vector subset sum over \mathbb{F}_3^n: given m random vectors
-    from \mathbb{F}_3^n, find a nonempty subset that sums to zero; the smaller m,
-    the more difficult it is to find such a subset. Chen, Liu, and Zhandry (EUROCRYPT''22)
-    introduced an efficient quantum algorithm that solves this problem when m\approx
-    n^2/2, where a naive classical algorithm would require exponential time. Subsequently,
-    Kothari, O''Donnell, and Wu (STOC''2026) gave an efficient classical algorithm
-    that only requires m \approx n^2/3 vectors, thus removing the hope for an exponential
-    quantum advantage in this parameter regime. Using the framework of Chen, Liu,
-    and Zhandry, we give quantum algorithms that require much fewer input vectors,
-    renewing the possibility of an exponential quantum speedup: for any fixed ε&gt;0,
-    our quantum algorithm solves \mathbb{F}_3-subset sum in polynomial time with m=ε\cdot
-    n^2 vectors. More generally, we establish a full sample--time tradeoff that interpolates
-    between exponential and polynomial runtime. The main ingredient is a deterministic
-    classical algorithm for the binary-error Learning-with-Errors problem, which is
-    of independent cryptographic interest. For this, we rigorously establish a sample--time
-    tradeoff that was predicted by earlier algebraic heuristics. For vector subset
-    sums over larger fields, we also significantly improve classical algorithms in
-    Kothari, O''Donnell, and Wu (STOC''2026).'
 - title: Exponential Quantum Speedup in Simulating Coupled Classical Oscillators
   date: 2023-12
   url: https://doi.org/10.1103/physrevx.13.041041
@@ -42364,41 +42056,6 @@ papers:
     preservation of the source information to the dimension of the transmitted system.
     We expect that this approach provides useful tools for converse analyses of other
     quantum information-processing tasks involving mixed states.'
-- title: Exponential-in-N_c^2 cost reduction of product-formula-based quantum simulations
-    of quantum chromodynamics
-  date: 2026-08
-  url: https://arxiv.org/abs/2608.21258
-  category: quantum-simulation
-  subcategory: method
-  authors:
-  - Zohreh Davoudi
-  - Jesse R. Stryker
-  venue: ''
-  code_url: ''
-  project_url: ''
-  abstract: 'Quantum algorithms for simulating quantum chromodynamics (QCD) have matured
-    steadily since the pioneering work of Byrnes and Yamamoto [PRA 73, 022328 (2006)].
-    The most popular strategies for Hamiltonian simulation involve product-formula
-    decompositions. However, the application of product-formula methods to SU(N_c)
-    lattice gauge theories by Byrnes and Yamamoto leads to O(Λ^{8(N_c^2-1)}) gate
-    complexity per Trotter step, where Λ is the bosonic cutoff in the electric (i.e.,
-    irreducible-representation) basis. A seminal work by Kan and Nam [arXiv:2107.12769
-    (2021)] significantly improves over such an undesirable cost and reports an O\big(Λpolylog(Λ)\big)
-    scaling, yet it still calls for an unrealistically large number of quantum gates.
-    Here, we illuminate one of the reasons behind this high cost estimate and show
-    that a factor of size O(2^{4(N_c^2-1)}) can be removed from the per-Trotter-step
-    cost estimate by Kan and Nam. We specifically show that, by using methods developed
-    in our past works [PRD 112, 014508 (2025); Quantum 7, 1213 (2023)], exponentiated-Hamiltonian
-    decomposition---a necessary step in the application of product-formula algorithms---can
-    be performed far more efficiently than previously thought. Our method reduces
-    the T-gate cost estimate of QCD simulations using a second-order product formula
-    by a factor of nearly 10^{14}, independent of simulation parameters and sizes.
-    Focusing on simulations in the electric basis, we further contrast our results
-    with other methods: the local-multiplet basis approach of Ciavarella, Klco, and
-    Savage [PRD 103, 094501 (2021)] and the near-optimal algorithm of Rhodes, Kreshchuk,
-    and Pathak [PRX Quantum 5, 040347 (2024)]. This work highlights the importance
-    of continued algorithmic improvement to bringing the quantum-simulation cost of
-    QCD within reach of realistic quantum computers.'
 - title: Exponential-in-N_c^2 cost reduction of product-formula-based quantum simulations
     of quantum chromodynamics
   date: 2026-08
@@ -44794,8 +44451,8 @@ papers:
 - title: First person – Fabienne Dreier
   date: 2026-01
   url: https://europepmc.org/article/pmc/PMC13602369
-  category: application
-  subcategory: non-agentic
+  category: quantum-algorithms
+  subcategory: application
   authors: []
   venue: PMC
 - title: First- and Second-Order Digital Quantum Simulation of Three-Level Jaynes-Cummings
@@ -45513,7 +45170,7 @@ papers:
     large primes, and security rests on the assumption that recovering p and q from
     N alone requires super-polynomial time. Shor''s quantum algorithm [1] achieves
     polynomial-time factorization by exploiting quantum parallelism to find the multiplicative
-    order r of a random base a modulo N, where: $a^r \equiv 1 \pmod{N} Given r, factors
+    order r of a random base a modulo N, where: a^r \equiv 1 \pmod{N} Given r, factors
     are extracted with high probability via: \gcd(a^{r/2} \pm 1, N) The critical subroutine
     is period-finding: determining r from the sequence \{a^x \bmod N\}_{x=0}^{W-1}
     over a sampling window of width W. The Fractal Correction Engine (FCE) is a classical
@@ -45594,7 +45251,7 @@ papers:
     r even and a^{r/2} \not\equiv -1 \pmod{N}). ### 3.2 Comparison Methods I benchmark
     the FCE pipeline against five established methods: **QFT Simulation:** A classical
     simulation of Shor''s quantum circuit using n qubits (n = \lceil \log_2 N \rceil
-    + 1, capped at 22 for memory). The quantum state evolves as: $|\psi\rangle = \frac{1}{\sqrt{2^n}}
+    + 1, capped at 22 for memory). The quantum state evolves as: |\psi\rangle = \frac{1}{\sqrt{2^n}}
     \sum_{x=0}^{2^n -'
   venue: Zenodo (CERN European Organization for Nuclear Research)
 - title: Fractal dimension predicts quantum kernel collapse in angle-encoded data
@@ -46464,7 +46121,7 @@ papers:
   date: 2019-02
   url: https://doi.org/10.2307/j.ctvkwnn1t.8
   category: survey
-  subcategory: hybrid
+  subcategory: application
   authors: []
   doi: 10.2307/j.ctvkwnn1t.8
   venue: Academic Skills for Interdisciplinary Studies
@@ -47587,40 +47244,6 @@ papers:
     entangled subspaces. These results will not only contribute to the development
     of quantum nonlocality theory, but also provide a crucial theoretical foundation
     for practical quantum information processing tasks.
-- title: Geodesic Quantum f-Divergences
-  date: 2026-08
-  url: https://arxiv.org/abs/2608.15833
-  category: quantum-cryptography
-  subcategory: theory
-  authors:
-  - Ángela Capel
-  - Pablo Costa Rico
-  venue: ''
-  code_url: ''
-  project_url: ''
-  abstract: 'We introduce the geodesic quantum f-divergences D_f^t, 0\leq t\leq1,
-    obtained from the affine-invariant geodesic between the standard and maximal relative
-    modular operators. They reduce to the classical f-divergence for commuting states.
-    The logarithmic generator yields geodesic relative entropies joining the Umegaki
-    and Belavkin-Staszewski entropies, while the power generators yield (t,α)-Rényi
-    divergences joining the Petz and geometric families. Our first main result is
-    data processing of D_f^t for every finite operator-convex generator f and every
-    t\in[0,1]. In particular, this gives DPI for the geodesic relative entropies and
-    for the (t,α)-Rényi divergences when 0&lt;α&lt;1 or 1&lt;α\leq2. Our second main
-    result identifies equality in the DPI: for invertible states, every equality-determining
-    operator-convex generator has, at each nonmaximal parameter 0\leq t&lt;1, exactly
-    the Petz sufficiency class; at t=1, this changes to the generally larger maximal,
-    or BS, class, which also coincides with the equality class of the divergences
-    associated with the quadratic generator for every t. Our third main result is
-    the corresponding collapse of invertible geodesic quantum Markov chains: for each
-    of the three ordered conditional-mutual-information constructions, the t-quantum
-    Markov chains are precisely the quantum Markov chains for 0\leq t&lt;1, whereas
-    at t=1 they are the invertible BS quantum Markov chains, a class that can be strictly
-    larger. We also determine parameter-monotonicity regimes and the intersections
-    with the (α,z) family. We prove strengthened data-processing and reconstruction
-    estimates; we compare the three conditional orientations; we establish continuity
-    bounds under positive lower-eigenvalue assumptions together with complementary
-    discontinuity results; and we give a capacity-per-unit-cost interpretation.'
 - title: Geodesic Quantum f-Divergences
   date: 2026-08
   url: https://arxiv.org/abs/2608.15833
@@ -51120,36 +50743,6 @@ papers:
     and with the sandwiched Rényi divergences for α&gt;1. Moreover, we give some partial
     results on the characterization of when different notions of quantum f-divergences
     give the same value on a pair of quantum states.
-- title: Hockey stick f-divergences
-  date: 2026-07
-  url: https://arxiv.org/abs/2607.08760
-  category: quantum-cryptography
-  subcategory: theory
-  authors:
-  - Fumio Hiai
-  - Milán Mosonyi
-  - Marco Tomamichel
-  venue: ''
-  code_url: ''
-  project_url: ''
-  abstract: In this paper we give a systematic and unified treatment and extensions
-    of various results on a new notion of quantum f-divergences defined from quantum
-    hockey stick divergences, the theory of which has been developed recently in \cite{BHT_fdiv,HircheTomamichel_integral,LiuHircheCheng2025}.
-    In particular, we consider non-normalized states and hockey stick f-divergences
-    defined from more general notions of quantum hockey stick divergences, as well
-    as a somewhat more general form of the integral representation defined in terms
-    of an additional real parameter. We also consider the extension of the theory
-    to general von Neumann algebras, and extend various results from \cite{HircheTomamichel_integral,LiuHircheCheng2025}
-    to this setting. Our main results here are the representation of the hockey stick
-    f-divergences in terms of Neyman-Pearson error probabilities, which was given
-    in the finite-dimensional case in \cite{LiuHircheCheng2025}, an extension of Jen\v
-    cová's result \cite{Jencova2023} on the detection of reversibility of a quantum
-    channel on a pair of states in terms of the hockey stick divergences, and an extension
-    of a result in \cite{HircheTomamichel_integral} showing that the regularized hockey
-    stick Rényi α-divergences coincide with the Petz-type Rényi divergences for α\in(0,1)
-    and with the sandwiched Rényi divergences for α&gt;1. Moreover, we give some partial
-    results on the characterization of when different notions of quantum f-divergences
-    give the same value on a pair of quantum states.
 - title: Holographic Bit Threads from String-Diagrammatic Quantum Information Flow
   date: 2026-08
   url: https://arxiv.org/abs/2608.19428
@@ -51264,13 +50857,6 @@ papers:
     gates are available. These results separate code-space compatibility from a full
     cryptographic security proof and provide explicit criteria for combining error
     correction with homomorphic processing in cloud quantum computing.'
-- title: Hot Topic “My Fandom &gt; Your Fandom” t-shirt
-  date: ''
-  url: https://doi.org/10.3998/mpub.12315327.cmp.7
-  category: survey
-  subcategory: hybrid
-  authors: []
-  doi: 10.3998/mpub.12315327.cmp.7
 - title: How does Quantum Machine Learning (QML) improve optimization in complex systems
     compared to classical machine learning algorithms?
   date: 2025-12
@@ -54049,31 +53635,31 @@ papers:
     buffer and Welford statistics) --- ## 2. Mathematical Framework ### 2.1 Quantum
     Dynamics: Lindblad Master Equation The system evolves a 2^N \times 2^N density
     matrix \rho(t) (where N is the number of qubits) under the Lindblad master equation
-    for an open quantum system: $\frac{d\rho}{dt} = -i[H, \rho] + \sum_k \gamma_k
-    \mathcal{D}[L_k](\rho) where the Lindblad dissipator is: \mathcal{D}[L](\rho)
-    = L\rho L^\dagger - \frac{1}{2}\left(L^\dagger L\,\rho + \rho\,L^\dagger L\right)
-    #### 2.1.1 System Hamiltonian For a single qubit, the Hamiltonian describes a
-    two-level system with energy splitting and Rabi coupling: H = \frac{\omega_0}{2}\sigma_z
-    + \frac{\Omega}{2}\sigma_x with parameters \omega_0 = 1.0 (qubit energy splitting)
-    and \Omega = 0.4 (Rabi frequency). The Pauli matrices are: \sigma_x = \begin{pmatrix}
-    0 & 1 \\ 1 & 0 \end{pmatrix}, \quad \sigma_y = \begin{pmatrix} 0 & -i \\ i & 0
-    \end{pmatrix}, \quad \sigma_z = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}
-    For N-qubit systems, the Hamiltonian generalizes to include per-qubit terms and
-    inter-qubit coupling (see Section 2.1.7). #### 2.1.2 Decoherence Channels Two
-    physically motivated jump operators model environmental interaction: 1. **Amplitude
-    decay** (T_1 process): L_1 = \sigma_-, rate \gamma_1 = 0.005 \sigma_- = \begin{pmatrix}
-    0 & 0 \\ 1 & 0 \end{pmatrix} 2. **Pure dephasing** (T_2 process): L_2 = \sigma_z,
-    rate \gamma_\phi = 0.01 These correspond to spontaneous emission and elastic scattering
-    with the environment, respectively. For experimental noise profiles, rates are
-    computed from T_1/T_2 times (see Section 2.9). #### 2.1.3 Numerical Integration
-    The master equation is integrated using a fourth-order Runge-Kutta (RK4) scheme:
-    \rho(t + \Delta t) = \rho(t) + \frac{\Delta t}{6}(k_1 + 2k_2 + 2k_3 + k_4) where:
-    k_1 = f(\rho), \quad k_2 = f\!\left(\rho + \frac{\Delta t}{2}k_1\right), \quad
-    k_3 = f\!\left(\rho + \frac{\Delta t}{2}k_2\right), \quad k_4 = f(\rho + \Delta
-    t\,k_3) and f(\rho) = d\rho/dt from the Lindblad equation. After each step, physicality
-    is enforced: \rho \leftarrow \frac{\rho + \rho^\dagger}{2}, \qquad \rho \leftarrow
-    \frac{\rho}{Tr(\rho)} The timestep \Delta t is automatically capped at the Hamiltonian
-    timescale to ensure numerical stability: \Delta t \leq \frac{2\pi}{50 \cdot \max(\omega_0,
+    for an open quantum system: \frac{d\rho}{dt} = -i[H, \rho] + \sum_k \gamma_k \mathcal{D}[L_k](\rho)
+    where the Lindblad dissipator is: \mathcal{D}[L](\rho) = L\rho L^\dagger - \frac{1}{2}\left(L^\dagger
+    L\,\rho + \rho\,L^\dagger L\right) #### 2.1.1 System Hamiltonian For a single
+    qubit, the Hamiltonian describes a two-level system with energy splitting and
+    Rabi coupling: H = \frac{\omega_0}{2}\sigma_z + \frac{\Omega}{2}\sigma_x with
+    parameters \omega_0 = 1.0 (qubit energy splitting) and \Omega = 0.4 (Rabi frequency).
+    The Pauli matrices are: \sigma_x = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix},
+    \quad \sigma_y = \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix}, \quad \sigma_z
+    = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix} For N-qubit systems, the Hamiltonian
+    generalizes to include per-qubit terms and inter-qubit coupling (see Section 2.1.7).
+    #### 2.1.2 Decoherence Channels Two physically motivated jump operators model
+    environmental interaction: 1. **Amplitude decay** (T_1 process): L_1 = \sigma_-,
+    rate \gamma_1 = 0.005 \sigma_- = \begin{pmatrix} 0 & 0 \\ 1 & 0 \end{pmatrix}
+    2. **Pure dephasing** (T_2 process): L_2 = \sigma_z, rate \gamma_\phi = 0.01 These
+    correspond to spontaneous emission and elastic scattering with the environment,
+    respectively. For experimental noise profiles, rates are computed from T_1/T_2
+    times (see Section 2.9). #### 2.1.3 Numerical Integration The master equation
+    is integrated using a fourth-order Runge-Kutta (RK4) scheme: \rho(t + \Delta t)
+    = \rho(t) + \frac{\Delta t}{6}(k_1 + 2k_2 + 2k_3 + k_4) where: k_1 = f(\rho),
+    \quad k_2 = f\!\left(\rho + \frac{\Delta t}{2}k_1\right), \quad k_3 = f\!\left(\rho
+    + \frac{\Delta t}{2}k_2\right), \quad k_4 = f(\rho + \Delta t\,k_3) and f(\rho)
+    = d\rho/dt from the Lindblad equation. After each step, physicality is enforced:
+    \rho \leftarrow \frac{\rho + \rho^\dagger}{2}, \qquad \rho \leftarrow \frac{\rho}{Tr(\rho)}
+    The timestep \Delta t is automatically capped at the Hamiltonian timescale to
+    ensure numerical stability: \Delta t \leq \frac{2\pi}{50 \cdot \max(\omega_0,
     \Omega)} This prevents RK4 divergence when decoherence rates are very small (e.g.,
     ideal noise profile) and the integration step would otherwise exceed the Rabi
     oscillation period. #### 2.1.4 Observable Extraction From the density matrix \rho,
@@ -54095,7 +53681,7 @@ papers:
     \cdots \otimes |\psi_N\rangle are generated by default. Optionally, Haar-random
     entangled states can be generated using QR decomposition of random complex matrices.
     #### 2.1.6 Measurement: Born Rule The final measurement in the computational basis
-    follows the Born rule: $P(Alive) = \rho_{00}^{final}, \qquad P(Dead) = 1 - \rho_{0'
+    follows the Born rule: P(Alive) = \rho_{00}^{final}, \qquad P(Dead) = 1 - \rho_{0'
   venue: Zenodo (CERN European Organization for Nuclear Research)
 - title: 'I-QMapper: Error-Aware Layout Optimization and Device Diagnostics for NISQ
     Hardware'
@@ -54235,7 +53821,7 @@ papers:
   date: 2012-10
   url: https://doi.org/10.4324/9780203024577-13
   category: survey
-  subcategory: hybrid
+  subcategory: application
   authors: []
   doi: 10.4324/9780203024577-13
   venue: Writing Your Doctoral Dissertation
@@ -54975,35 +54561,6 @@ papers:
     We preserve the circuit-size advantage of Regev's algorithm for group decomposition
     by incorporating all O(n) sampled generators while keeping the lattice-reduction
     dimension at O(sqrt(n)).
-- title: Improved Quantum Algorithms for Subset Sum and k-SUM
-  date: 2026-08
-  url: https://arxiv.org/abs/2608.07309
-  category: quantum-algorithms
-  subcategory: theory
-  authors:
-  - Nikolai Chukhin
-  - Alexander S. Kulikov
-  - Maksim Levitskii
-  - Ivan Mihajlin
-  venue: ''
-  code_url: ''
-  project_url: ''
-  abstract: The Subset Sum problem asks whether, given n integers and a target, some
-    subset of the integers sums to the target. Its best known worst-case running time
-    is O^*(2^{n/2}) (Horowitz and Sahni, 1974), whereas the best quantum upper bound
-    is O^*(2^{n/3}) (Bernstein, Jeffery, Lange, and Meurer, 2013). The k-SUM problem
-    is a parameterized version of Subset Sum asking whether there are k integers that
-    sum to the target. The best classical upper bound for it is \widetilde O(n^{\lceil
-    k/2\rceil}), whereas the best quantum running time is \widetilde O(n^{k/3}) (Tani,
-    2009). For random instances, a quantum algorithm with running time \widetilde
-    O(n^{Φ_k}) is known, where $ Φ_k=\frac{2k-\lfloor k/7\rfloor-\lfloor (k+3)/7\rfloor}{6}
-    (Schrottenloher, 2021). We present a new quantum algorithm solving worst-case
-    k-SUM in time \widetilde O(n^{Ψ_k}), where Ψ_k=Φ_k-\frac{[k\equiv 3\bmod 7]}{9}-\frac{[k\equiv
-    6\bmod 7]}{18}. The algorithm is not only faster for all k congruent to 3 or 6
-    modulo 7, but also gives a worst-case guarantee rather than a guarantee restricted
-    to single-solution random instances. Combining our algorithm for 7-SUM with the
-    standard block reduction technique yields an O^*(2^{2n/7}) quantum algorithm for
-    Subset Sum, improving the previously known O^*(2^{n/3})$ algorithm.
 - title: Improved Quantum Algorithms for Subset Sum and k-SUM
   date: 2026-08
   url: https://arxiv.org/abs/2608.07309
@@ -58252,32 +57809,6 @@ papers:
     simulation data where the correlation length seems to obey KZ-like power laws,
     although with modified exponents.
   venue: Physical review. B./Physical review. B
-- title: Kibble-Zurek dynamical scaling hypothesis in the Google analog-digital quantum
-    simulator of the XX model
-  date: 2025-06
-  url: https://arxiv.org/abs/2506.10771
-  category: quantum-simulation
-  subcategory: method
-  authors:
-  - Yintai Zhang
-  - Francis A. Bayocboc
-  - Jacek Dziarmaga
-  abstract: State-of-the-art tensor networks are employed to simulate the Hamiltonian
-    ramp in the analog-digital quantum simulation of the quantum phase transition
-    to the quasi-long-range ordered phase of the two-dimensional square-lattice XX
-    model [T.I. Andersen et al., Nature (London) 638, 79 (2025)]. We focus on the
-    quantum Kibble-Zurek (KZ) mechanism near the quantum critical point. Using the
-    infinite projected entangled pair state, we simulate an infinite lattice and demonstrate
-    the KZ scaling hypothesis for the XX correlations across a wide range of ramp
-    times. We use the time-dependent variational principle algorithm to simulate a
-    finite 8\times 8 lattice, similar to the one in the quantum simulation, and find
-    that adiabatic finite-size effects dominate for longer ramp times, where the correlation
-    length's growth with increasing ramp time saturates and the excitation energy's
-    dependence on the ramp time crosses over to a power-law decay characteristic of
-    adiabatic transitions. This finding contradicts the quantum simulation data where
-    the correlation length seems to obey KZ-like power laws, although with modified
-    exponents.
-  venue: arXiv (Cornell University)
 - title: Kinetics of sliding-window quantum error correction
   date: 2026-08
   url: https://arxiv.org/abs/2608.10081
@@ -64503,32 +64034,6 @@ papers:
     motional heating after ion shuttling and syndrome extraction for quantum error
     correction, both crucial primitives for future fault-tolerant quantum computers
     based on trapped ions.
-- title: Mid-circuit ground-state cooling and ancilla readout in the omg architecture
-  date: 2026-08
-  url: https://arxiv.org/abs/2608.13181
-  category: quantum-hardware
-  subcategory: systems
-  authors:
-  - Sean Brudney
-  - Connor Burns
-  - Gabriel J. Gregory
-  - Evan Ritchie
-  - David J. Wineland
-  venue: ''
-  code_url: ''
-  project_url: ''
-  abstract: The trapped-ion optical-metastable-ground (omg) architecture for quantum
-    processors promises the full functionality of two-species experiments, including
-    sympathetic cooling and non-destructive ancilla readout, without the corresponding
-    hardware overhead. We confirm that we can cool a global motional mode of a mixed
-    metastable-ground state Coulomb crystal to the motional ground state via dissipative
-    operations on the ground (g) qubit without disturbing coherence of the metastable
-    (m) qubit. This enables quantum logic spectroscopy to non-destructively readout
-    the state of the m qubit using fluorescence detection of the g qubit. Extensions
-    of these demonstrations to larger system sizes should enable the mitigation of
-    motional heating after ion shuttling and syndrome extraction for quantum error
-    correction, both crucial primitives for future fault-tolerant quantum computers
-    based on trapped ions.
 - title: Mid-Circuit Measurements for Clifford Noise Reduction in Hamiltonian Simulations
   date: 2026-05
   url: https://arxiv.org/abs/2605.06792
@@ -64888,8 +64393,8 @@ papers:
     parents admitted to psychiatric inpatient units and their children: Study protocol.'
   date: 2026-01
   url: https://doi.org/10.1371/journal.pone.0355693
-  category: application
-  subcategory: non-agentic
+  category: quantum-algorithms
+  subcategory: method
   authors:
   - Dunn A
   - Elsby-Pearson C
@@ -65573,26 +65078,6 @@ papers:
     for quantum tasks such as Haar state cloning. Furthermore, we prove a tight lower
     bound for generating r additional copies, give a matching attack, and apply our
     results to quantum copy-protection.'
-- title: MORE Thermal Gauge Theories at Finite θ and μ from Real-Time Quantum Simulation
-  date: 2026-09
-  url: https://arxiv.org/abs/2609.38569
-  category: quantum-simulation
-  subcategory: method
-  authors:
-  - Henry Lamm
-  venue: ''
-  code_url: ''
-  project_url: ''
-  abstract: Imaginary-time evolution can be reconstructed from real-time quantum simulations
-    using exact integral transforms. We identify the construction of Guo, Shibu, Lin,
-    and Zhao as a continuous linear combination of Hamiltonian simulations and show
-    that its slow 1/t_{\rm cut} convergence arises from a redundant kernel component.
-    We extend the construction from pure-state matrix elements to thermal traces and
-    correlators. One real-time dataset then reconstructs targeted inverse temperatures,
-    Euclidean separations, and chemical potentials through classical post-processing,
-    bringing finite-(T,θ,μ) physics within reach of real-time quantum simulation without
-    thermal-state preparation. We benchmark the method on one- and two-flavor lattice
-    Schwinger models, including circuit-level simulations with depolarizing noise.
 - title: MORE Thermal Gauge Theories at Finite θ and μ from Real-Time Quantum Simulation
   date: 2026-09
   url: https://arxiv.org/abs/2609.38569
@@ -68191,41 +67676,6 @@ papers:
     condition is imposed in the construction. Our approach thereby points to a deeper
     connection between the clean and Born-disordered models, while allowing for instant
     analytical estimates of error thresholds for a variety of stabilizer codes.
-- title: Nishimori Threshold Estimation for Bayesian Inference and \mathbb{Z}_q Surface
-    Code Decoding
-  date: 2026-07
-  url: https://arxiv.org/abs/2607.18374
-  category: quantum-error-correction
-  subcategory: method
-  authors:
-  - Rohit Mukherjee
-  - Simon Trebst
-  venue: ''
-  code_url: ''
-  project_url: ''
-  abstract: In quantum error correction, the error threshold provides essential quantitative
-    guidance for the ability to bring about fault-tolerance through decoding the effects
-    of incoherent noise, weak measurement or inference. However, the numerical value
-    of an error threshold is typically only accessible through large-scale numerical
-    simulations of the underlying noise model. Here we introduce an analytical estimate
-    of error thresholds falling into the Nishimori universality class via a Fourier--Walsh
-    projection scheme that maps the critical point of the underlying disorder-free
-    statistical-mechanics model to the Born-disordered Nishimori critical point. Using
-    a minimal replica theory approach, this closed-form estimate is obtained from
-    a projection of the exact replicated single-bond weight which we find to reproduce
-    (within a percentage point) the known numerical thresholds of random-bond and
-    random-plaquette Ising models / \mathbb Z_2 stabilizer codes in spatial dimensions
-    d=2-5, and extends to Potts variables with q\le4. The main application of our
-    projection scheme is to \mathbb Z_q surface codes, whose decoding problem maps
-    to the disordered q-state clock model. For q\ge5 the clean clock model has two
-    Berezinskii--Kosterlitz--Thouless transitions, which the projection maps to two
-    Nishimori temperatures that bound an intermediate information-critical phase.
-    The resulting threshold values not only accurately agree with recent decohered-\mathbb
-    Z_q-toric-code numerics, but are found to satisfy the Gilbert--Varshamov self-dual
-    entropy relation \ln q \simeq H_q(T_1^\ast)+H_q(T_2^\ast), although no duality
-    condition is imposed in the construction. Our approach thereby points to a deeper
-    connection between the clean and Born-disordered models, while allowing for instant
-    analytical estimates of error thresholds for a variety of stabilizer codes.
 - title: 'NISQ in practice: navigating noise, scale, and hardware constraints of near-term
     devices in quantum machine learning workflows'
   date: 2026-07
@@ -68820,30 +68270,6 @@ papers:
     lower bounds for new noise schedules. As applications, we recover the hybrid and
     IID dephasing bounds and determine the query complexity of unstructured search
     when the dephasing rate grows over time.'
-- title: 'Non-abelian quantum cellular automata: 1{+}1-dimensional SU(2) Yang--Mills
-    with fermions'
-  date: 2026-09
-  url: https://arxiv.org/abs/2609.30285
-  category: quantum-simulation
-  subcategory: method
-  authors:
-  - Dogukan Bakircioglu
-  - Pablo Arrighi
-  venue: ''
-  code_url: ''
-  project_url: ''
-  abstract: This work provides a digital quantum simulation scheme for 1{+}1-dimensional
-    SU(2) Yang--Mills theory with Dirac fermions. It takes the form of a quantum circuit,
-    infinitely repeating across space and time with Δ_t=Δ_x=\varepsilon, whose wires
-    follow lightlike propagation. The construction mirrors the logic of the standard
-    quantum field theory approach, transposed to the discrete setting. Namely, we
-    start from the Dirac quantum walk, restore SU(2) gauge symmetry by introducing
-    the gauge field, lift the walk to a multi-particle QCA while preserving fermionic
-    anticommutation, and equip the gauge field with its own dynamics. Rather than
-    relying on Clebsch--Gordan decompositions, we use the pointwise-product structure
-    of gauge-link updates, which yields self-contained proofs of unitarity and gauge
-    covariance in quantum-computing notation. The construction provides an explicit
-    algorithmic formulation of the theory, whose continuum limit we discuss.
 - title: 'Non-abelian quantum cellular automata: 1{+}1-dimensional SU(2) Yang--Mills
     with fermions'
   date: 2026-09
@@ -70239,39 +69665,6 @@ papers:
     spin-position coupling and enables a natural mapping onto the Heisenberg-Kitaev
     model. Our findings reveal a new class of electron spin-spin interactions among
     Rydberg atoms, expanding the scope of quantum simulation with Rydberg atom arrays.
-- title: Observation of glueball excitations and string breaking in a 2+1D \mathbb{Z}_2
-    lattice gauge theory on a trapped-ion quantum computer
-  date: 2026-04
-  url: https://arxiv.org/abs/2604.07435
-  category: quantum-simulation
-  subcategory: method
-  authors:
-  - Kaidi Xu
-  - Umberto Borla
-  - Kevin Hemery
-  - Rohan Joshi
-  - Henrik Dreyer
-  venue: ''
-  code_url: ''
-  project_url: ''
-  abstract: A major goal of the quantum simulation of high-energy physics (HEP) is
-    to probe real-time nonperturbative far-from-equilibrium quantum processes underlying
-    phenomena such as hadronization in quantum chromodynamics (QCD). The quantum simulation
-    of the dynamics of confining strings and glueballs, both essential aspects of
-    quark confinement, in a controllable first-principles way is an important step
-    towards this goal. Here, we realize a \mathbb{Z}_2 lattice gauge theory in 2+1D
-    with a tunable plaquette term on a \texttt{Quantinuum System Model H2} trapped-ion
-    quantum computer. We implement a shallow depth-6 Trotter circuit on a 6 \times
-    5 matter-site square lattice utilizing all 56 available qubits to execute over
-    1000 entangling gates. We prepare far-from-equilibrium initial string configurations
-    that we quench across a range of parameters to observe rich dynamical phenomena,
-    such as the formation of gauge-invariant closed-loop excitations reminiscent of
-    glueballs in QCD and multi-order string breaking accompanied by spontaneous matter
-    creation. We further demonstrate experimentally that the system displays genuine
-    2+1D dynamics, as evidenced by string snapshots over time that cannot be trivially
-    mapped to 1+1D physics. Our results demonstrate digital quantum simulations of
-    nonequilibrium dynamics in a higher-dimensional lattice gauge theory and provide
-    an experimentally accessible setting for phenomena related to confinement physics.
 - title: Observation of glueball excitations and string breaking in a 2+1D \mathbb{Z}_2
     lattice gauge theory on a trapped-ion quantum computer
   date: 2026-04
@@ -74682,37 +74075,6 @@ papers:
     a new measure, felinity. We prove that preparing any state with non-negligible
     felinity, or derived states such as poly(n)-weight Dicke states, implies PARITY
     \in QAC^0.'
-- title: Parity \notin QAC0 \iff QAC0 is Fourier-Concentrated
-  date: 2026-04
-  url: https://arxiv.org/abs/2604.02793
-  category: quantum-algorithms
-  subcategory: theory
-  authors:
-  - Lucas Gretta
-  - Meghal Gupta
-  - Malvika Raj Joshi
-  venue: ''
-  code_url: ''
-  project_url: ''
-  abstract: 'A major open problem in understanding shallow quantum circuits (QAC^0)
-    is whether they can compute Parity. We show that this question is solely about
-    the Fourier spectrum of QAC^0: any QAC^0 circuit with non-negligible high-level
-    Fourier mass suffices to exactly compute PARITY in QAC^0. Thus, proving a quantum
-    analog of the seminal LMN theorem for AC^0 is necessary to bound the quantum circuit
-    complexity of PARITY. In the other direction, LMN does not fully capture the limitations
-    of AC^0. For example, despite MAJORITY having 99\% of its weight on low-degree
-    Fourier coefficients, no AC^0 circuit can non-trivially correlate with it. In
-    contrast, we provide a QAC^0 circuit that achieves (1-o(1)) correlation with MAJORITY,
-    establishing the first average-case decision separation between AC^0 and QAC^0.
-    This suggests a uniquely quantum phenomenon: unlike in the classical setting,
-    Fourier concentration may largely characterize the power of QAC^0. PARITY is also
-    known to be equivalent in QAC^0 to inherently quantum tasks such as preparing
-    GHZ states to high fidelity. We extend this equivalence to a broad class of state-synthesis
-    tasks. We demonstrate that existing metrics such as trace distance, fidelity,
-    and mutual information are insufficient to capture these states and introduce
-    a new measure, felinity. We prove that preparing any state with non-negligible
-    felinity, or derived states such as poly(n)-weight Dicke states, implies PARITY
-    \in QAC^0.'
 - title: Parsimonious Quantum Low-Density Parity-Check Code Surgery
   date: 2026-03
   url: https://arxiv.org/abs/2603.05082
@@ -75863,35 +75225,6 @@ papers:
     scalable implementations in photonic and superconducting systems. This provides
     a novel route towards understanding the real-time dynamics of lattice gauge theories
     with matter in higher dimensions.
-- title: Photonic Analog Quantum Simulation of (1+1)-Dimensional U(1) Lattice Gauge
-    Theory with Dynamical Matter
-  date: 2026-06
-  url: https://arxiv.org/abs/2606.02756
-  category: quantum-simulation
-  subcategory: method
-  authors:
-  - Nathan R. Gonzalez
-  - Thea Budde
-  - Klemen Kersic
-  - Zia Steele
-  - Alex H. Rubin
-  venue: ''
-  code_url: ''
-  project_url: ''
-  abstract: We propose a photonic scheme for analog quantum simulation of a U(1) Lattice
-    Gauge Theory (LGT) with dynamical matter based on the Jaynes-Cummings-Hubbard
-    (JCH) model. Here, an array of interacting cavities in the strong-coupling regime
-    of cavity Quantum Electrodynamics is mapped onto the alternating matter and gauge-field
-    sites of the spin-1/2 Quantum Link Model. In contrast to other analog LGT quantum
-    simulation methods, our approach implements the desired gauge-invariant dynamics
-    through the hopping of polaritonic excitations among the array sites. The hopping
-    is mapped to the gauge theory via precise tuning of polaritonic resonances in
-    individual cavities. Using exact diagonalization, we show that the real-time evolution
-    of the JCH model accurately replicates that of a Quantum Link Model. Finally,
-    we discuss feasible routes to the beyond-classical simulation capability with
-    scalable implementations in photonic and superconducting systems. This provides
-    a novel route towards understanding the real-time dynamics of lattice gauge theories
-    with matter in higher dimensions.
 - title: 'Photonic Chips for Universal Quantum Computing: Retrospective and Prospective'
   date: 2026-10
   url: https://arxiv.org/abs/2610.11321
@@ -76610,47 +75943,17 @@ papers:
     and CNOT gates, is a crucial but non-trivial task. This study introduces Cn(X)
     circuits outperforming previous methods in the asymptotic and non-asymptotic regimes.
     Three distinct decompositions are presented: an exact one using one borrowed ancilla
-    with a circuit depth $\Theta (\log {(n)}^{3}) Θ ( log ( n ) 3 ) , an approximating
+    with a circuit depth \Theta (\log {(n)}^{3}) Θ ( log ( n ) 3 ) , an approximating
     one without ancilla qubits with a circuit depth {{{{{{{\mathcal{O}}}}}}}}(\log
     {(n)}^{3}\log (1/\epsilon )) O ( log ( n ) 3 log ( 1 / ϵ ) ) and an exact one
     with an adjustable-depth circuit which decreases with the number m≤n of ancilla
     qubits available as {{{{{{{\mathcal{O}}}}}}}}(\log {(n/\lfloor m/2\rfloor )}^{3}+\log
-    (\lfloor m/2\rfloor ))$ O ( log ( n / ⌊ m / 2 ⌋ ) 3 + log ( ⌊ m / 2 ⌋ ) ) . The
+    (\lfloor m/2\rfloor )) O ( log ( n / ⌊ m / 2 ⌋ ) 3 + log ( ⌊ m / 2 ⌋ ) ) . The
     resulting exponential speedup is likely to have a substantial impact on fault-tolerant
     quantum computing by improving the complexities of countless quantum algorithms
     with applications ranging from quantum chemistry to physics, finance and quantum
     machine learning.'
   venue: Nature Communications
-- title: Polylogarithmic-Weight Dicke States in QAC^0 and Arbitrary Symmetric States
-    in QAC^0_f
-  date: 2026-04
-  url: https://arxiv.org/abs/2604.15298
-  category: quantum-algorithms
-  subcategory: method
-  authors:
-  - Lucas Gretta
-  - Meghal Gupta
-  - Malvika Raj Joshi
-  abstract: 'An n-qubit Dicke state of weight k, is the uniform superposition over
-    all n-bit strings of Hamming weight k. Dicke states are central to quantum algorithms
-    exhibiting speedups, such as Decoded Quantum Interferometry (Jordan et al., Nature,
-    2025). In the NISQ era, quantum hardware is constrained by both depth and locality,
-    motivating the question of which global operations suffice to prepare such states.
-    QAC^0, the quantum analogue of AC^0, minimally extends local O(1)-depth quantum
-    circuits by allowing arbitrary-width Toffoli (reversible AND) gates. We show that
-    Dicke states of polylog(n) weight can be prepared in QAC^0. This gives the first
-    QAC^0 construction of any super-constant-weight n-qubit Dicke state, since previous
-    constructions relied on the much more powerful FANOUT_n gate. In general, we show
-    that any weight-k Dicke state can be constructed using FANOUT_{\min(k,n-k)} gates.
-    Combined with recent hardness results, this yields a tight characterization: for
-    k \leq n/2, a n-qubit weight-k Dicke state can be prepared in QAC^0 if and only
-    if FANOUT_k \in QAC^0. We develop a limited-fanout state-synthesis toolkit for
-    QAC^0 that yields further constant-depth, poly(n)-ancilla constructions: 1. Every
-    n-qubit symmetric state supported on Hamming weight \leq k can be prepared using
-    FANOUT_k gates. 2. Every O(\log n)-qubit state can be prepared using quantum random-access
-    memory (QRAM_n), which refers to a coherent indexing gate. QRAM_n is a potentially
-    weaker resource than FANOUT_n and can be implemented in QAC^0_f.'
-  venue: arXiv (Cornell University)
 - title: Polylogarithmic-Weight Dicke States in QAC^0 and Arbitrary Symmetric States
     in QAC^0_f
   date: 2026-04
@@ -77790,8 +77093,8 @@ papers:
     studies.
   date: 2026-01
   url: https://doi.org/10.1186/s12998-026-00643-1
-  category: application
-  subcategory: non-agentic
+  category: quantum-algorithms
+  subcategory: application
   authors:
   - Leboeuf-Yde C
   - Gudex C
@@ -77805,8 +77108,8 @@ papers:
     studies.
   date: 2026-01
   url: https://doi.org/10.1186/s12998-026-00645-z
-  category: application
-  subcategory: non-agentic
+  category: quantum-algorithms
+  subcategory: application
   authors:
   - Leboeuf-Yde C
   - Gudex C
@@ -81074,26 +80377,6 @@ papers:
     by employing matrix product code methods on linear complementary dual (LCD) codes
     defined over the same ring, we derive families of entanglement-assisted quantum
     error-correcting (EAQEC) codes.
-- title: QEC and EAQEC Codes from Hermitian Sums and Hulls of Cyclic Codes over \mathbb{F}_2
-    \times (\mathbb{F}_2+v\mathbb{F}_2)
-  date: 2026-06
-  url: https://arxiv.org/abs/2606.02137
-  category: quantum-cryptography
-  subcategory: theory
-  authors:
-  - Rabia Zengin
-  - Mehmet Emin Köroğlu
-  venue: ''
-  code_url: ''
-  project_url: ''
-  abstract: In this work, we determine the generator polynomials for the Hermitian
-    hulls and Hermitian sums of cyclic codes defined over the composite ring \mathbb{F}_2
-    \times (\mathbb{F}_2 + v\mathbb{F}_2), where v^2 = v. Based on these structures,
-    we develop quantum error-correcting (QEC) codes by applying the Hermitian dual
-    version of Quantum Construction~X to the obtained Hermitian hulls and sums. Moreover,
-    by employing matrix product code methods on linear complementary dual (LCD) codes
-    defined over the same ring, we derive families of entanglement-assisted quantum
-    error-correcting (EAQEC) codes.
 - title: 'qec-geometry: geometric A0/A1 classification of decoding errors and closed-form
     QEC parameters for quantum error-correcting codes'
   date: 2026-08
@@ -83151,8 +82434,8 @@ papers:
     drugs.
   date: 2026-01
   url: https://doi.org/10.1371/journal.pone.0358484
-  category: application
-  subcategory: non-agentic
+  category: quantum-algorithms
+  subcategory: development
   authors:
   - Zhang Y
   - Zhang Y
@@ -89544,34 +88827,6 @@ papers:
     bottleneck by preparing a set partition state, requiring O(n^2) gates and O(n)
     depth. Leveraging structured state preparation, we achieve a total time complexity
     of O^*(1.866^n). Qiskit simulations on n=6,7 achieve 98.9\% and 100\% accuracy.'
-- title: 'Quantum Divide-and-Conquer for the Traveling Salesman Problem: Surpassing
-    the 2^n Barrier'
-  date: 2026-06
-  url: https://arxiv.org/abs/2606.07322
-  category: quantum-software
-  subcategory: development
-  authors:
-  - Xujun Bai
-  - Yun Shang
-  - Honghong Lin
-  venue: ''
-  code_url: ''
-  project_url: ''
-  abstract: 'The traveling salesman problem (TSP) is a classic NP-hard problem. Held--Karp
-    dynamic programming~\cite{held1962dynamic, bellman1962dynamic} solves it exactly
-    in O(n^2 2^n) time, a barrier that has stood for over six decades. Whether quantum
-    computing can surpass O^*(2^n) is a central open question. The authors of~\cite{ambainis2019quantum}\
-    (SODA~2019) claimed a query complexity of O^*(1.727^n), but we identify a structural
-    counting error: when corrected, their scheme requires Ω^*(2^n) queries and offers
-    no advantage over classical Held--Karp. We design a quantum divide-and-conquer
-    framework: partition n-vertex set into k subsets, classically precompute shortest
-    paths within each, then search over all k-partitions via quantum minimum finding.
-    We prove k=3 achieves O^*(1.890^n), and k=4 attains the global optimum O^*(1.866^n),
-    the first quantum algorithm to surpass O^*(2^n) for general TSP. To convert the
-    query bound into a time-complexity advantage, we overcome the oracle-construction
-    bottleneck by preparing a set partition state, requiring O(n^2) gates and O(n)
-    depth. Leveraging structured state preparation, we achieve a total time complexity
-    of O^*(1.866^n). Qiskit simulations on n=6,7 achieve 98.9\% and 100\% accuracy.'
 - title: Quantum dynamical Hamiltonian Monte Carlo
   date: 2024-08
   url: https://doi.org/10.1103/physrevresearch.6.033142
@@ -89599,32 +88854,6 @@ papers:
     of applicability of quantum devices. Published by the American Physical Society
     2024
   venue: Physical Review Research
-- title: 'Quantum dynamics of two XX interacting PT-symmetric non-Hermitian qubits:
-    enhancement of quantum annealing'
-  date: 2026-05
-  url: https://arxiv.org/abs/2605.13008
-  category: quantum-simulation
-  subcategory: method
-  authors:
-  - Yana Komissarova
-  - Mikhail V. Fistul
-  - Ilya M. Eremin
-  venue: ''
-  code_url: ''
-  project_url: ''
-  abstract: Quantum information platforms enable analog quantum simulations, such
-    as quantum annealing, offering a promising route to solving complex combinatorial
-    optimization problems. Here, we propose a quantum information architecture based
-    on networks of interacting parity-time (PT)-symmetric non-Hermitian qubits. While
-    the dynamics of individual PT-symmetric qubits have been experimentally demonstrated
-    across multiple platforms including NV centers, superconducting circuits, and
-    trapped-ion systems yet coherent dynamics in interacting systems remain largely
-    unexplored. To address this issue we theoretically investigate stationary and
-    time-dependent Hamiltonians relevant to quantum annealing using a minimal model
-    of two interacting XX-coupled PT-symmetric non-Hermitian qubits. We analyze both
-    symmetry-preserving and symmetry-broken regimes and demonstrate that adding even
-    tiny PT-symmetric non-Hermitian terms in the qubits Hamiltonian allows to greatly
-    enhance the probability of reaching the ground state after annealing.
 - title: 'Quantum dynamics of two XX interacting PT-symmetric non-Hermitian qubits:
     enhancement of quantum annealing'
   date: 2026-05
@@ -91846,7 +91075,7 @@ papers:
     backward time extrapolation and the mapping of wave interference structures. It
     operates through three core mechanisms: **\pi-Based Fractal Scaling.** Physical
     trajectories exhibit fractal self-similarity at multiple scales. For a signal
-    prediction at step n, the fractal contribution scales as: $scale(n) = \frac{\pi}{n
+    prediction at step n, the fractal contribution scales as: scale(n) = \frac{\pi}{n
     + 1} \cdot e^{-n/\varphi} where \varphi = (1 + \sqrt{5})/2 \approx 1.618 is the
     golden ratio. This captures the self-similar decay of predictive power at progressively
     longer extrapolation horizons. **Local Curvature Analysis.** The FCE computes
@@ -91904,7 +91133,7 @@ papers:
     \frac{M_0^3}{3\alpha}\left(1 - 2^{-2/3}\right) \approx 0.37\,t_evap The Page curve
     describes the entanglement entropy of the radiation field: S_rad(t) = \begin{cases}
     S_BH(0) - S_BH(t) & t < t_Page \\ S_BH(t) & t > t_Page \end{cases} The total information
-    recovered at time t is: $I(t) = S_BH(0) - S_\t'
+    recovered at time t is: I(t) = S_BH(0) - S_\t'
   venue: Zenodo (CERN European Organization for Nuclear Research)
 - title: Quantum Information Science for Photonic Networks, Secure Satellites and
     Future Internet Architectures
@@ -93483,27 +92712,6 @@ papers:
   - Hailong Zhang
   abstract: ''
   venue: Research Square
-- title: Quantum Kravchuk Transform using \mathfrak{su}(2) fast-forwarding
-  date: 2026-06
-  url: https://arxiv.org/abs/2606.08443
-  category: quantum-algorithms
-  subcategory: theory
-  authors:
-  - Chaowen Guan
-  - Akshit Katiyar
-  venue: ''
-  code_url: ''
-  project_url: ''
-  abstract: 'We present a quantum algorithm for the Kravchuk transform that scales
-    logarithmically in both the dimension and the inverse of the error parameter.
-    The quantum Kravchuk transform maps computational basis states to states with
-    amplitudes proportional to Kravchuk functions. We achieve this by combining two
-    key techniques: the structural relationship between the Kravchuk transform and
-    the Lie algebras \mathfrak{su}(2), and a recent fast-forwarding simulation method
-    for \mathfrak{su}(2) operators in the oscillator representation. More precisely,
-    we first establish the map from Kravchuk transform in computational basis to \mathfrak{su}(2)
-    in Fock basis. Then built on this connection, we apply the fast-forwarding to
-    achieve an efficient quantum Kravchuk transform.'
 - title: Quantum Kravchuk Transform using \mathfrak{su}(2) fast-forwarding
   date: 2026-06
   url: https://arxiv.org/abs/2606.08443
@@ -97864,8 +97072,8 @@ papers:
     and analyze quantum complexity based on them. The width-optimized circuit recovers
     the private keys of Rainbow parameter set V with only 1089 logical qubits. The
     depth-optimized circuit recovers the private keys of Rainbow parameter set V with
-    a quantum complexity of $2^{174} 2 174 , which is lower than the complexity of
-    2^{221}$ 2 221 recovering the secret key of AES-192, which provides the same security
+    a quantum complexity of 2^{174} 2 174 , which is lower than the complexity of
+    2^{221} 2 221 recovering the secret key of AES-192, which provides the same security
     level as parameter set III.
   venue: Scientific Reports
 - title: Quantum recurrent neural network for sequential labeling
@@ -100497,60 +99705,6 @@ papers:
     angular observables, the semi-leptonic channels are better approximated by a two-qutrit
     description than the fully leptonic decay h\to e^+e^-μ^+μ^-.
   venue: arXiv (Cornell University)
-- title: Quantum Tomography and Entanglement in Semi-Leptonic h\to VV^* Decays at
-    Higher Orders
-  date: 2026-04
-  url: https://arxiv.org/abs/2604.16218
-  category: quantum-information
-  subcategory: development
-  authors:
-  - Dorival Gonçalves
-  - Ajay Kaladharan
-  - Alberto Navarro
-  abstract: Angular correlations in Higgs decays to electroweak gauge bosons, h \to
-    ZZ^*, WW^*, provide a powerful probe of both new physics effects and quantum information
-    observables. We present a systematic study of semi-leptonic Higgs decays h \to
-    V V^* \to \ell^+\ell^- q\bar{q} and \ell^\pm ν_\ell q\bar{q}', including finite
-    final state fermion masses, NLO QCD, and NLO electroweak corrections. We show
-    that finite final state quark masses can induce effects that go beyond the two-qutrit
-    description in more inclusive regimes, while remaining controllable with suitable
-    kinematic selections. QCD corrections lead to modest percent-level shifts, whereas
-    electroweak corrections can significantly modify the angular structure, particularly
-    in the h\to ZZ^* channels. We assess the impact of these effects on the reconstructed
-    density matrix and entanglement measures, finding that, although they modify the
-    angular observables, the semi-leptonic channels are better approximated by a two-qutrit
-    description than the fully leptonic decay h\to e^+e^-μ^+μ^-.
-  venue: arXiv (Cornell University)
-- title: 'Quantum Tomography of Fermion Pairs in e^+e^- Collisions: Longitudinal Beam
-    Polarization Effects'
-  date: 2026-02
-  url: https://arxiv.org/abs/2602.02719
-  category: quantum-information
-  subcategory: application
-  authors:
-  - Yu-Chen Guo
-  - Tao Han
-  - Matthew Low
-  abstract: 'We present a quantum tomography study of fermion pair production at future
-    e^+e^- colliders, emphasizing how longitudinal beam polarization controls the
-    two-qubit spin density matrix. We study the processes e^+ e^- \to t\bar{t},\ e^+e^-\to
-    μ^+μ^- and Bhabha scattering e^+e^-\to e^+e^-, representing the mass threshold
-    behavior, the Z pole resonance and the s/t-channel interplay. We choose to focus
-    on three key concepts: quantum entanglement via the concurrence \mathcal{C}, Bell
-    nonlocality via the optimal Clauser Horne Shimony Holt (CHSH) parameter \mathcal{B},
-    and non-stabilizerness (``magic'''') via the second stabilizer Rényi entropy \mathcal{M}_2.
-    For the s-channel-dominated channels, longitudinal polarization mainly reshapes
-    single-spin polarizations while leaving the spin-correlation matrix largely unchanged,
-    rendering \mathcal{C} and \mathcal{B} comparatively robust, but inducing a pronounced
-    variation of \mathcal{M}_2. In contrast, in Bhabha scattering, polarization modifies
-    the relative contributions of the s-channel and t-channel and can strongly affect
-    all three observables. The observability of entanglement, Bell nonlocality, and
-    magic exceeds the 5σ level when both statistical and systematic uncertainties
-    are included, establishing the fermion pair systems as ideal laboratories for
-    quantum-information studies in high energy leptonic collisions. With optimized
-    beam polarization, future e^+e^- colliders will provide a unique opportunity to
-    experimentally explore and influence quantum resources in particle interactions.'
-  venue: arXiv (Cornell University)
 - title: 'Quantum Tomography of Fermion Pairs in e^+e^- Collisions: Longitudinal Beam
     Polarization Effects'
   date: 2026-02
@@ -101639,7 +100793,7 @@ papers:
     protocols can be exponentially more efficient than classical protocols for computing
     total Boolean functions; the prevailing conjecture is that they cannot be so.
     In a seminal work, Razborov (2002) resolved this question for AND-functions of
-    the form $ F(x,y) = f(x_1 \land y_1, \ldots, x_n \land y_n), when the outer function
+    the form F(x,y) = f(x_1 \land y_1, \ldots, x_n \land y_n), when the outer function
     f is symmetric, by proving that their bounded-error quantum and classical communication
     complexities are polynomially related. Since then, extending this result to all
     AND-functions has remained open and has been posed by several authors. In this
@@ -101647,7 +100801,7 @@ papers:
     f, the bounded-error quantum and classical deterministic communication complexities
     of the function f \circ AND_2 are polynomially related, up to polylogarithmic
     factors in n. We prove this by showing that both are characterized--up to polynomial
-    loss--by the logarithm of the De Morgan sparsity of f$. Our results build on the
+    loss--by the logarithm of the De Morgan sparsity of f. Our results build on the
     recent work of Chattopadhyay, Dahiya, and Lovett (2025) on structural characterizations
     of non-sparse Boolean functions, which we extend to resolve the conjecture for
     general AND-functions.
@@ -103630,7 +102784,7 @@ papers:
     battery state-of-health, shaping a multi-objective cost that jointly minimises
     energy and control-loop end-to-end latency (sensing–compute–communication round-trip),
     while enforcing geofencing and Beyond Visual Line of Sight (BVLOS) constraints.
-    In large-scale regional simulations (200 km $\times <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+    In large-scale regional simulations (200 km \times <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
     <mml:mo>×</mml:mo> </mml:math> 200 km; up to 200 UAVs), the framework achieves
     a mean control-loop latency of 2.34 s (distinct from door-to-door delivery time),
     an 18% reduction in energy per sortie, and a 98.2% mission success rate, outperforming
@@ -103641,7 +102795,7 @@ papers:
     </mml:math> 8%, SKR \ge <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
     <mml:mo>≥</mml:mo> </mml:math> 5 kbps with key-buffer hysteresis), yielding rare,
     millisecond-scale fallbacks that preserve latency guarantees. Complexity scales
-    as \mathcal {O}\!\left( \frac{n}{\nu }T\right) $ <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
+    as \mathcal {O}\!\left( \frac{n}{\nu }T\right) <mml:math xmlns:mml="http://www.w3.org/1998/Math/MathML">
     <mml:mrow> <mml:mi>O</mml:mi> <mml:mspace/> <mml:mfenced> <mml:mfrac> <mml:mi>n</mml:mi>
     <mml:mi>ν</mml:mi> </mml:mfrac> <mml:mi>T</mml:mi> </mml:mfenced> </mml:mrow>
     </mml:math> , maintaining 2–5 s update times for fleets exceeding 200 vehicles.
@@ -104503,28 +103657,6 @@ papers:
     evaluated on the QuCtrl-BELL platform (RISC-V + PXIe), demonstrating that a compiler-based
     infrastructure can provide programmability, deterministic timing, and modularity
     for scalable trapped-ion quantum control.'
-- title: Qudit stabiliser codes for \mathbb{Z}_N lattice gauge theories with matter
-  date: 2026-02
-  url: https://arxiv.org/abs/2602.20661
-  category: quantum-error-correction
-  subcategory: method
-  authors:
-  - Luca Spagnoli
-  - Alessandro Roggero
-  - Nathan Wiebe
-  venue: ''
-  code_url: ''
-  project_url: ''
-  abstract: In this work we extend the connection between Quantum Error Correction
-    (QEC) and Lattice Gauge Theories (LGTs) by showing that a \mathbb{Z}_N gauge theory
-    with prime dimension N coupled to dynamical matter can be expressed as a qudit
-    stabilizer code. Using the stabilizer formalism we show how to formulate an exact
-    mapping of the encoded \mathbb{Z}_N gauge theory onto two different bosonic models,
-    uncovering a logical duality generated by error correction itself. From this perspective,
-    quantum error correction provides a unifying language to expose dual descriptions
-    of lattice gauge theories. In addition, we generalize earlier \mathbb{Z}_2 constructions
-    on qubits to \mathbb{Z}_N on N-level qudits and demonstrate how universal fault-tolerant
-    gates can be implemented via state injection between compatible qudit codes.
 - title: Qudit stabiliser codes for \mathbb{Z}_N lattice gauge theories with matter
   date: 2026-02
   url: https://arxiv.org/abs/2602.20661
@@ -106811,7 +105943,7 @@ papers:
   date: 2025-01
   url: https://doi.org/10.4135/9798348839635
   category: survey
-  subcategory: hybrid
+  subcategory: application
   authors:
   - Riadh Ghemmour
   doi: 10.4135/9798348839635
@@ -107417,8 +106549,8 @@ papers:
     Allocation analysis.'
   date: 2026-01
   url: https://doi.org/10.1371/journal.pone.0356760
-  category: application
-  subcategory: non-agentic
+  category: quantum-algorithms
+  subcategory: application
   authors:
   - Zahid S
   - Nawaz M
@@ -110497,30 +109629,6 @@ papers:
     the exact dynamics and demonstrate that the generated correlations can be read
     out using a single probe qubit. The resulting dynamics can be simulated with analog
     and digital quantum simulators.
-- title: Scalable quantum resources with short-range interacting spin-\frac12 chains
-  date: 2026-03
-  url: https://arxiv.org/abs/2603.17071
-  category: quantum-simulation
-  subcategory: method
-  authors:
-  - Marcin Płodzień
-  - Jan Chwedeńczuk
-  venue: ''
-  code_url: ''
-  project_url: ''
-  abstract: The dynamical generation of quantum resources, such as many-body entanglement,
-    Bell correlations or spin squeezing, can be achieved via one-axis twisting (OAT)
-    dynamics, which require all-to-all couplings. However, current digital and analog
-    quantum simulation platforms natively provide short-range or power-law couplings
-    that decay too quickly for this purpose. We demonstrate that two spin-\tfrac12
-    chain models -- a staggered nearest-neighbor XXX chain and a long-range XXZ chain
-    -- develop an effective OAT nonlinearity when projected onto the symmetric sector.
-    We show that these dynamics generate metrologically useful spin-squeezed states
-    and Greenberger-Horne-Zeilinger coherences that ensure violation of many-body
-    Bell inequalities. We confirm the accuracy of this mapping by comparing it to
-    the exact dynamics and demonstrate that the generated correlations can be read
-    out using a single probe qubit. The resulting dynamics can be simulated with analog
-    and digital quantum simulators.
 - title: Scalable surface ion trap design for magnetic quantum sensing and gradiometry
   date: 2026-04
   url: https://arxiv.org/abs/2604.21342
@@ -110815,28 +109923,6 @@ papers:
     we can improve upon 18 upper bounds on the maximum size of n-qubit codes with
     6 \leq n \leq 19. Our work highlights the practicality and scalability of semidefinite
     programming for quantum coding bounds.
-- title: Search-Driven Clause Learning for Product-State Quantum k-SAT (PRODSAT-QSAT)
-  date: 2026-03
-  url: https://arxiv.org/abs/2603.20038
-  category: quantum-algorithms
-  subcategory: theory
-  authors:
-  - Samuel González-Castillo
-  - Joon Hyung Lee
-  - Alfons Laarman
-  venue: ''
-  code_url: ''
-  project_url: ''
-  abstract: 'We study PRODSAT-QSAT(k): given rank-one k-local projectors, determine
-    whether a quantum k-SAT instance admits a satisfying product state. We present
-    a CDCL-style refutation framework that searches a finite partition of each qubit''s
-    Bloch sphere while a sound theory solver checks region feasibility using a geometric
-    overapproximation of the projection amplitudes for each constraint. When the theory
-    solver proves that no state in a region can satisfy a constraint, it produces
-    a sound conflict clause that blocks that region; accumulated blocking clauses
-    can yield a global result of product-state unsatisfiability (UN-PRODSAT). We formalise
-    the problem, prove the soundness of the clause-learning rule, and describe a practical
-    algorithm and implementation.'
 - title: Search-Driven Clause Learning for Product-State Quantum k-SAT (PRODSAT-QSAT)
   date: 2026-03
   url: https://arxiv.org/abs/2603.20038
@@ -112234,7 +111320,7 @@ papers:
   date: 2012-01
   url: https://doi.org/10.4135/9781446288139.n2
   category: survey
-  subcategory: hybrid
+  subcategory: application
   authors: []
   doi: 10.4135/9781446288139.n2
   venue: Publishing Journal Articles
@@ -113759,8 +112845,8 @@ papers:
     quantum key by using two setups operating at wavelengths of 780 and 850 nm and
     transmitting photons via one quantum channel 23 cm long. The distribution rate
     of the sifted quantum key and the quantum bit error rate for a wavelength of 780
-    nm was $11502\pm 290 bit/s and 2.4\pm 0.4\% , and for a wavelength of 850 nm—
-    10627\pm 290 bit/s and 3.9\pm 0.5\%$
+    nm was 11502\pm 290 bit/s and 2.4\pm 0.4\% , and for a wavelength of 850 nm— 10627\pm
+    290 bit/s and 3.9\pm 0.5\%
   venue: Optoelectronics Instrumentation and Data Processing
 - title: Simultaneous Perturbation as a Spectral Filter
   date: 2026-09
@@ -115244,7 +114330,7 @@ papers:
     yields a compact algebraic description and permits explicit computation. Using
     this description, we prove several maximality results for broad classes of QNN
     architectures. Under some mild technical conditions we establish a bijection between
-    classes of models with the same area $A:=R\cdot L that preserves the frequency
+    classes of models with the same area A:=R\cdot L that preserves the frequency
     spectrum, where R denotes the number of qubits and L the number of layers, which
     we consequently call spectral invariance under area-preserving transformations.
     With this we explain the symmetry in R and L in the results often observed in
@@ -115259,7 +114345,7 @@ papers:
     generators of a QNN must be chosen in order to obtain a maximal frequency spectrum
     for a given area A , thereby contributing to a deeper theoretical understanding.
     However, our numerical experiments show that trainability depends not only on
-    A = RL$ , but also on the choice of ( R , L ), so that knowledge of the maximum
+    A = RL , but also on the choice of ( R , L ), so that knowledge of the maximum
     frequency spectrum alone is not sufficient to ensure good trainability. While
     the maximality analysis limits the space of attainable frequency spectra and characterizing
     these spectra helps to understand the effect of the ansatz choice, it does not
@@ -116895,31 +115981,6 @@ papers:
     one-qubit, one-layer ansatz. As applications, we derive necessary conditions on
     probability measures for avoiding BPs and cost concentration, and sufficient conditions
     that suppress noise-induced deviations.
-- title: 'Structural f-divergence: Tight universal bounds for cost function moments
-    and gradients in parameterized quantum circuits'
-  date: 2026-05
-  url: https://arxiv.org/abs/2605.18051
-  category: quantum-algorithms
-  subcategory: method
-  authors:
-  - Tomohiro Nishiyama
-  - Yoshihiko Hasegawa
-  venue: ''
-  code_url: ''
-  project_url: ''
-  abstract: The barren plateau phenomenon, in which cost-function gradients of variational
-    quantum algorithms vanish exponentially, remains a central obstacle for near-term
-    quantum computing. Existing analyses typically depend on t-design or Haar-random
-    assumptions and bound quantities at the level of unitary distributions, offering
-    limited insight for designing probability measures on the parameter space of parameterized
-    quantum circuits. In this paper, we introduce the structural f-divergence, a symmetric
-    f-divergence-based measure between probability distributions on the parameter
-    space. We establish analytically trade-off inequalities that bound the discrepancies
-    in the expected gradient magnitude and in the cost-function moments between a
-    distribution on PQC and a reference distribution; equality is attained by a minimal
-    one-qubit, one-layer ansatz. As applications, we derive necessary conditions on
-    probability measures for avoiding BPs and cost concentration, and sufficient conditions
-    that suppress noise-induced deviations.
 - title: Structure-Agnostic Unitary Learning from Quantum Observable Dynamics with
     Application to Hamiltonian Identification
   date: 2026-07
@@ -117447,35 +116508,6 @@ papers:
     perspective paves the way for more gate-efficient algorithms suitable for nearterm
     hardware applications.
   venue: ''
-- title: Sublinear Classical-to-Quantum Data Encoding Using n-Toffoli Gates
-  date: 2025-08
-  url: https://arxiv.org/abs/2505.06054
-  category: quantum-algorithms
-  subcategory: theory
-  authors:
-  - Vittorio Pagni
-  - Gary Schmiedinghoff
-  - Kevin Lively
-  abstract: Quantum state preparation, also known as encoding or embedding, is a crucial
-    initial step in many quantum algorithms and often constrains theoretical quantum
-    speedup in fields such as quantum machine learning and linear equation solvers.
-    One common strategy is amplitude encoding, which embeds a classical input vector
-    of sizeN=2^{n}in the amplitudes of an n-qubit register. For arbitrary vectors,
-    the circuit depth typically scales linearly with the input size N, rapidly becoming
-    unfeasible on near-term hardware. We propose a general-purpose procedure with
-    sublinear average depth in N, increasing the window of utility. Our amplitude
-    encoding method encodes arbitrary complex vectors of sizeN=2^{n}at any desired
-    binary precision using a register withnqubits plus 2 ancillas and a sublinear
-    number of multi-controlled NOT (MCX) gates, at the cost of a probabilistic success
-    rate proportional to the sparsity of the encoded data. The core idea of our procedure
-    is to construct an isomorphism between target states and hypercube graphs, in
-    which specific reflections correspond to MCX gates. This reformulates the state
-    preparation problem in terms of permutations and binary addition. The use of MCX
-    gates as fundamental operations makes this approach particularly suitable for
-    quantum platforms such as ion traps and neutral atom devices. This geometrical
-    perspective paves the way for more gate-efficient algorithms suitable for nearterm
-    hardware applications.
-  venue: ''
 - title: Sublinear Copies Suffice for Fidelity Estimation with Pauli Measurements
   date: 2026-09
   url: https://arxiv.org/abs/2609.35547
@@ -117914,38 +116946,6 @@ papers:
     3\,GHz qubits. These results demonstrate that proper IR shielding and thermalization
     are essential for suppressing quasiparticle poisoning and enabling high-coherence,
     scalable superconducting qubit systems.
-- title: Suppression of Quasiparticle Poisoning to 10^{-11} Levels in Superconducting
-    Qubits via Infrared Shielding
-  date: 2026-06
-  url: https://arxiv.org/abs/2606.07339
-  category: quantum-hardware
-  subcategory: systems
-  authors:
-  - Wei-En Lin
-  - Chen-Hsun Ma
-  - Erh-Hsiang Yeh
-  - Wei-Lun Peng
-  - Yu-Sen Wei
-  venue: ''
-  code_url: ''
-  project_url: ''
-  abstract: Quasiparticle poisoning bottlenecks superconducting qubits, limiting coherence
-    and the scalability of quantum processors. In this work, we systematically investigate
-    quasiparticle poisoning in superconducting qubits under three infrared (IR) shielding
-    configurations, ranging from a dedicated multi-layer design to a simplified implementation.
-    By measuring quasiparticle-induced parity switching, we demonstrate a suppression
-    of the switching rate by over four orders of magnitude via the implementation
-    of improved shielding. In the best configuration, the rate decreases over time
-    following cooldown and reaches 0.069\,Hz on day 34, corresponding to an anticipated
-    quasiparticle density per Cooper pair of 1.88\times10^{-11}. To our knowledge,
-    this represents the lowest quasiparticle density reported in the literature to
-    date. The remaining quasiparticle population is likely dominated by sporadic phonon
-    bursts stemming from mechanical stress release in the on-chip films, as well as
-    from the surrounding environment. The effective qubit temperature follows the
-    phonon bath down to 17\,mK, enabling initialization errors of \sim 0.01\% for
-    3\,GHz qubits. These results demonstrate that proper IR shielding and thermalization
-    are essential for suppressing quasiparticle poisoning and enabling high-coherence,
-    scalable superconducting qubit systems.
 - title: Surface code logical operations on a superconducting quantum processor
   date: 2026-07
   url: https://arxiv.org/abs/2607.01473
@@ -118198,37 +117198,6 @@ papers:
     error, the use of a higher-order Trotterization should be circumspect, and the
     Trotter error would play an insignificant role in particular applications in an
     early stage of realized noisy intermediate-scale quantum (NISQ) devices.
-- title: Symmetries and overparametrization properties of Hamiltonian variational
-    ansatzes for the (1+1)d \mathbb{Z}_2 lattice gauge theory
-  date: 2026-06
-  url: https://arxiv.org/abs/2606.05719
-  category: quantum-machine-learning
-  subcategory: method
-  authors:
-  - Kanta Yamanaka
-  - Takanori Daiza
-  - Katsumi Imaizumi
-  - Yutaro Iiyama
-  - Lento Nagano
-  venue: ''
-  code_url: ''
-  project_url: ''
-  abstract: We perform detailed studies of five Hamiltonian variational ansatzes (HVA)
-    based on the Hamiltonian of the (1+1)d \mathbb{Z}_2 lattice gauge theory. The
-    ansatzes are designed to respect local and global symmetries of the original Hamiltonian
-    and therefore act on a finely segmented state Hilbert space. Following Larocca
-    et al. (2023), we numerically study the dimension of the dynamical Lie algebra
-    (DLA) and the rank of the quantum Fisher information matrix (QFIM) of the ansatzes
-    within specific invariant subspaces. The ansatzes all involve sums of weight-three
-    Paulis in their generators, which is a feature that have so far been underexplored
-    in this context. We also perform numerical experiments to determine the ground
-    state energy of the original Hamiltonian via variational quantum eigensolver (VQE),
-    and observe that overparametrization of the ansatzes coincides with the apparent
-    disappearance of local minima in the loss function, in line with the finding in
-    the reference. Finally, the decay rate of the VQE loss function under gradient
-    descent optimization is revealed to scale linearly with the number of parameters
-    in the ansatz. These results help to enrich the theory of overparameterization
-    of quantum circuits and inform the design of scalable variational ansatzes.
 - title: Symmetries and overparametrization properties of Hamiltonian variational
     ansatzes for the (1+1)d \mathbb{Z}_2 lattice gauge theory
   date: 2026-06
@@ -119524,7 +118493,7 @@ papers:
     measurements. The proposed TR-QNet is evaluated on three distinct datasets, namely
     Iris, MNIST, and CIFAR-10, to demonstrate the enhanced precision achieved for
     binary classification. In quantum simulations, the proposed TR-QNet achieves promising
-    precision of $94.5\% 94.5 % , 86.16\% 86.16 % , and 83.54\%$ 83.54 % on the Iris,
+    precision of 94.5\% 94.5 % , 86.16\% 86.16 % , and 83.54\% 83.54 % on the Iris,
     MNIST, and CIFAR-10 datasets. Benchmark studies have been conducted on state-of-the-art
     quantum and classical implementations of TN models to show the efficacy of the
     proposed TR-QNet. Moreover, the scalability of TR-QNet highlights its potential
@@ -122506,31 +121475,6 @@ papers:
     of the time resources needed for quantum simulations and quantum algorithms implemented
     within the DAQC framework, facilitating a rigorous comparison with other approaches.
   venue: Physical Review Research
-- title: Tight Contraction Rates for Primitive Channels under Quantum f-Divergences
-  date: 2026-05
-  url: https://arxiv.org/abs/2605.06452
-  category: quantum-cryptography
-  subcategory: theory
-  authors:
-  - Matthew Simon Tan
-  - Marco Tomamichel
-  - Ian George
-  venue: ''
-  code_url: ''
-  project_url: ''
-  abstract: Data-processing inequalities capture the phenomenon that two probability
-    distributions can only become less distinguishable under any common post-processing.
-    For more fine-grained inequalities, one turns to strong data-processing inequality
-    (SDPI) constants, which give the strongest inequalities for a given channel and
-    reference state for a fixed measure of distinguishability. These quantities have
-    been used to quantify the rate at which time-homogeneous Markov chains contract
-    towards a fixed point both in the classical and quantum setting. In this work,
-    we establish that quantum f-divergences satisfy a local reverse Pinsker inequality,
-    which implies the asymptotic contraction rate of a primitive channel to its stationary
-    state is upper bounded by the SDPI constant of any non-commutative χ^2-divergence.
-    Using quantum-detailed balance, we establish a sufficient condition for these
-    bounds to be tight. Finally, we apply these results to Petz, Matsumoto, and Hirche-Tomamichel
-    f-divergences, establishing new and strengthening previously known results.
 - title: Tight Contraction Rates for Primitive Channels under Quantum f-Divergences
   date: 2026-05
   url: https://arxiv.org/abs/2605.06452
@@ -125792,35 +124736,6 @@ papers:
     for probing multipartite entanglement in high-energy collisions and provides a
     general mixed state framework that applies to any tripartite spin system.
   venue: arXiv (Cornell University)
-- title: Tripartite Entanglement in e^+ e^- \to t \bar{t} Z
-  date: 2026-06
-  url: https://arxiv.org/abs/2606.11296
-  category: quantum-information
-  subcategory: method
-  authors:
-  - Dorival Gonçalves
-  - Alberto Navarro
-  - Kazuki Sakurai
-  abstract: Multipartite entanglement is a uniquely quantum form of correlation that
-    captures collective properties of a composite quantum state beyond those encoded
-    in its bipartite subsystems. We investigate this phenomenon in the process e^+e^-\to
-    t\bar tZ at a future lepton collider, where the final state spins span the tripartite
-    Hilbert space \mathscr{H} = \mathbb{C}^2 \otimes \mathbb{C}^2 \otimes \mathbb{C}^3.
-    Starting from the Standard Model helicity amplitudes, we reconstruct the full
-    12\times 12 spin density matrix and characterise its entanglement structure through
-    one-to-one negativities, one-to-other negativities, and the genuine multipartite
-    negativity, evaluated at three increasingly inclusive levels of phase space integration.
-    Pairwise entanglement is generally suppressed relative to the collective (one-to-other)
-    and the genuine multipartite entanglement, and all measures decrease as more kinematic
-    information is integrated out. Assuming quantum tomography in the fully leptonic
-    decay channel at \sqrt{s}=1 TeV, we find that collective entanglement should be
-    accessible at a realistic high-luminosity polarised lepton collider. By contrast,
-    certifying genuine multipartite entanglement is more challenging, with only limited
-    sensitivity projected for a specific polarisation benchmark within the expected
-    ILC luminosity. The study establishes e^+e^-\to t \bar{t}Z as an attractive laboratory
-    for probing multipartite entanglement in high-energy collisions and provides a
-    general mixed state framework that applies to any tripartite spin system.
-  venue: arXiv (Cornell University)
 - title: 'Triple-layer quantum defense: Quantum communication, sensing, and ML detection
     for power grid AGC security'
   date: 2026-06
@@ -127657,8 +126572,8 @@ papers:
 - title: Unmasking conversational bias in AI multiagent systems.
   date: 2026-01
   url: https://doi.org/10.1371/journal.pone.0355458
-  category: application
-  subcategory: non-agentic
+  category: quantum-algorithms
+  subcategory: systems
   authors:
   - Coppolillo E
   - Manco G
@@ -130328,8 +129243,8 @@ papers:
     of written versus spoken qualitative text.
   date: 2026-01
   url: https://doi.org/10.1371/journal.pgph.0006804
-  category: application
-  subcategory: non-agentic
+  category: quantum-algorithms
+  subcategory: method
   authors:
   - Akinreni T
   - Buitrago-García T
@@ -130568,61 +129483,6 @@ papers:
     9 QML applications, Élivágar achieves 5.3% higher accuracy and a 271\times speedup
     compared to state-of-the-art QCS methods.
   venue: arXiv (Cornell University)
-- title: 'Λ\bar Λ spin correlations in high-energy collisions from quantum channels:
-    an open quantum system view of hadronization'
-  date: 2026-06
-  url: https://arxiv.org/abs/2606.30737
-  category: quantum-information
-  subcategory: theory
-  authors:
-  - João Barata
-  - Iván Cuntín
-  - Enrique Rico
-  - Bin Wu
-  venue: ''
-  code_url: ''
-  project_url: ''
-  abstract: We construct a quantum information-centered approach to describe the experimentally
-    observed behavior of hyperon spin-pair correlations in high-energy collider experiments.
-    The evolution of the spin density matrix of the hyperon pair is treated in the
-    language of quantum channels, accounting both for the spin dynamics in \mathbb{C}^2\otimes\mathbb{C}^2
-    and for the pair's angular separation ΔR. We show that the experimental data are
-    consistent with an evolution under a two-qubit depolarizing channel, from which
-    a Lindblad master equation is derived. This provides an open quantum system picture
-    of spin dynamics during the hadronization transition, which is not naturally captured
-    by other quantum channels, and we discuss its microscopic origins. These results
-    show that quantum information science can offer new insights into confinement
-    dynamics beyond the classification of entanglement in the final particle states.
-- title: 'σ-VQE: Excited-state preparation of quantum many-body scars with shallow
-    circuits'
-  date: 2026-02
-  url: https://arxiv.org/abs/2602.20881
-  category: quantum-machine-learning
-  subcategory: method
-  authors:
-  - Eoin Carolan
-  - Nathan Keenan
-  - Gabriele Cenedese
-  - Giuliano Benenti
-  venue: ''
-  code_url: ''
-  project_url: ''
-  abstract: 'We present and benchmark a type of variational quantum eigensolver (VQE),
-    which we denote σ-VQE. It is designed to target mid-spectrum eigenstates and prepare
-    quantum many-body scar states. The approach leverages the fact that noisy intermediate-scale
-    quantum devices are limited in their ability to generate generic highly entangled
-    states. This modified VQE pairs a low-depth circuit with an energy-selective objective
-    that explicitly penalizes energy variance around a chosen target energy. The cost
-    function exploits the limited expressibility of the shallow circuit as atypical
-    low-entanglement eigenstates such as scar states are preferentially selected.
-    We validate this mechanism across two complementary families of models that contain
-    many-body scar states: the Shiraishi-Mori embedding approach and a matrix product
-    state parent Hamiltonian construction. We define an unbiased estimation scheme
-    for the nonlinear cost function that is compatible with qubit-wise commuting grouping
-    and bitstring reuse. A proof-of-principle demonstration using a small-system instance
-    was performed on IBM Fez (Heron r2 QPU). These results motivate its use as a practical
-    algorithm for detecting quantum many-body scars and variationally generating states
-    with appreciable scar state overlap.'
 - title: ВАРІАЦІЙНИЙ КВАНТОВИЙ АЛГОРИТМ РОЗВ’ЯЗКУ ЛІНІЙНИХ СИСТЕМ ДЛЯ СИСТЕМ ПІДТРИМКИ
     ПРИЙНЯТТЯ РІШЕНЬ
   date: 2026-10
@@ -131032,48 +129892,6 @@ papers:
     OpenCL (Cross-platform) --- 🧮 THE MATHEMATICAL FOUNDATION The speedup is not optimization
     — it is algorithmic reduction: Classical (C/Rust/Zig): O'
   venue: Zenodo (CERN European Organization for Nuclear Research)
-- title: From Quantum Computing to Quantum-inspired Computation for Neuromorphic Advancement
-    -- A Survey
-  date: ''
-  url: https://doi.org/10.36227/techrxiv.24053250.v1
-  category: survey
-  subcategory: review
-  authors:
-  - Ravi Kumar Jha
-  abstract: 'There has been a rapid advancement in developing computational models
-
-    originating from the governing principles of quantum mechanics. Quantum
-
-    computing approaches such as variational quantum algorithms (VQAs) and
-
-    quantum-inspired algorithms have shown advantages across various
-
-    applications. VQAs hav'
-  doi: 10.36227/techrxiv.24053250.v1
-- title: 'Navigating the Quantum Computing Threat Landscape for Blockchains: A Comprehensive
-    Survey'
-  date: ''
-  url: https://doi.org/10.36227/techrxiv.24136440
-  category: survey
-  subcategory: review
-  authors:
-  - Hassan Khodaiemehr
-  - Khadijeh Bagheri
-  - Chen Feng
-  abstract: '&lt;p&gt;Quantum computers pose a significant threat to blockchain technology’s
-    security, which heavily relies on public-key cryptography and hash functions.
-    The cryptographic algorithms used in blockchains, based on large odd prime numbers
-    and discrete logarithms, can be easily compromised by quant'
-  doi: 10.36227/techrxiv.24136440
-- title: Measuring and suppressing superconducting qubit populations
-  date: ''
-  url: https://doi.org/10.14264/a1c7ce2
-  category: quantum-hardware
-  subcategory: systems
-  authors:
-  - ''
-  - Rohit Navarathna
-  doi: 10.14264/a1c7ce2
 - title: Error semitransparent universal control of a bosonic logical qubit.
   date: 2026-01
   url: https://doi.org/10.1038/s41467-026-78317-y
@@ -133148,8 +131966,8 @@ papers:
     provide additional power over classical proof systems. These separations, however,
     use substantial coherent quantum computation, often through the quantum Fourier
     transform. We prove that a minimal quantum resource already suffices to outperform
-    every classical verifier. Namely, we show the separation $\mathsf{MA} \subsetneq
-    \mathsf{StoqMA} relative to a classical oracle. The class \mathsf{StoqMA}$, introduced
+    every classical verifier. Namely, we show the separation \mathsf{MA} \subsetneq
+    \mathsf{StoqMA} relative to a classical oracle. The class \mathsf{StoqMA}, introduced
     by Bravyi, Bessen, and Terhal (arXiv 2006), restricts the verifier to classical
     reversible computation, followed by a single Hadamard-basis measurement. Its power
     is closely tied to the complexity of stoquastic Hamiltonians, a sign-problem-free
@@ -145758,12 +144576,12 @@ papers:
   project_url: ''
   abstract: 'We study exact quantum algorithms for block compositions of total Boolean
     functions. For an outer function f of degree D and an inner function g on m bits,
-    we prove $ Q_E(f\circ g)=O\!\left(mD+Q_E(f)Q_{1/(4D)}(g)\right). The algorithm
-    combines approximate inner evaluations with a finite exact correction. Its two
-    costs are governed by different parameters of the outer function: exact query
-    complexity determines the cost of simulation, whereas polynomial degree determines
-    the number of inner blocks used in the correction. We first establish the construction
-    with an arity-dependent error threshold and then obtain the degree-dependent threshold
+    we prove Q_E(f\circ g)=O\!\left(mD+Q_E(f)Q_{1/(4D)}(g)\right). The algorithm combines
+    approximate inner evaluations with a finite exact correction. Its two costs are
+    governed by different parameters of the outer function: exact query complexity
+    determines the cost of simulation, whereas polynomial degree determines the number
+    of inner blocks used in the correction. We first establish the construction with
+    an arity-dependent error threshold and then obtain the degree-dependent threshold
     above. For recursive ternary not-all-equal, this gives an exact algorithm using
     (3/\sqrt2)^{k(1+o(1))} queries asymptotically. More generally, for every fixed
     nonconstant total gadget h, we determine the exact recursive rate as \max\{\textrm{deg}(h),\operatorname{Adv}^{\pm}(h)\}
@@ -145773,7 +144591,7 @@ papers:
     transfer in Tal and Kulkarni 2016, Chicago Journal of Theoretical Computer Science).
     We construct a family with s=\operatorname{bs}=\operatorname{fbs}\ge Q_E^{3/2-o(1)},
     improving the previous exponent 1.1527\ldots. A second construction gives R \ge
-    Q_E^{2-o(1)}, improving the previous exponent 3/2$. We also allow different inner
+    Q_E^{2-o(1)}, improving the previous exponent 3/2. We also allow different inner
     functions and give analogous quantitative separations in quantum communication.'
 - title: Fidelity Dynamics of a Jaynes--Cummings Qubit under Markovian and Non-Markovian
     Coupling Noise
@@ -148327,7 +147145,7 @@ papers:
     this equivalence, we construct explicit strong matrix samplers with optimal randomness
     overhead and near-optimal sample complexity via constructing quantum-proof extractors.
     Specifically for matrix dimension D, accuracy \varepsilon and failure probability
-    δ\leq\varepsilon, our matrix sampler uses $ m+O_α(\log(D/δ)) random bits and O_α\!\left(\varepsilon^{-2-α}\log^{1+α}(D/δ)\right)
+    δ\leq\varepsilon, our matrix sampler uses m+O_α(\log(D/δ)) random bits and O_α\!\left(\varepsilon^{-2-α}\log^{1+α}(D/δ)\right)
     samples, for any constant α&gt;0. Compared with the matrix sampler of Xun and
     Zuckerman (CCC 2025), our construction has improvements in two aspects. Under
     optimal random seed length, we can replace the \operatorname{poly} D dependence
@@ -148337,7 +147155,7 @@ papers:
     at most (1+α)\log a+(2+α)\log(1/η)+O_α(1) for n-bit sources with conditional min-entropy
     n-a and error η. We also obtain strong quantum-proof extractors for every constant
     entropy rate, for any error as small as 2^{-Ω(n)}, having optimal seed length
-    O(\log(n/η)) and output length Ω(n)$, improving previous constructions.
+    O(\log(n/η)) and output length Ω(n), improving previous constructions.
 - title: On the Quantum Chromatic Gap II
   date: 2026-10
   url: https://arxiv.org/abs/2610.40571
@@ -148618,7 +147436,7 @@ papers:
   code_url: ''
   project_url: ''
   abstract: We establish upper bounds on the Shannon entropy \mathbb H(\widehat f^{\,2})
-    of the Fourier distribution of Boolean functions. We prove that $ \mathbb H(\widehat
+    of the Fourier distribution of Boolean functions. We prove that \mathbb H(\widehat
     f^{\,2}) =O\!\left(\log\bigl(1+\|\widehat f\|_{1,1/3}\bigr)\right), where \|\widehat
     f\|_{1,1/3} denotes the minimum spectral norm of a pointwise 1/3-approximant to
     f. This implies \mathbb H(\widehat f^{\,2})=O(\mathsf R^\oplus(f)), where \mathsf
@@ -148631,7 +147449,7 @@ papers:
     These results strengthen earlier bounds of (Arunachalam et al. 2021) by extending
     approximation-based entropy estimates to Shannon entropy and allowing one-sided
     and overlapping exact representations. The proofs use an entropy bound from a
-    sequence of increasingly accurate approximants of f$ with small spectral norm.
+    sequence of increasingly accurate approximants of f with small spectral norm.
     Our techniques also find an application in quantum communication complexity, where
     it improves a lower bound for the bounded-error quantum communication complexity
     of XOR functions.
