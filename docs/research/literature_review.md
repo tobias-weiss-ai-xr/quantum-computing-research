@@ -66,9 +66,9 @@
 
 **Recent papers:**
 
-- [2026-12] Single Photons Carry the Clock: Deterministic Quantum Synchronization over an Intercity Fiber L — https://arxiv.org/abs/2612.01548v1
-- [2026-12] Thermodynamic limits of a quasi-polynomial quantum algorithm for module lattices — https://arxiv.org/abs/2612.02416v1
-- [2026-12] Optimal Codes in $D\ge 3$ Dimensions — https://arxiv.org/abs/2612.02151v1
+- [2026-12] Single Photons Carry the Clock: Deterministic Quantum Synchronization over an Intercity Fiber L — https://arxiv.org/abs/2612.01548
+- [2026-12] Thermodynamic limits of a quasi-polynomial quantum algorithm for module lattices — https://arxiv.org/abs/2612.02416
+- [2026-12] Optimal Codes in D\ge 3 Dimensions — https://arxiv.org/abs/2612.02151
 
 ---
 
@@ -78,9 +78,9 @@
 
 **Recent papers:**
 
-- [2026-12] Efficient Classical Algorithm for Non-Unital Noisy Quantum Circuit Sampling — https://arxiv.org/abs/2612.01582v1
-- [2026-12] Pretrained Neural Generation of Quantum Circuits for Many-Body Dynamics — https://arxiv.org/abs/2612.01203v1
-- [2026-12] Classical Regularization in Variational Quantum Eigensolvers: from Noiseless Landscapes to Real — https://arxiv.org/abs/2612.01779v1
+- [2026-12] Efficient Classical Algorithm for Non-Unital Noisy Quantum Circuit Sampling — https://arxiv.org/abs/2612.01582
+- [2026-12] Pretrained Neural Generation of Quantum Circuits for Many-Body Dynamics — https://arxiv.org/abs/2612.01203
+- [2026-12] Classical Regularization in Variational Quantum Eigensolvers: from Noiseless Landscapes to Real — https://arxiv.org/abs/2612.01779
 
 ---
 
@@ -90,9 +90,9 @@
 
 **Recent papers:**
 
-- [2026-12] First Quantization Encoding Algorithms for Molecular Systems with Operator-Level Fermionic Cons — https://arxiv.org/abs/2612.01835v1
-- [2026-12] Channel Trade-offs and Hardware Boundaries in Symmetry-Breaking Variational Quantum Eigensolver — https://arxiv.org/abs/2612.00806v1
-- [2026-12] Adaptive Quantum Kernels for Small-Data Classification — https://arxiv.org/abs/2612.02666v1
+- [2026-12] First Quantization Encoding Algorithms for Molecular Systems with Operator-Level Fermionic Cons — https://arxiv.org/abs/2612.01835
+- [2026-12] Channel Trade-offs and Hardware Boundaries in Symmetry-Breaking Variational Quantum Eigensolver — https://arxiv.org/abs/2612.00806
+- [2026-12] Adaptive Quantum Kernels for Small-Data Classification — https://arxiv.org/abs/2612.02666
 
 ---
 
@@ -102,8 +102,8 @@
 
 **Recent papers:**
 
-- [2026-12] Evolutionary optimization of micromagnet geometry for balancing spin qubit performance and addr — https://arxiv.org/abs/2612.01272v1
-- [2026-12] Structure-dependent squeezing and readout performance of Josephson array parametric amplifiers: — https://arxiv.org/abs/2612.02174v1
+- [2026-12] Evolutionary optimization of micromagnet geometry for balancing spin qubit performance and addr — https://arxiv.org/abs/2612.01272
+- [2026-12] Structure-dependent squeezing and readout performance of Josephson array parametric amplifiers: — https://arxiv.org/abs/2612.02174
 - [2026-12] Spectral Resonance Control: Algorithm, Statistical Theory, and Experimental Protocols for Measu — https://doi.org/10.5281/zenodo.24702862
 
 ---
@@ -114,9 +114,9 @@
 
 **Recent papers:**
 
-- [2026-12] Scaling Laws for Neural Quantum Error Decoding — https://arxiv.org/abs/2612.02250v1
-- [2026-12] Finiteness of Shallow Logical Operators and a Sharp Depth Threshold — https://arxiv.org/abs/2612.02000v1
-- [2026-12] Constructive examples of superadditivity of classical communication via quantum error correctin — https://arxiv.org/abs/2612.06131v1
+- [2026-12] Scaling Laws for Neural Quantum Error Decoding — https://arxiv.org/abs/2612.02250
+- [2026-12] Finiteness of Shallow Logical Operators and a Sharp Depth Threshold — https://arxiv.org/abs/2612.02000
+- [2026-12] Constructive examples of superadditivity of classical communication via quantum error correctin — https://arxiv.org/abs/2612.06131
 
 ---
 
@@ -126,9 +126,9 @@
 
 **Recent papers:**
 
-- [2026-12] A digital twin of non-equilibrium flow in a strongly interacting Fermi gas — https://arxiv.org/abs/2612.04514v1
-- [2026-12] Quantum computer simulation of critical mean-field systems: Third-order exceptional point and K — https://arxiv.org/abs/2612.05713v1
-- [2026-12] A tensor is all you need: resolving quantum field theory to four loops and beyond — https://arxiv.org/abs/2612.06299v1
+- [2026-12] A digital twin of non-equilibrium flow in a strongly interacting Fermi gas — https://arxiv.org/abs/2612.04514
+- [2026-12] Quantum computer simulation of critical mean-field systems: Third-order exceptional point and K — https://arxiv.org/abs/2612.05713
+- [2026-12] A tensor is all you need: resolving quantum field theory to four loops and beyond — https://arxiv.org/abs/2612.06299
 
 ---
 
@@ -138,9 +138,9 @@
 
 **Recent papers:**
 
-- [2026-12] Learning Verifiable Entanglement Witnesses in High-Dimensional Systems — https://arxiv.org/abs/2612.01217v1
-- [2026-12] The success probability of quantum teleportation based on the elegant joint measurement — https://arxiv.org/abs/2612.03022v1
-- [2026-12] Characterization of equal-entanglement subspaces — https://arxiv.org/abs/2612.03033v1
+- [2026-12] Learning Verifiable Entanglement Witnesses in High-Dimensional Systems — https://arxiv.org/abs/2612.01217
+- [2026-12] The success probability of quantum teleportation based on the elegant joint measurement — https://arxiv.org/abs/2612.03022
+- [2026-12] Characterization of equal-entanglement subspaces — https://arxiv.org/abs/2612.03033
 
 ---
 
@@ -150,9 +150,9 @@
 
 **Recent papers:**
 
-- [2026-12] Quarkonium in the Quark-Gluon Plasma — https://arxiv.org/abs/2612.02109v1
-- [2026-12] qibocal-mcp: connecting LLM agents to an open-source calibration framework for superconducting  — https://arxiv.org/abs/2612.01515v1
-- [2026-12] On Benchmarking Quantum Algorithms Without Quantum Computers — https://arxiv.org/abs/2612.01736v1
+- [2026-12] Quarkonium in the Quark-Gluon Plasma — https://arxiv.org/abs/2612.02109
+- [2026-12] qibocal-mcp: connecting LLM agents to an open-source calibration framework for superconducting  — https://arxiv.org/abs/2612.01515
+- [2026-12] On Benchmarking Quantum Algorithms Without Quantum Computers — https://arxiv.org/abs/2612.01736
 
 ---
 
@@ -162,9 +162,9 @@
 
 **Recent papers:**
 
-- [2026-12] QPUTwin: Calibration-Faithful, Service-Oriented Digital Twins of Trapped-Ion and Superconductin — https://arxiv.org/abs/2612.00700v1
-- [2026-12] Freeriding on Entanglement Distillation to Achieve Quantum Network Tomography — https://arxiv.org/abs/2612.00714v1
-- [2026-12] Nonlinear amplitude transformations on unknown quantum states: the standard QSVT phase factors  — https://arxiv.org/abs/2612.03372v1
+- [2026-12] QPUTwin: Calibration-Faithful, Service-Oriented Digital Twins of Trapped-Ion and Superconductin — https://arxiv.org/abs/2612.00700
+- [2026-12] Freeriding on Entanglement Distillation to Achieve Quantum Network Tomography — https://arxiv.org/abs/2612.00714
+- [2026-12] Nonlinear amplitude transformations on unknown quantum states: the standard QSVT phase factors  — https://arxiv.org/abs/2612.03372
 
 ---
 
