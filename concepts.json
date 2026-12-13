@@ -1,0 +1,522 @@
+{
+  "count": 29,
+  "concepts": [
+    {
+      "term": "framework",
+      "kind": "curated",
+      "seed": true,
+      "df": 1518,
+      "match": {
+        "type": "text",
+        "forms": [
+          "framework"
+        ]
+      },
+      "papers": 1518,
+      "top_cells": [
+        "quantum-machine-learning/method",
+        "quantum-cryptography/theory",
+        "quantum-algorithms/method",
+        "quantum-algorithms/theory"
+      ]
+    },
+    {
+      "term": "Quantum Cryptography & Communication",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 1460,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "quantum-cryptography"
+      },
+      "top_cells": [
+        "quantum-cryptography/theory",
+        "quantum-cryptography/method",
+        "quantum-cryptography/application",
+        "quantum-cryptography/development"
+      ],
+      "papers": 1460
+    },
+    {
+      "term": "Quantum Algorithms & Complexity",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 1132,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "quantum-algorithms"
+      },
+      "top_cells": [
+        "quantum-algorithms/method",
+        "quantum-algorithms/theory",
+        "quantum-algorithms/application",
+        "quantum-algorithms/systems"
+      ],
+      "papers": 1132
+    },
+    {
+      "term": "Quantum Machine Learning",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 928,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "quantum-machine-learning"
+      },
+      "top_cells": [
+        "quantum-machine-learning/method",
+        "quantum-machine-learning/theory",
+        "quantum-machine-learning/application",
+        "quantum-machine-learning/development"
+      ],
+      "papers": 928
+    },
+    {
+      "term": "Quantum Hardware & Architecture",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 480,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "quantum-hardware"
+      },
+      "top_cells": [
+        "quantum-hardware/systems",
+        "quantum-hardware/theory",
+        "quantum-hardware/method",
+        "quantum-hardware/application"
+      ],
+      "papers": 480
+    },
+    {
+      "term": "Quantum Error Correction",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 461,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "quantum-error-correction"
+      },
+      "top_cells": [
+        "quantum-error-correction/method",
+        "quantum-error-correction/theory",
+        "quantum-error-correction/application",
+        "quantum-error-correction/development"
+      ],
+      "papers": 461
+    },
+    {
+      "term": "benchmark",
+      "kind": "curated",
+      "seed": true,
+      "df": 419,
+      "match": {
+        "type": "text",
+        "forms": [
+          "benchmark"
+        ]
+      },
+      "papers": 419,
+      "top_cells": [
+        "quantum-machine-learning/method",
+        "quantum-algorithms/method",
+        "quantum-simulation/method",
+        "quantum-hardware/systems"
+      ]
+    },
+    {
+      "term": "Quantum Simulation",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 416,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "quantum-simulation"
+      },
+      "top_cells": [
+        "quantum-simulation/method",
+        "quantum-simulation/theory",
+        "quantum-simulation/application",
+        "quantum-simulation/development"
+      ],
+      "papers": 416
+    },
+    {
+      "term": "Quantum Information Theory",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 407,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "quantum-information"
+      },
+      "top_cells": [
+        "quantum-information/theory",
+        "quantum-information/method",
+        "quantum-information/development",
+        "quantum-information/application"
+      ],
+      "papers": 407
+    },
+    {
+      "term": "Surveys & Taxonomies",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 284,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "survey"
+      },
+      "top_cells": [
+        "survey/review",
+        "survey/theory",
+        "survey/method",
+        "survey/application"
+      ],
+      "papers": 284
+    },
+    {
+      "term": "dataset",
+      "kind": "curated",
+      "seed": true,
+      "df": 190,
+      "match": {
+        "type": "text",
+        "forms": [
+          "dataset"
+        ]
+      },
+      "papers": 190,
+      "top_cells": [
+        "quantum-machine-learning/method",
+        "quantum-machine-learning/theory",
+        "quantum-algorithms/method",
+        "quantum-software/development"
+      ]
+    },
+    {
+      "term": "survey",
+      "kind": "curated",
+      "seed": true,
+      "df": 165,
+      "match": {
+        "type": "text",
+        "forms": [
+          "survey"
+        ]
+      },
+      "papers": 165,
+      "top_cells": [
+        "survey/review",
+        "survey/theory",
+        "quantum-cryptography/theory",
+        "quantum-machine-learning/theory"
+      ]
+    },
+    {
+      "term": "Quantum Software & Tools",
+      "kind": "taxonomy",
+      "seed": true,
+      "df": 162,
+      "match": {
+        "type": "field",
+        "field": "category",
+        "value": "quantum-software"
+      },
+      "top_cells": [
+        "quantum-software/development",
+        "quantum-software/method"
+      ],
+      "papers": 162
+    },
+    {
+      "term": "experiment",
+      "kind": "curated",
+      "seed": true,
+      "df": 135,
+      "match": {
+        "type": "text",
+        "forms": [
+          "experiment"
+        ]
+      },
+      "papers": 135,
+      "top_cells": [
+        "quantum-hardware/systems",
+        "quantum-information/theory",
+        "quantum-cryptography/application",
+        "quantum-machine-learning/theory"
+      ]
+    },
+    {
+      "term": "quantitative",
+      "kind": "curated",
+      "seed": true,
+      "df": 111,
+      "match": {
+        "type": "text",
+        "forms": [
+          "quantitative"
+        ]
+      },
+      "papers": 111,
+      "top_cells": [
+        "quantum-simulation/method",
+        "quantum-information/theory",
+        "quantum-cryptography/theory",
+        "quantum-machine-learning/method"
+      ]
+    },
+    {
+      "term": "reproducibility",
+      "kind": "curated",
+      "seed": true,
+      "df": 43,
+      "match": {
+        "type": "text",
+        "forms": [
+          "reproducibility"
+        ]
+      },
+      "papers": 43,
+      "top_cells": [
+        "quantum-machine-learning/theory",
+        "quantum-software/development",
+        "survey/review",
+        "quantum-algorithms/method"
+      ]
+    },
+    {
+      "term": "case study",
+      "kind": "curated",
+      "seed": true,
+      "df": 39,
+      "match": {
+        "type": "text",
+        "forms": [
+          "case study"
+        ]
+      },
+      "papers": 39,
+      "top_cells": [
+        "quantum-machine-learning/method",
+        "quantum-software/development",
+        "quantum-machine-learning/theory",
+        "quantum-cryptography/application"
+      ]
+    },
+    {
+      "term": "taxonomy",
+      "kind": "curated",
+      "seed": true,
+      "df": 37,
+      "match": {
+        "type": "text",
+        "forms": [
+          "taxonomy"
+        ]
+      },
+      "papers": 37,
+      "top_cells": [
+        "quantum-machine-learning/method",
+        "survey/review",
+        "survey/theory",
+        "quantum-cryptography/theory"
+      ]
+    },
+    {
+      "term": "qualitative",
+      "kind": "curated",
+      "seed": true,
+      "df": 26,
+      "match": {
+        "type": "text",
+        "forms": [
+          "qualitative"
+        ]
+      },
+      "papers": 26,
+      "top_cells": [
+        "quantum-machine-learning/method",
+        "quantum-algorithms/method",
+        "quantum-machine-learning/theory",
+        "quantum-simulation/method"
+      ]
+    },
+    {
+      "term": "systematic review",
+      "kind": "curated",
+      "seed": true,
+      "df": 20,
+      "match": {
+        "type": "text",
+        "forms": [
+          "systematic review"
+        ]
+      },
+      "papers": 20,
+      "top_cells": [
+        "quantum-cryptography/theory",
+        "quantum-cryptography/method",
+        "quantum-machine-learning/method",
+        "survey/theory"
+      ]
+    },
+    {
+      "term": "literature review",
+      "kind": "curated",
+      "seed": true,
+      "df": 19,
+      "match": {
+        "type": "text",
+        "forms": [
+          "literature review"
+        ]
+      },
+      "papers": 19,
+      "top_cells": [
+        "quantum-cryptography/theory",
+        "survey/theory",
+        "quantum-cryptography/method",
+        "survey/method"
+      ]
+    },
+    {
+      "term": "research gap",
+      "kind": "curated",
+      "seed": true,
+      "df": 4,
+      "match": {
+        "type": "text",
+        "forms": [
+          "research gap"
+        ]
+      },
+      "papers": 4,
+      "top_cells": [
+        "quantum-machine-learning/theory",
+        "quantum-cryptography/method",
+        "quantum-algorithms/method",
+        "quantum-machine-learning/method"
+      ]
+    },
+    {
+      "term": "triangulation",
+      "kind": "curated",
+      "seed": true,
+      "df": 3,
+      "match": {
+        "type": "text",
+        "forms": [
+          "triangulation"
+        ]
+      },
+      "papers": 3,
+      "top_cells": [
+        "quantum-algorithms/theory",
+        "quantum-cryptography/theory"
+      ]
+    },
+    {
+      "term": "mixed methods",
+      "kind": "curated",
+      "seed": true,
+      "df": 2,
+      "match": {
+        "type": "text",
+        "forms": [
+          "mixed methods"
+        ]
+      },
+      "papers": 2,
+      "top_cells": [
+        "quantum-algorithms/method",
+        "quantum-cryptography/theory"
+      ]
+    },
+    {
+      "term": "open access",
+      "kind": "curated",
+      "seed": true,
+      "df": 2,
+      "match": {
+        "type": "text",
+        "forms": [
+          "open access"
+        ]
+      },
+      "papers": 2,
+      "top_cells": [
+        "quantum-cryptography/theory",
+        "quantum-algorithms/method"
+      ]
+    },
+    {
+      "term": "peer review",
+      "kind": "curated",
+      "seed": true,
+      "df": 2,
+      "match": {
+        "type": "text",
+        "forms": [
+          "peer review"
+        ]
+      },
+      "papers": 2,
+      "top_cells": [
+        "survey/review",
+        "quantum-machine-learning/method"
+      ]
+    },
+    {
+      "term": "meta analysis",
+      "kind": "curated",
+      "seed": true,
+      "df": 0,
+      "match": {
+        "type": "text",
+        "forms": [
+          "meta analysis"
+        ]
+      },
+      "papers": 0,
+      "top_cells": []
+    },
+    {
+      "term": "interview",
+      "kind": "curated",
+      "seed": true,
+      "df": 0,
+      "match": {
+        "type": "text",
+        "forms": [
+          "interview"
+        ]
+      },
+      "papers": 0,
+      "top_cells": []
+    },
+    {
+      "term": "grounded theory",
+      "kind": "curated",
+      "seed": true,
+      "df": 0,
+      "match": {
+        "type": "text",
+        "forms": [
+          "grounded theory"
+        ]
+      },
+      "papers": 0,
+      "top_cells": []
+    }
+  ]
+}
