@@ -1,7 +1,7 @@
 # Trends (12-Month View)
 
-**Generated:** 2026-12-08  
-**Window:** since 2025-12 — 4566 of 5781 papers
+**Generated:** 2026-12-13  
+**Window:** since 2025-12 — 4563 of 5775 papers
 
 ## 🔥 Keyword Bursts
 
@@ -12,8 +12,8 @@
 | silicon spin | 24 | 26 | 1.2× |
 | photonic qubit | 19 | 20 | 1.2× |
 | topological qubit | 10 | 11 | 1.2× |
-| entanglement | 852 | 1023 | 1.1× |
-| benchmark | 676 | 774 | 1.1× |
+| entanglement | 851 | 1021 | 1.1× |
+| benchmark | 675 | 773 | 1.1× |
 | quantum information | 470 | 534 | 1.1× |
 | quantum simulation | 399 | 447 | 1.1× |
 | fault-tolerant | 393 | 463 | 1.1× |

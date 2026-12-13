@@ -46,23 +46,23 @@
   {
    "id": "quantum-cryptography",
    "name": "Quantum Cryptography & Communication",
-   "count": 1469,
+   "count": 1466,
    "trajectory": {
     "2023": 28,
-    "2024": 186,
-    "2025": 243,
-    "2026": 1012
+    "2024": 185,
+    "2025": 242,
+    "2026": 1011
    },
    "momentum": {
     "id": "quantum-cryptography",
     "name": "Quantum Cryptography",
-    "total": 1469,
-    "recent": 1031,
-    "prior": 251,
-    "growth_pct": 310.8,
-    "recent_share": 0.702,
-    "papers_per_month": 85.9,
-    "score": 381.0
+    "total": 1466,
+    "recent": 1030,
+    "prior": 250,
+    "growth_pct": 312.0,
+    "recent_share": 0.703,
+    "papers_per_month": 85.8,
+    "score": 382.3
    }
   },
   {
@@ -138,24 +138,24 @@
   {
    "id": "quantum-machine-learning",
    "name": "Quantum Machine Learning",
-   "count": 934,
+   "count": 931,
    "trajectory": {
     "2016": 1,
     "2023": 22,
-    "2024": 125,
-    "2025": 199,
-    "2026": 587
+    "2024": 124,
+    "2025": 198,
+    "2026": 586
    },
    "momentum": {
     "id": "quantum-machine-learning",
     "name": "Quantum Machine Learning",
-    "total": 934,
-    "recent": 608,
+    "total": 931,
+    "recent": 606,
     "prior": 189,
-    "growth_pct": 221.7,
+    "growth_pct": 220.6,
     "recent_share": 0.651,
-    "papers_per_month": 50.7,
-    "score": 286.8
+    "papers_per_month": 50.5,
+    "score": 285.7
    }
   },
   {
@@ -258,7 +258,7 @@
   {
    "id": "method",
    "name": "Method",
-   "count": 2510
+   "count": 2506
   },
   {
    "id": "non-agentic",
@@ -278,7 +278,7 @@
   {
    "id": "theory",
    "name": "Theory",
-   "count": 2024
+   "count": 2022
   }
  ],
  "timeline": [
@@ -1144,11 +1144,6 @@
   ],
   [
    "2024-01",
-   "quantum-cryptography",
-   "theory"
-  ],
-  [
-   "2024-01",
    "quantum-error-correction",
    "application"
   ],
@@ -2396,11 +2391,6 @@
    "2024-08",
    "quantum-information",
    "theory"
-  ],
-  [
-   "2024-08",
-   "quantum-machine-learning",
-   "method"
   ],
   [
    "2024-08",
@@ -4215,11 +4205,6 @@
   [
    "2025-03",
    "quantum-cryptography",
-   "method"
-  ],
-  [
-   "2025-03",
-   "quantum-cryptography",
    "systems"
   ],
   [
@@ -6561,11 +6546,6 @@
    "2025-12",
    "quantum-information",
    "theory"
-  ],
-  [
-   "2025-12",
-   "quantum-machine-learning",
-   "method"
   ],
   [
    "2025-12",
@@ -12494,11 +12474,6 @@
   ],
   [
    "2026-06",
-   "quantum-cryptography",
-   "theory"
-  ],
-  [
-   "2026-06",
    "quantum-error-correction",
    "method"
   ],
@@ -12806,11 +12781,6 @@
    "2026-06",
    "quantum-information",
    "theory"
-  ],
-  [
-   "2026-06",
-   "quantum-machine-learning",
-   "method"
   ],
   [
    "2026-06",
@@ -29303,17 +29273,17 @@
   },
   {
    "keyword": "benchmark",
-   "recent": 676,
-   "total": 774,
+   "recent": 675,
+   "total": 773,
    "burst_score": 1.11,
-   "recent_share": 0.1481
+   "recent_share": 0.1479
   },
   {
    "keyword": "quantum information",
    "recent": 470,
    "total": 534,
    "burst_score": 1.11,
-   "recent_share": 0.1029
+   "recent_share": 0.103
   },
   {
    "keyword": "magic state",
@@ -29327,7 +29297,7 @@
    "recent": 218,
    "total": 250,
    "burst_score": 1.1,
-   "recent_share": 0.0477
+   "recent_share": 0.0478
   },
   {
    "keyword": "quantum repeater",
