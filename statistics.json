@@ -1,0 +1,661 @@
+{
+  "metadata": {
+    "total_papers": 5730,
+    "generated_date": "2026-12",
+    "taxonomy": {
+      "categories": 9,
+      "subcategories": 7,
+      "total_cells": 63,
+      "filled_cells": 49,
+      "saturation": 77.8,
+      "empty_cells": 14
+    },
+    "analysis_window": {
+      "last_12m_start": "2025-12"
+    }
+  },
+  "by_category": {
+    "quantum-algorithms": 1132,
+    "quantum-cryptography": 1460,
+    "quantum-error-correction": 461,
+    "quantum-hardware": 480,
+    "quantum-information": 407,
+    "quantum-machine-learning": 928,
+    "quantum-simulation": 416,
+    "quantum-software": 162,
+    "survey": 284
+  },
+  "by_subcategory": {
+    "application": 401,
+    "development": 189,
+    "evaluation": 5,
+    "method": 2486,
+    "review": 248,
+    "systems": 392,
+    "theory": 2009
+  },
+  "by_year": {
+    "2007": 1,
+    "2012": 4,
+    "2013": 1,
+    "2014": 3,
+    "2016": 1,
+    "2018": 2,
+    "2019": 4,
+    "2020": 1,
+    "2021": 1,
+    "2022": 4,
+    "2023": 101,
+    "2024": 461,
+    "2025": 692,
+    "2026": 4454
+  },
+  "by_cell": {
+    "quantum-cryptography/theory": 685,
+    "quantum-machine-learning/method": 626,
+    "quantum-algorithms/method": 591,
+    "quantum-algorithms/theory": 529,
+    "quantum-error-correction/method": 425,
+    "quantum-cryptography/method": 402,
+    "quantum-information/theory": 385,
+    "quantum-simulation/method": 376,
+    "quantum-hardware/systems": 371,
+    "quantum-cryptography/application": 355,
+    "quantum-machine-learning/theory": 266,
+    "survey/review": 240,
+    "quantum-software/development": 161,
+    "quantum-hardware/theory": 59,
+    "quantum-hardware/method": 36,
+    "quantum-simulation/theory": 34,
+    "quantum-error-correction/theory": 27,
+    "survey/theory": 24,
+    "quantum-information/method": 17,
+    "quantum-machine-learning/application": 16,
+    "survey/method": 12,
+    "quantum-cryptography/development": 9,
+    "quantum-cryptography/systems": 8,
+    "quantum-algorithms/application": 7,
+    "quantum-hardware/application": 7,
+    "survey/application": 7,
+    "quantum-machine-learning/development": 6,
+    "quantum-machine-learning/systems": 6,
+    "quantum-hardware/development": 6,
+    "quantum-machine-learning/review": 5,
+    "quantum-error-correction/application": 4,
+    "quantum-machine-learning/evaluation": 3,
+    "quantum-algorithms/systems": 3,
+    "quantum-simulation/application": 3,
+    "quantum-information/development": 2,
+    "quantum-algorithms/development": 2,
+    "quantum-error-correction/development": 2,
+    "quantum-information/application": 2,
+    "quantum-simulation/development": 1,
+    "quantum-information/systems": 1,
+    "quantum-simulation/systems": 1,
+    "quantum-error-correction/systems": 1,
+    "quantum-error-correction/review": 1,
+    "quantum-error-correction/evaluation": 1,
+    "quantum-cryptography/review": 1,
+    "quantum-hardware/evaluation": 1,
+    "quantum-simulation/review": 1,
+    "quantum-software/method": 1,
+    "survey/systems": 1
+  },
+  "emerging_themes_12m": [
+    {
+      "keyword": "stabilizer code",
+      "papers": 110
+    },
+    {
+      "keyword": "photonic qubit",
+      "papers": 19
+    },
+    {
+      "keyword": "silicon spin",
+      "papers": 24
+    },
+    {
+      "keyword": "fidelity",
+      "papers": 496
+    },
+    {
+      "keyword": "quantum error correction",
+      "papers": 362
+    },
+    {
+      "keyword": "logical qubit",
+      "papers": 166
+    },
+    {
+      "keyword": "topological qubit",
+      "papers": 10
+    },
+    {
+      "keyword": "quantum simulation",
+      "papers": 390
+    },
+    {
+      "keyword": "surface code",
+      "papers": 170
+    },
+    {
+      "keyword": "quantum information",
+      "papers": 467
+    }
+  ],
+  "momentum": [
+    {
+      "id": "quantum-software",
+      "name": "Quantum Software",
+      "total": 162,
+      "recent": 160,
+      "prior": 1,
+      "growth_pct": 15900.0,
+      "recent_share": 0.988,
+      "papers_per_month": 13.3,
+      "score": 15998.8
+    },
+    {
+      "id": "quantum-information",
+      "name": "Quantum Information",
+      "total": 407,
+      "recent": 390,
+      "prior": 9,
+      "growth_pct": 4233.3,
+      "recent_share": 0.958,
+      "papers_per_month": 32.5,
+      "score": 4329.1
+    },
+    {
+      "id": "quantum-error-correction",
+      "name": "Quantum Error Correction",
+      "total": 461,
+      "recent": 434,
+      "prior": 16,
+      "growth_pct": 2612.5,
+      "recent_share": 0.941,
+      "papers_per_month": 36.2,
+      "score": 2706.6
+    },
+    {
+      "id": "survey",
+      "name": "Survey",
+      "total": 284,
+      "recent": 247,
+      "prior": 13,
+      "growth_pct": 1800.0,
+      "recent_share": 0.87,
+      "papers_per_month": 20.6,
+      "score": 1887.0
+    },
+    {
+      "id": "quantum-simulation",
+      "name": "Quantum Simulation",
+      "total": 416,
+      "recent": 368,
+      "prior": 25,
+      "growth_pct": 1372.0,
+      "recent_share": 0.885,
+      "papers_per_month": 30.7,
+      "score": 1460.5
+    },
+    {
+      "id": "quantum-hardware",
+      "name": "Quantum Hardware",
+      "total": 480,
+      "recent": 430,
+      "prior": 35,
+      "growth_pct": 1128.6,
+      "recent_share": 0.896,
+      "papers_per_month": 35.8,
+      "score": 1218.2
+    },
+    {
+      "id": "quantum-algorithms",
+      "name": "Quantum Algorithms",
+      "total": 1132,
+      "recent": 868,
+      "prior": 133,
+      "growth_pct": 552.6,
+      "recent_share": 0.767,
+      "papers_per_month": 72.3,
+      "score": 629.3
+    },
+    {
+      "id": "quantum-cryptography",
+      "name": "Quantum Cryptography",
+      "total": 1460,
+      "recent": 1024,
+      "prior": 250,
+      "growth_pct": 309.6,
+      "recent_share": 0.701,
+      "papers_per_month": 85.3,
+      "score": 379.7
+    },
+    {
+      "id": "quantum-machine-learning",
+      "name": "Quantum Machine Learning",
+      "total": 928,
+      "recent": 604,
+      "prior": 189,
+      "growth_pct": 219.6,
+      "recent_share": 0.651,
+      "papers_per_month": 50.3,
+      "score": 284.7
+    }
+  ],
+  "category_trajectory": {
+    "quantum-algorithms": {
+      "2013": 1,
+      "2014": 1,
+      "2023": 30,
+      "2024": 108,
+      "2025": 139,
+      "2026": 853
+    },
+    "quantum-cryptography": {
+      "2023": 28,
+      "2024": 185,
+      "2025": 242,
+      "2026": 1005
+    },
+    "quantum-error-correction": {
+      "2012": 1,
+      "2014": 1,
+      "2023": 2,
+      "2024": 8,
+      "2025": 17,
+      "2026": 432
+    },
+    "quantum-hardware": {
+      "2019": 1,
+      "2022": 1,
+      "2023": 6,
+      "2024": 7,
+      "2025": 43,
+      "2026": 422
+    },
+    "quantum-information": {
+      "2023": 3,
+      "2024": 5,
+      "2025": 10,
+      "2026": 389
+    },
+    "quantum-machine-learning": {
+      "2016": 1,
+      "2023": 21,
+      "2024": 124,
+      "2025": 198,
+      "2026": 584
+    },
+    "quantum-simulation": {
+      "2007": 1,
+      "2019": 2,
+      "2021": 1,
+      "2022": 1,
+      "2023": 3,
+      "2024": 16,
+      "2025": 30,
+      "2026": 362
+    },
+    "quantum-software": {
+      "2024": 1,
+      "2025": 1,
+      "2026": 160
+    },
+    "survey": {
+      "2012": 3,
+      "2014": 1,
+      "2018": 2,
+      "2019": 1,
+      "2020": 1,
+      "2022": 2,
+      "2023": 8,
+      "2024": 7,
+      "2025": 12,
+      "2026": 247
+    }
+  },
+  "keyword_bursts": [
+    {
+      "keyword": "stabilizer code",
+      "recent": 110,
+      "total": 114,
+      "burst_score": 1.22,
+      "recent_share": 0.0243
+    },
+    {
+      "keyword": "photonic qubit",
+      "recent": 19,
+      "total": 20,
+      "burst_score": 1.2,
+      "recent_share": 0.0042
+    },
+    {
+      "keyword": "silicon spin",
+      "recent": 24,
+      "total": 26,
+      "burst_score": 1.17,
+      "recent_share": 0.0053
+    },
+    {
+      "keyword": "fidelity",
+      "recent": 496,
+      "total": 544,
+      "burst_score": 1.15,
+      "recent_share": 0.1096
+    },
+    {
+      "keyword": "quantum error correction",
+      "recent": 362,
+      "total": 400,
+      "burst_score": 1.15,
+      "recent_share": 0.08
+    },
+    {
+      "keyword": "logical qubit",
+      "recent": 166,
+      "total": 183,
+      "burst_score": 1.15,
+      "recent_share": 0.0367
+    },
+    {
+      "keyword": "topological qubit",
+      "recent": 10,
+      "total": 11,
+      "burst_score": 1.15,
+      "recent_share": 0.0022
+    },
+    {
+      "keyword": "quantum simulation",
+      "recent": 390,
+      "total": 437,
+      "burst_score": 1.13,
+      "recent_share": 0.0862
+    },
+    {
+      "keyword": "surface code",
+      "recent": 170,
+      "total": 192,
+      "burst_score": 1.12,
+      "recent_share": 0.0376
+    },
+    {
+      "keyword": "quantum information",
+      "recent": 467,
+      "total": 531,
+      "burst_score": 1.11,
+      "recent_share": 0.1032
+    },
+    {
+      "keyword": "tomography",
+      "recent": 168,
+      "total": 191,
+      "burst_score": 1.11,
+      "recent_share": 0.0371
+    },
+    {
+      "keyword": "magic state",
+      "recent": 42,
+      "total": 48,
+      "burst_score": 1.11,
+      "recent_share": 0.0093
+    },
+    {
+      "keyword": "benchmark",
+      "recent": 671,
+      "total": 769,
+      "burst_score": 1.1,
+      "recent_share": 0.1483
+    },
+    {
+      "keyword": "quantum channel",
+      "recent": 216,
+      "total": 248,
+      "burst_score": 1.1,
+      "recent_share": 0.0477
+    },
+    {
+      "keyword": "quantum repeater",
+      "recent": 82,
+      "total": 94,
+      "burst_score": 1.1,
+      "recent_share": 0.0181
+    }
+  ],
+  "source_breakdown": {
+    "arxiv": 3791,
+    "doi": 1819,
+    "other": 120
+  },
+  "venues": [
+    {
+      "name": "arXiv (Cornell University)",
+      "papers": 283
+    },
+    {
+      "name": "Zenodo (CERN European Organization for Nuclear Research)",
+      "papers": 259
+    },
+    {
+      "name": "Research Square",
+      "papers": 44
+    },
+    {
+      "name": "Scientific Reports",
+      "papers": 27
+    },
+    {
+      "name": "Preprints.org",
+      "papers": 24
+    },
+    {
+      "name": "SSRN Electronic Journal",
+      "papers": 24
+    },
+    {
+      "name": "MED",
+      "papers": 22
+    },
+    {
+      "name": "Quantum Information Processing",
+      "papers": 22
+    },
+    {
+      "name": "Physical Review A",
+      "papers": 22
+    },
+    {
+      "name": "Lecture notes in computer science",
+      "papers": 19
+    },
+    {
+      "name": "IEEE Access",
+      "papers": 19
+    },
+    {
+      "name": "Quantum Machine Intelligence",
+      "papers": 19
+    },
+    {
+      "name": "Quantum",
+      "papers": 19
+    },
+    {
+      "name": "Quantum Science and Technology",
+      "papers": 18
+    },
+    {
+      "name": "Physical Review Research",
+      "papers": 18
+    }
+  ],
+  "gaps": {
+    "thinnest_cells": [
+      {
+        "cell": "quantum-simulation/development",
+        "papers": 1
+      },
+      {
+        "cell": "quantum-information/systems",
+        "papers": 1
+      },
+      {
+        "cell": "quantum-simulation/systems",
+        "papers": 1
+      },
+      {
+        "cell": "quantum-error-correction/systems",
+        "papers": 1
+      },
+      {
+        "cell": "quantum-error-correction/review",
+        "papers": 1
+      },
+      {
+        "cell": "quantum-error-correction/evaluation",
+        "papers": 1
+      },
+      {
+        "cell": "quantum-cryptography/review",
+        "papers": 1
+      },
+      {
+        "cell": "quantum-hardware/evaluation",
+        "papers": 1
+      },
+      {
+        "cell": "quantum-simulation/review",
+        "papers": 1
+      },
+      {
+        "cell": "quantum-software/method",
+        "papers": 1
+      }
+    ],
+    "white_space": [
+      {
+        "cell": "quantum-algorithms/application",
+        "total": 7,
+        "recent": 7,
+        "recent_share": 1.0
+      },
+      {
+        "cell": "quantum-cryptography/development",
+        "total": 9,
+        "recent": 6,
+        "recent_share": 0.67
+      },
+      {
+        "cell": "quantum-machine-learning/systems",
+        "total": 6,
+        "recent": 4,
+        "recent_share": 0.67
+      },
+      {
+        "cell": "quantum-hardware/development",
+        "total": 6,
+        "recent": 4,
+        "recent_share": 0.67
+      },
+      {
+        "cell": "survey/theory",
+        "total": 24,
+        "recent": 15,
+        "recent_share": 0.62
+      },
+      {
+        "cell": "quantum-machine-learning/application",
+        "total": 16,
+        "recent": 10,
+        "recent_share": 0.62
+      },
+      {
+        "cell": "quantum-machine-learning/review",
+        "total": 5,
+        "recent": 3,
+        "recent_share": 0.6
+      },
+      {
+        "cell": "survey/method",
+        "total": 12,
+        "recent": 7,
+        "recent_share": 0.58
+      },
+      {
+        "cell": "quantum-hardware/application",
+        "total": 7,
+        "recent": 4,
+        "recent_share": 0.57
+      },
+      {
+        "cell": "quantum-information/method",
+        "total": 17,
+        "recent": 9,
+        "recent_share": 0.53
+      }
+    ]
+  },
+  "top_authors": [
+    {
+      "name": "Jincheng Zhang",
+      "papers": 63
+    },
+    {
+      "name": "Murali Krishna Pasupuleti",
+      "papers": 20
+    },
+    {
+      "name": "Samuel Yen-Chi Chen",
+      "papers": 18
+    },
+    {
+      "name": "Mark M. Wilde",
+      "papers": 17
+    },
+    {
+      "name": "Qisheng Wang",
+      "papers": 14
+    },
+    {
+      "name": "Xin Wang",
+      "papers": 14
+    },
+    {
+      "name": "Nouhaila Innan",
+      "papers": 14
+    },
+    {
+      "name": "Hao-Chung Cheng",
+      "papers": 14
+    },
+    {
+      "name": "Marco Tomamichel",
+      "papers": 13
+    },
+    {
+      "name": "Jens Eisert",
+      "papers": 12
+    },
+    {
+      "name": "Lei Zhang",
+      "papers": 12
+    },
+    {
+      "name": "Masahito Hayashi",
+      "papers": 10
+    },
+    {
+      "name": "Robert Wille",
+      "papers": 10
+    },
+    {
+      "name": "Muhammad Kashif",
+      "papers": 9
+    },
+    {
+      "name": "Alberto Marchisio",
+      "papers": 9
+    }
+  ]
+}
