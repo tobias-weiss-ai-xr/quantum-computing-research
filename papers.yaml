@@ -166808,3 +166808,650 @@ papers:
     theoretical cryptographic security and pragmatic deployment challenges solves
     a path for global adoption of quantum-resistant communication technologies.
   venue: International Conference on Future Technologies (ICFT)
+- title: 'Quantum Algorithms: Eve Count Quantum Workshop, Chapter 4'
+  date: 2025-11
+  url: https://doi.org/10.5281/zenodo.25046047
+  category: quantum-algorithms
+  subcategory: method
+  authors:
+  - Gwendalynn Wan Ting Lim
+  abstract: 'This chapter introduces the foundational algorithms that first demonstrated
+    quantum speedup. The Deutsch-Jozsa algorithm decides whether a promised function
+    is constant or balanced with one evaluation, against a classical worst case of
+    2^(n-1) + 1 evaluations, and Simon''s algorithm finds a hidden string with a number
+    of queries linear in n, against a classical cost exponential in n. Both rest on
+    phase kickback, the technique this chapter establishes for programming quantum
+    circuits: an oracle''s answer is written into the phase of a register, where interference
+    can act on it. The chapter then sets out two further routes to speedup: the adiabatic
+    model, which computes by slowly evolving a Hamiltonian whose ground state encodes
+    the solution, with the minimum energy gap setting the computation time; and Grover''s
+    algorithm for unstructured search, which uses amplitude amplification to find
+    a marked item in O(sqrt(N)) queries. The chapter is Chapter 4 of the Eve Count
+    Quantum Workshop, a ten-chapter synthesis of quantum computation and quantum information.
+    This is the Zenodo edition of the chapter first issued on 6 November 2025.'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: Applying Quantum Algorithms to Data Analysis
+  date: 2026-12
+  url: https://doi.org/10.1201/9781003766292-2
+  category: quantum-algorithms
+  subcategory: theory
+  authors:
+  - V. Bhuvaneshwari
+  - P. Shanmugavadivu
+  - Siti Sara Maidin
+  abstract: The rapid growth of high-dimensional and complex data have exceeded the
+    capabilities of many classical data analysis techniques, motivating the exploration
+    of quantum computing as a transformative computational paradigm. Classical computing
+    techniques, while being effective for many traditional tasks, often face limitations
+    in scalability, processing speed, and efficiency when dealing with complex datasets
+    and large-scale analytical problems. Quantum computing introduces fundamentally
+    new computational capabilities through quantum mechanics principles, enabling
+    operations on vast amount of data simultaneously. This chapter provides insights
+    about the potential of quantum algorithms for exponential speedups in key analytical
+    tasks like feature extraction, classification, optimization, and pattern recognition.
+    These algorithms promise reduced computational complexity, in addition to enhanced
+    performance in healthcare, cybersecurity, and scientific research. It is noticeable
+    that adoption of quantum algorithms for data analysis requires encoding of classical
+    data points, construction of quantum circuits, and integration of hybrid quantum-classical
+    processing pipelines. Although current NISQ (Noisy Intermediate-State Quantum)
+    devices commonly pose challenges such as limited qubits and decoherence, ongoing
+    advancements in quantum hardware and quantum error correction (QEC) techniques
+    continue to strengthen the feasibility of real-world applications. As quantum
+    technologies mature, their integration into data analytics is expected to reshape
+    the landscape of big data processing and analytics.
+  venue: CRC Press eBooks
+- title: Toward High-Performance Quantum Circuit Simulation via All-in-one Optimization
+    and Gate-level Execution
+  date: 2026-03
+  url: https://doi.org/10.1145/3748522.3779713
+  category: quantum-algorithms
+  subcategory: method
+  authors:
+  - Chuan-Chi Wang
+  - Yue Wang
+  - Yu-Cheng Lin
+  abstract: State vector-based simulation offers a practical approach for developing
+    and validating quantum algorithms with noise-free results. However, due to the
+    insufficient integration of circuit compilation and gate-level implementations,
+    previous simulators suffered from severe performance limitations. This constraint
+    has posed a barrier to further progress in quantum computing. In this paper, we
+    introduce a joint framework that features an all-in-one optimization and execution
+    kernel, addressing these performance challenges. To facilitate robust evaluations
+    and scalability assessments, we conduct a series of precise gate and circuit benchmarks,
+    along with rigorous scaling tests on a DGX-A100 workstation. The result presents
+    an average of nine times speedup compared to several industrygrade simulators,
+    including QuEST, Aer simulator, and cuQuantum. Furthermore, we observe a critical
+    performance metric, FLOPS, increase of up to eight times, with a remarkable 96-fold
+    improvement in arithmetic intensity.
+  venue: ACM Symposium on Applied Computing
+- title: 'Quantum Computing and Artificial Intelligence: Convergence, Algorithms,
+    and Emerging Applications'
+  date: 2026-12
+  url: https://doi.org/10.5281/zenodo.25033726
+  category: quantum-algorithms
+  subcategory: theory
+  authors:
+  - Abhay Bhatia
+  - Avnish Kumar
+  - Mohd Farman Sajid
+  abstract: 'Quantum Computing and Artificial Intelligence: Convergence, Algorithms,
+    and Emerging Applications Abhay Bhatia1 Avnish kumar2 Mohd Farman Sajid3 dhawan.abhay009@gmail.com
+    avnishchauhandit@gmail.com Mohdfarman5545@gmail.com Department of Computer Science
+    & Department of Computer Science & Department of Computer Science & Engineering
+    Engineering Engineering Roorkee Institute of Technology Roorkee Institute of Technology
+    Roorkee Institute of Technology Roorkee (U.K.) Roorkee (U.K.) Roorkee (U.K.) Abstract
+    - Quantum computing and artificial intelligence (AI) are two of the most transformative
+    computational paradigms of the twenty-first century, and their convergence into
+    the field of quantum machine learning (QML) is rapidly reshaping expectations
+    about what is computationally tractable. This paper surveys the theoretical foundations,
+    algorithmic developments, hardware progress, and application domains that define
+    the intersection of quantum computing and AI between 2021 and 2026. It examines
+    variational quantum circuits, quantum neural networks, quantum kernel methods,
+    and hybrid quantum-classical architectures, situating them against recent advances
+    in noise-resilient hardware, including below-threshold quantum error correction.
+    The paper further reviews emerging applications in healthcare, drug discovery,
+    finance, natural language processing, and engineering, drawing on recent peer-reviewed
+    and preprint literature. Persistent challenges, including barren plateaus, limited
+    qubit counts, decoherence, and the absence of proven end-to-end quantum advantage
+    for practical machine learning tasks, are discussed alongside promising directions
+    such as quantum-enhanced generative models and quantum- informed classical AI.
+    The review concludes that while quantum AI is not yet a mature production technology,
+    the period from 2024 to 2026 marks a decisive transition from proof-of-concept
+    demonstrations toward application- oriented, noise-aware hybrid systems. Keywords
+    - Quantum computing, artificial intelligence, quantum machine learning, variational
+    quantum circuits, quantum neural networks, NISQ, quantum error correction, hybrid
+    algorithms. I. INTRODUCTION Artificial intelligence has, over the past decade,
+    moved from a specialized research discipline into an infrastructural technology
+    that underlies search, translation, healthcare diagnostics, scientific discovery,
+    and industrial automation. In parallel, quantum computing has progressed from
+    a purely theoretical curiosity rooted in the work of Feynman and Deutsch into
+    an experimentally realized technology, with superconducting, trapped-ion, neutral-atom,
+    and photonic platforms now offering tens to hundreds of controllable qubits. The
+    natural question that has emerged from these parallel trajectories is whether
+    the two fields can be combined productively: can quantum computers accelerate
+    the training or inference of machine learning models, and conversely, can machine
+    learning techniques be used to make quantum computers more practical, more accurate,
+    and easier to control? This question defines the field now widely referred to
+    as quantum machine learning (QML), a discipline that sits at the intersection
+    of quantum information science, statistical learning theory, and high-performance
+    computing. The motivation for exploring this convergence is grounded in complexity
+    theory. Certain problems, such as simulating quantum many-body systems, factoring
+    large integers, or sampling from highly structured probability distributions,
+    are believed to be intractable for classical computers but tractable for quantum
+    computers. Because many machine learning tasks, particularly those involving high-dimensional
+    feature spaces, kernel evaluation, or combinatorial optimization, share structural
+    similarities with these hard problems, researchers have hypothesized that quantum
+    computers could offer speedups for specific subroutines within a broader classical
+    learning pipeline. At the same time, the current generation of quantum hardware
+    operates in the noisy intermediate-scale quantum (NISQ) regime, characterized
+    by limited qubit counts, short coherence times, and gate errors that accumulate
+    rapidly with circuit depth. This has led to the dominant paradigm of hybrid quantum-classical
+    computing, in which a classical'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: 'QECTOR Mega 5.0.0: Release Test Results'
+  date: 2026-12
+  url: https://doi.org/10.5281/zenodo.25138516
+  category: quantum-error-correction
+  subcategory: method
+  authors:
+  - Guillaume Besnard
+  abstract: 'Release test report of qector_mega 5.0.0 (report version 3), a Rust library
+    of quantum error-correction decoders with Python bindings. Release build r6, library
+    build e409dda; wheels for CPython 3.9–3.13 (manylinux_2_35, x86_64). 81 pages,
+    13 December 2026; measurements made from 12 to 14 December 2026 (UTC). This record
+    is the new version of the release-candidate preview (version 1, doi:10.5281/zenodo.25138517),
+    which it supersedes; version 2 of the report was not deposited. Abstract We report
+    the release tests of qector_mega 5.0.0, a Rust library of quantum error-correction
+    decoders with Python bindings, against PyMatching 2.4.0, ldpc 2.4.1 and exact
+    decoders. On rotated surface-code memory experiments with circuit noise (Stim,
+    d = 3 to 99, up to 970,200 detectors), qector''s sparse-blossom matcher fails
+    exactly the same shots as PyMatching at all 98 benchmark points, with 1.08–8.94×
+    lower per-shot latency and 0.88–1.84× the single-thread batch throughput. On the
+    [[144,12,12]] bivariate bicycle ("gross") code, qector''s belief-propagation decoders
+    fail significantly fewer shots than ldpc''s at equal settings in all 12 paired
+    comparisons at 20,000 shots (McNemar z from −3.3 to −8.0); a probe traces the
+    difference to saturation of ldpc''s tanh-product check update in double precision.
+    Every public decoder class was measured against a reference on identical shots
+    (658 rows, 0 unfaithful corrections), which exposed five defects and one weak
+    default, all fixed in this release. A last defect, found by follow-up checks,
+    made the CUDA BP-OSD route fail more shots than the CPU decoder near p = 2 %;
+    a CPU emulation traced it to single-precision messages and an exact check-node
+    function in the kernel, and after the fix the GPU route returns the CPU decoder''s
+    correction on each of 3.4 million same-seed shots, at 2.4–4.3× the former kernel''s
+    time. The release build passed every release gate, its five wheels passed the
+    wheel and smoke tests, and its GPU verification on a Tesla T4 passed 14 of 14
+    checks. A second session on another host re-verified the release and reproduced
+    the gross-code result with an independent harness (12 of 12 comparisons at 20,000
+    shots). We state the limits of the evidence. Main results Matching, shot for shot.
+    Sparse blossom fails exactly the shots PyMatching fails at all 98 circuit-noise
+    points (d = 3–99, p = 0.1 % and 0.5 %, up to 100,000 shots per point), in all
+    54 code-capacity rows and in every matching row of the decoder matrix (surface,
+    neutral-atom and toric codes). Per-shot p50 latency is 1.08–8.94× lower (median
+    1.58×); single-thread batch throughput is 0.88–1.84× PyMatching (median 1.31×).
+    No accuracy advantage over PyMatching is claimed: both are exact matchers. qLDPC:
+    gross code [[144,12,12]]. qector''s BP decoders fail fewer shots than ldpc 2.4.1
+    in 12 of 12 paired comparisons at 20,000 shots (p = 5, 6, 7 %; McNemar z −3.3
+    to −8.0; exact p ≤ 0.0013) and at every OSD order in the decoder matrix (p = 4
+    %: OSD-0 282 vs 377, OSD-CS4 177 vs 261 failures in 10,000 shots). The settings
+    match (sum-product, flooding, 80 iterations); the difference is numerical: ldpc''s
+    tanh-product check update saturates in double precision. Correlated matching beats
+    PyMatching-correlated at d = 3 and is tied from d = 5 on; its gain over plain
+    matching at p = 0.5 % rises 5.2× → 7.4× → 10.5× → 15.4× from d = 15 to 21 (100,000
+    shots per point). Speed. Correlated matching 0.75–1.90× (median 1.38×) PyMatching-correlated
+    throughput; BP-OSD 2.0–5.3× faster than ldpc; batch decoding scales 3.4–4.6× from
+    one to eight threads on a 4-core host. Union-Find has no speed case on this CPU.
+    Scale and its cost. With the DEM unroll cap at 64 M instructions qector decodes
+    d = 99 (970,200 detectors, 24.8 M unrolled instructions). Building the decoder
+    costs 5.5–8.4× PyMatching''s time at d ≥ 59 and 4.1–4.4× its peak memory at d
+    = 21–51: a heavier build for faster decoding. Every public decoder, measured.
+    The IonQ Superion and Pasqal facades, erasure decoders, AutoDecoder, Relay-BP,
+    beam searches, tensor network, lookup table, DEM, streaming and sliding-window
+    decoders were each run against PyMatching, ldpc or an exact oracle on the same
+    shots: 658 rows, about 6.5 million decoded shots, 0 corrections with H·c ≠ s,
+    37 typed refusals counted as failures. The tensor network in coset mode equals
+    an exact maximum-likelihood (coset) oracle on every shot without a coset tie on
+    the L = 3 toric code. Defects found and fixed. Five defects in r4 (erasure-informed
+    BP in the IonQ facade, the Pasqal default engine, lookup-table construction, ErasureBpOsd
+    damping, AutoDecoder priorities), one weak default in r5 (BpLsdDecoder''s 30 BP
+    iterations, now 80) and the CUDA BP-OSD route in r6. GPU BP-OSD made exact in
+    r6. The r6 kernel runs the CPU decoder''s schedule in double precision on the
+    CPU''s φ tables. On a Tesla T4 it fails exactly the CPU decoder''s shots on all
+    20 same-seed rows (3.4 million shots, 0 discordant; 4,743 before the fix), at
+    2.4–4.3× the r5 kernel''s time: 0.54–2.17× eight CPU threads and 1.9–7.8× one
+    thread, PCIe copies included. Installation, gates and wheels. 14 / 14 verification
+    checks pass on a Tesla T4 for the release wheel r6 and for every earlier build
+    run there, each with 110 / 110 licensed smoke tests and the Rust GPU unit tests
+    run twice (263 on r6). The r6 library passes every release gate (library tests
+    2,601 / 0 / 30 with default features, 3,027 / 0 / 30 with full features: passed
+    / failed / ignored) and its five wheels pass the wheel matrix and smoke tests.
+    Re-verification and rerun. A second session on another host, without a licence,
+    checked the manifest, the five wheels and the default-feature gates on a clean
+    copy of the final tree, and its independent harness reproduced the gross-code
+    result (12 of 12 comparisons, z −4.13 to −8.43). A full rerun of the campaign
+    on the released wheel reproduced every seeded count (551 of 551 bench99 row comparisons,
+    637 bit-identical decoder-matrix rows, 86 of 86 same-shot pairs, 12 of 12 gross-code
+    rows). What is new since version 1 The release builds r5 and r6 with their gates,
+    wheels and GPU verification; the CUDA BP-OSD defect, its diagnosis by CPU emulation
+    and its fix (§ 9.7). A matching threshold sweep with sinter (d = 3–17, 25.6 million
+    shots), a multi-process pinning field test, the independent re-verification, the
+    full campaign rerun and showcase measurements on the released wheel (latency quantiles,
+    soft-output post-selection, sinter integration). Follow-up checks: all 11 matching
+    shots where qector and PyMatching differ are ties of equal minimum weight. A scope-and-background
+    section with 38 references checked against Crossref and DataCite, a document history
+    and a glossary of abbreviations and notation. Methods Every comparison feeds identical
+    syndromes (same seed, same Stim sample) to qector and its reference and records
+    which shots each one fails. Differences are tested with the paired McNemar statistic
+    and an exact two-sided binomial test; logical error rates carry 95 % Wilson score
+    intervals; every returned correction is checked against its syndrome (H·c = s).
+    Speed ratios are measured within one process on one host. Hosts: a Colab VM (Intel
+    Xeon @ 2.00 GHz, 8 logical CPUs on 4 cores, 51 GB, Tesla T4) and a 2-vCPU CI host.
+    Reference versions: PyMatching 2.4.0, ldpc 2.4.1, Stim 1.16.0, sinter 1.16.0,
+    NumPy 2.4.6 (Colab) and 2.5.5 (CI host). The CPU measurements were made on build
+    r5 (bf1a48e), whose CPU code is identical to r6. Limits of the evidence Not supported
+    by this evidence: multi-process throughput claims against PyMatching beyond one
+    host; a threshold value (the sweeps give crossings of neighbouring distances,
+    not a finite-size-scaling fit); GPU behaviour on hardware other than the Tesla
+    T4; a general GPU speed advantage for BP-OSD (the exact r6 kernel is slower than
+    eight CPU threads at three of six measured points); cross-host speed comparisons;
+    platforms other than Linux x86_64 with glibc 2.35 or later; generalising the gross-code
+    lead beyond the codes and noise levels measured (q70, q102, gross; p = 2–7 %).
+    All licensed features were enabled with a 7-day evaluation licence; no figure
+    was re-run under a release licence. Known limits: decoder build time and memory
+    at large d; Union-Find speed on detector error models; the CUDA Union-Find kernel
+    at large lattice sizes; the hybrid-cascade prefilter on circuit DEMs; the throughput
+    of the exact double-precision BP-OSD kernel. All runs were designed and executed
+    by the author''s own sessions. The re-verification used the author''s data and
+    tooling on a second host; the results have not yet been reproduced by an independent
+    group. Reports of any error are welcome. Contents of the report Executive summary
+    with scope and background; provenance, methods and integrity; verification suite
+    on a Tesla T4; sinter threshold sweeps; first benchmark against PyMatching and
+    ldpc; same-shot comparison against the leading decoders; bench99 circuit-noise
+    benchmark from d = 3 to 99; every public decoder against a reference; the release
+    (r5 and r6): what changed and how it was checked; issues and their status; what
+    the evidence supports and what it does not; data and code availability; how to
+    cite; references. Appendices A–H give every row: threshold sweep (60 points),
+    first benchmark (45 rows), bench99 (465 rows), leader comparison (86 pairs), decoder
+    matrix (658 rows), the original sinter plot, the snapshot inventory with reproduction
+    commands, and abbreviations and notation. Files and licences QECTOR_5.0.0_Release_Test_Results_v3.pdf
+    (81 pages), SHA-256 2430957e58426225e4ad434ae485b856d19d045856d7394af3246d316116fa67.
+    The report is released under CC BY 4.0. The qector_mega software itself is proprietary
+    (SPDX: LicenseRef-Qector-Proprietary) and is not part of this record; the raw
+    result files and scripts are part of the release evidence described in § 12 of
+    the report. Use of AI assist'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: 'QECTOR Mega 5.0.0: User Manual'
+  date: 2026-12
+  url: https://doi.org/10.5281/zenodo.25175012
+  category: quantum-error-correction
+  subcategory: application
+  authors:
+  - Guillaume Besnard
+  abstract: 'User manual and reference for qector_mega 5.0.0, a Rust library of quantum
+    error-correction decoders with Python bindings (release build r6, library build
+    e409dda; wheels for CPython 3.9–3.13, manylinux_2_35, x86_64). First edition,
+    13 December 2026, 52 pages. The measurements it quotes come from the release test
+    report, doi:10.5281/zenodo.25176184. What the manual covers Part I, User manual.
+    Installing and verifying the wheels; a quick start in nine steps (a first decode,
+    exact matching on a surface code, batches, circuit-level noise from Stim detector
+    error models, sinter, a quantum LDPC code, soft output and post-selection, correlated
+    X and Z decoding); choosing a decoder; a catalogue of every decoder class with
+    its licence capability and its status; the error taxonomy; streaming and windowed
+    decoding; GPU decoding; the trapped-ion and neutral-atom facades; the MCP and
+    gRPC servers; offline licensing. Part II, Reference. The data model, the options
+    of the matching, belief-propagation and DEM decoders, threads and the batch pool,
+    the GPU reference, codes and helper objects, the Rust crate and the C ABI (32
+    exported symbols), and an index of the public Python API generated from the released
+    wheel (65 classes, 83 functions). Part III, Benchmarking and evidence. How to
+    measure a logical error rate on identical shots with a paired test, how to measure
+    throughput and latency, what the 5.0.0 release tests measured (favourable and
+    unfavourable results), and a reporting checklist. Part IV, Troubleshooting and
+    frequently asked questions. Appendices. The builds of release 5.0.0, the SHA-256
+    of the five released wheels, the licence capability of every class, environment
+    variables, how to cite, licence and trademarks, a glossary. How the manual was
+    checked Every Python example marked "Example" (16 scripts) was executed on the
+    released cp313 wheel in a clean environment with NumPy 2.5.5, Stim 1.16.0, sinter
+    1.16.0 and PyMatching 2.4.0, without a licence key; the output printed under each
+    example is the output of that run. Examples that need a licence are marked as
+    not executed. The class and function index was generated from the wheel itself.
+    Scope and limits The numbers in the manual come either from its own small examples,
+    run on a 2-core host to show the API, or from the release test report, and each
+    is labelled. None is a claim about another machine or workload. Platform: Linux
+    x86_64 with glibc 2.35 or later, CPython 3.9 to 3.13. No other platform was built
+    or tested. Status is stated per surface: the core decoders were measured against
+    PyMatching, ldpc or an exact oracle; CUDA was verified on one GPU model (Tesla
+    T4); OpenCL, the FPGA host and the machine-learning decoders are hardware-limited
+    or experimental; the vendor-named classes are the author''s presets, not calibrated
+    on vendor data. Files and licence QECTOR_Mega_5.0.0_User_Manual.pdf (52 pages),
+    SHA-256 6ecc1f65af65cd154bbac42057d109d1a2a3cfda3e1e8238e8a25f5a265735ce, and
+    QECTOR_Mega_V5_User_Manual_cover_letter.jpg, its cover image. Copyright © 2026
+    Guillaume Lessard / iD01t Productions. All rights reserved. The manual grants
+    no licence to the software. The qector_mega software is proprietary (SPDX: LicenseRef-Qector-Proprietary)
+    and is not part of this record; its wheels are distributed by the author and are
+    not published on PyPI. Use of AI assistance The software and this manual were
+    prepared with AI coding agents (Claude, Anthropic) under the author''s direction;
+    the cover artwork was generated with ChatGPT (OpenAI) from the author''s brief.
+    The examples and the API index are computed from the released wheel. Trademark
+    and affiliation notice QECTOR is an independent product of Guillaume Lessard /
+    iD01t Productions. It is not affiliated with, endorsed by, or sponsored by IonQ,
+    Inc. or Pasqal; IonQ and Superion are trademarks of IonQ, Inc., and Pasqal is
+    a trademark of its owner. These names designate target compatibility only. How
+    to cite G. Lessard, QECTOR Mega 5.0.0: User Manual, first edition, iD01t Productions,
+    13 December 2026. Zenodo. doi:10.5281/zenodo.25175013'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: Nuclear-spin qubits and Rydberg interactions in ytterbium-171
+  date: 2026-12
+  url: https://nbn-resolving.de/urn:nbn:de:bvb:19-380178
+  category: quantum-hardware
+  subcategory: method
+  authors:
+  - Bodo René Kaiser
+  abstract: Quantum computers provide algorithmic access to arbitrary quantum systems,
+    opening up new perspectives for the development of novel materials (e.g., high-temperature
+    superconductors) and the optimization of quantum-chemical processes (e.g., ammonia
+    synthesis). Along photons, ions, and superconducting qubits, neutral atoms offer
+    a promising physical platform for encoding qubits. Hereby, ytterbium-171 is of
+    particular interest, as its atomic structure enables versatile optical manipulation
+    of the nuclear spin and clock transition. In this thesis, we present a new experimental
+    apparatus specifically optimized for quantum computing with neutral ytterbium-171.
+    At its core an ultra-high vacuum system enables short cycle times of less than
+    1 s at vacuum pressures below 1 × 10−11 mbar. Via a multi-layer coil geometry,
+    we can precisely control magnetic fields along all spatial directions. For selected
+    coil pairs, the current direction can be reversed in order to switch between an
+    approximately homogeneous magnetic field and a magnetic field gradient. An optimized
+    sequence of magnetic and laser fields loads individual atoms with a loading rate
+    exceeding 60 % from the atom cloud into 4 × 16 microscopic optical dipole traps,
+    the so-called optical tweezers, which are generated using acousto-optic deflectors,
+    and imaged through a microscope objective. Within the optical tweezers, the atoms
+    are prepared in a qubit-like state via Raman sideband cooling along one of the
+    trap axis in the atom plane, where we reach the radial motional ground state with
+    ñⱼ ∼ 0.2. For the nuclear qubit, we demonstrate coherent Pauli rotations along
+    the X-axis with a Rabi frequency of 1.5 MHz and along the Z-axis at 17 kHz. Furthermore,
+    we demonstrate coherent transfer of the nuclear qubit to a metastable state via
+    an optical clock transition with a fidelity of 90 %. Atom detection is performed
+    via slow and fast fluorescence imaging, where we exceed 99 % fidelity. To entangle
+    two atoms, we excite them to Rydberg states, where the strong dipole-dipole interaction
+    gives rise to a blockade effect. As a first experimental signature, we observe
+    Rydberg-enhanced Rabi oscillations at a frequency of 1 MHz. The techniques and
+    results presented in this thesis establish neutral ytterbium-171 as a promising
+    physical platform for quantum computing and lay the foundation for the development
+    of a scalable quantum computer.
+  venue: Electronic Theses of LMU Munich (Ludwig-Maximilians-Universität München)
+- title: 'How Quantum Processors Work: A Comparative Study of Architectures and Scalability
+    Challenges'
+  date: 2026-01
+  url: https://www.theseus.fi/handle/11111/411736
+  category: quantum-hardware
+  subcategory: theory
+  authors:
+  - Leonid Danko
+  abstract: 'The aim of this thesis was to compare the structure and operating principles
+    of quantum processors, identify their strengths and limitations, and examine their
+    scaling challenges. Four architectures were studied: superconducting, trapped-ion,
+    neutral-atom and photonic processors. The thesis was a theoretical study based
+    on academic literature. Information from books and scientific publications was
+    grouped by common criteria: qubit implementation, quantum operations, connectivity,
+    control, measurement and scalability. These criteria were used to compare the
+    architectures qualitatively and examine their opera-tion within a complete computing
+    system. The comparison identified different strengths: fast operations in superconducting
+    processors, high-fidelity operations in trapped-ion systems, flexible atom arrangements
+    in neutral-atom systems, and quantum information transmission in photonic systems.
+    Preserving these strengths at a larger scale requires different technical solutions.
+    Common challenges included errors in physical operations, increasing demands on
+    control and measurement, and the resources needed for error correction and classical
+    data processing. The main conclusion was that scaling requires coordinated development
+    of the processor and its supporting systems to maintain the accuracy and speed
+    needed for computation.'
+  venue: Theseus (Ammattikorkeakoulujen)
+- title: Quantum Computing Market Report
+  date: 2026-02
+  url: https://doi.org/10.2172/3019318
+  category: quantum-hardware
+  subcategory: method
+  authors:
+  - USDOE National Nuclear Security Administration (NNSA)
+  - Julia D. Kerr
+  abstract: The quantum computing market is entering a rapid growth phase. Growth
+    was originally driven by private investment interest in high value applications
+    such as drug discovery, materials science, and finance. Currently the main market
+    drivers include technical advances, continued private investment, and rising public
+    funding. The quantum computing market is poised for explosive growth — with its
+    market size estimated at $1.42 billion USD in 2024, and an expected compound annual
+    growth rate of 20.5% from 2025 to 2030 [4]. Superconducting qubits are the largest
+    qubit type by revenue. However, alternative approaches such as trapped ion, neutral
+    atom, spin based, and photonic qubits are also attracting investment.
+  venue: OSTI OAI (U.S. Department of Energy Office of Scientific and Technical Information)
+- title: Hierarchical learning of device noise from syndrome data
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.24639
+  category: quantum-hardware
+  subcategory: method
+  authors:
+  - Manav Seksaria
+  - Anil Prabhakar
+  abstract: 'Syndrome measurements in quantum error correction carry information on
+    the noise of the hardware. Existing syndrome-based estimators learn Pauli fault
+    probabilities of one circuit, not parameters of the device. We fit a non-Pauli
+    noise model of the device to experimental syndrome shots. The model has relaxation,
+    dephasing, coherent over-rotation, crosstalk, readout and reset errors, leakage,
+    and a high-noise state of single shots. The proposed hierarchical fit adds parameters
+    in four orders: hardware defects, noise of each qubit and coupler, pairwise correlations,
+    and higher-order correlations. On 13/13 experiments with superconducting qubits
+    (IBM), trapped ions (Quantinuum), neutral atoms (Infleqtion) and silicon spins
+    (RIKEN), the hierarchical fit achieves closer replication of device behaviour
+    than the Pauli baseline, in some cases by up to a $10\times$ lower $z$ score.
+    Parameters fitted on one experiment predict another experiment on the same device
+    and day with a lower detector score than the Pauli baseline in all 8 of the tested
+    pairs, demonstrating out of distribution generalization.'
+  venue: arXiv
+- title: Macroscopic O(L) Topological Energy Barriers and Finite-Temperature Self-Correction
+    on Four-Dimensional Z^4 and Native D_4 {3,3,4,3}/{3,4,3,3} Honeycombs
+  date: 2026-12
+  url: https://doi.org/10.5281/zenodo.25027514
+  category: quantum-hardware
+  subcategory: theory
+  authors:
+  - Paul Masic Jr.
+  abstract: 'This technical monograph presents an exact algebraic-topology verification
+    and finite-temperature statistical-mechanics benchmark of four-dimensional (2,2)
+    homological CSS self-correcting quantum memories, comparing the self-dual hypercubic
+    4D toric code on Z_L^4 ({4,3,3,4}) against the native D_4 Delaunay/Voronoi dual
+    honeycomb pair (16-cell honeycomb {3,3,4,3} <-> 24-cell honeycomb {3,4,3,3}).
+    Key Results & Open Prior-Art Disclosures (Gates 4D_1–4D_4): 1. Independent F_2
+    Chain-Complex Verification (Gate 4D_1): Exact bitset Gaussian elimination on periodic
+    4-tori T^4 confirms chi = 0, exact boundary nilpotency (d_k d_{k+1} = 0 mod 2),
+    Betti numbers (1, 4, 6, 4, 1), and k = 6 logical qubits across Z_3^4, Z_4^4 (symmetric
+    check weights w_X = w_Z = 6), and D_4 {3,3,4,3} at L = 4 (N_2 = 4096 qubits, asymmetric
+    check weights w_Z = 4 and w_X = 8, exact ranks rk H_X = 1405, rk H_Z = 2685),
+    independently reproducing the [[16L^4, 6, 2L^2]] D_4 face-code parameters of Kulkarni
+    (Quantum Reports 2026) in dual X <-> Z convention. 2. Exact 1-Form O(1) vs. 2-Form
+    O(L) Energy Barrier Proofs & Sweep Profiles (Gate 4D_2): Proves exact loop-syndrome
+    closure (d_1 s_Z = 0, d_4^T s_X = 0 mod 2) and computes explicit single-qubit-flip
+    sweep energy barriers across minimal logical 2-membranes: W_max(L) = 2L + 2 on
+    Z_L^4 (d_Z = d_X = L^2) vs. (W_{max,Z}, W_{max,X}) = (2L + 2, 4L + O(1)) on D_4
+    (d_Z = 2L^2, d_X = 4L^2), quantifying the exact barrier-per-qubit and check-weight
+    tradeoff. 3. Finite-Size-Scaled Metropolis Loop-Proliferation Transitions & D_4
+    Thermal Sector Split (Gate 4D_3): Metropolis thermal-bath simulations up to N_2
+    = 20,736 qubits confirm: - 4D Z_L^4 (L = 3...6): 1/L^2 finite-size extrapolation
+    T_c^{FSS} = 1.0557 ± 0.0153 J matches the exact 4D cubic Ising Kramers-Wannier
+    dual T_c^{KW} = 1.0490 J within 0.64%, with exponential Arrhenius logical memory-lifetime
+    growth tau(L, T) ~ exp(cL/T) (contrasted against O(L^-2) lifetime decay in the
+    2D toric code). - 4D D_4 {3,3,4,3} (L = 4, 6): Dual loop-graph coordination asymmetry
+    (z = 24 primal vs. z_dual = 16 dual) splits the thermodynamic transitions into
+    T_c^{(Z)}(inf) ≈ 0.6825 J_X and T_c^{(X)}(inf) ≈ 0.7870 J_Z, causing a >74x logical-lifetime
+    collapse in the weight-8 sector at uniform coupling (37.9 ± 3.9 vs. >2828.5 sweeps
+    at T = 0.74). 4. Asymmetric Coupling Balancing, Scheduling & Decoding Disclosure
+    (Gates 4D_3–4D_4): Demonstrates and publicly discloses asymmetric stabilizer coupling
+    calibration J_heavy / J_light ≈ 1.145 (equalization band 1.10–1.20, eliminating
+    the >74x sector asymmetry and matching T_c^{(Z)} ≈ T_c^{(X)}), staggered/frequency-weighted
+    syndrome extraction for weight-8 vs. weight-4 checks, two-stage local greedy droplet-quench
+    + parallel-membrane majority-vote decoding, and non-local 4D hardware embedding
+    requirements (neutral-atom tweezers, photonic interconnects, superconducting/trapped-ion
+    buses) under the 3D Bravyi-Terhal / Yoshida locality no-go theorems. Version:
+    1.0 (December 9, 2026) | Access: Public | License: All Rights Reserved (© 2026
+    Paul A. Masic Jr.)'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: Noise-Resilient Entanglement Detection via Adaptive-Purity Mutually Unbiased
+    Measurements and Continuous-Variable Quantum Neural Networks
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.08366
+  category: quantum-information
+  subcategory: theory
+  authors:
+  - Mahdi Salehi
+  abstract: Certifying entanglement in high-dimensional quantum systems without full
+    state tomography remains difficult on noisy hardware. Hybrid continuous-variable
+    quantum neural networks (CV-QNNs) can learn nonlinear entanglement classifiers
+    from finite-shot statistics, but prior formulations assume abstract informationally
+    complete (IC) projective readouts and degrade rapidly under photon loss. Here
+    we replace unspecified IC readouts with commuting mutually unbiased measurements
+    (MUMs) of arbitrary purity $κ\in (1/d, 1]$, using only $Δ+ 1 \le d + 1$ correlated
+    settings to model isotropic readout unsharpness in the sub-IC regime. We derive
+    tight contraction bounds showing that for states with identical single-mode marginals,
+    outcome distinguishability scales as $(κd - 1)/[4(d-1)]$. Non-local CV-QNN preprocessing
+    bypasses this quadratic suppression by activating a linear $O(\sqrt{κ- 1/d})$
+    marginal channel, improving finite-shot sample complexity near $κ\to 1/d^+$. We
+    also co-optimize $κ$ under sharpness-cost, log-barrier, and Fock-leakage regularizers
+    across five seeds at $d=3$ ($N_{\mathrm{shots}} = 1000$). Against no-QNN multilayer
+    perceptrons trained on identical MUM statistics, coherent preprocessing reaches
+    99.88% accuracy versus 50.12% on a sub-IC Kernel Trap, and 72.50% versus 53.05%
+    at $κ= 0.38$. Under Kraus photon loss, noise-aware training shifts $κ^*$ from
+    0.636 to 0.687 and preserves 99.2% Coherence Trap accuracy at 20% loss per layer.
+  venue: arXiv
+- title: Analog Quantum Simulation of Spin and Charge Quasiparticles on a Quantum
+    Dot Ladder
+  date: 2026-02
+  url: https://resolver.tudelft.nl/ed72afaa-097c-4bda-b5bc-eefe50cb3f17
+  category: quantum-simulation
+  subcategory: theory
+  authors:
+  - Pablo Cova Fariña
+  abstract: The field of quantum simulations promises to tackle formidable problems
+    which are inaccessible to classical computers due to their complexity. These questions
+    range from the simulation of many-body effects in materials and fundamental questions
+    of physics, to the exact calculation of chemical and biological processes. A possible
+    way to tackle these problems is through the use of analog quantum simulators,
+    a class of controllable quantum systems in which the underlying Hamiltonian is
+    directly mappable to the problem of interest. Combined with a high degree of control
+    and tunability over individual parameters, analog quantum simulators promise to
+    reach practicality already at intermediate device scales, without the need for
+    scaling up to the hundreds of thousands of sites necessary for their digital counterparts.
+    In this thesis,we study gate-defined semiconductor quantum dot arrays as a possible
+    candidate for analog quantum simulators. Semiconductor quantum dots have become
+    an attractive system for quantum technologies given their small footprint, fast
+    operation, long coherence times and individual and in-situ tunability of couplings
+    and on-site energies. Additionally, the system is natively described by the Fermi-Hubbard
+    Hamiltonian, a complex many-body Hamiltonian which is predicted to give rise to
+    a variety of interesting phases of matter. This makes quantum dot arrays a promising
+    platform for many-body quantum simulations. However, scaling beyond a few quantum
+    dots while maintaining a high degree of controllability has remained a long-standing
+    challenge for the field. In this thesis, we study a 2×4 quantum dot array of Ge/SiGe
+    quantum dots as an analog quantum simulator, exploring the emergence of correlated
+    spin and charge phenomena. With the quantum dots arranged in a ladder geometry,
+    this device constitutes one of the first two-dimensional realizations of quantum
+    dot arrays. After introducing the relevant theoretical and experimental concepts,
+    we showcase the experimental simulation of two different types of quasiparticles
+    and their dynamics, each emerging in a different parameter regime of the Fermi-Hubbard
+    model. First, we look at the creation and transport of electron-hole pairs or
+    excitons. Here, we crucially exploit the existence of strong Coulomb repulsion
+    between both legs of the quantum dot ladder. Subsequently, we explore the dynamics
+    of single-spin and two-spin excitations as they evolve through the array. These
+    so-called magnon and triplon excitations propagate thanks to nearest-neighbor
+    exchange interactions which we can locally and independently tune over a large
+    range of parameters. This is achieved thanks to a novel scheme of crosstalk compensation
+    which we develop and showcase in this thesis. In the last chapter, we summarize
+    our findings, discuss challenges going forward and provide a variety of possible
+    experiments which could be attainable with current state-of-the-art quantum dot
+    quantum simulators.
+  venue: Research Repository (Delft University of Technology)
+- title: Designing Quantum Neural Networks for Deep Learning
+  date: 2026-12
+  url: https://doi.org/10.1201/9781003766292-4
+  category: quantum-machine-learning
+  subcategory: theory
+  authors:
+  - S Muthakshi
+  - Jawad Khan
+  abstract: 'Quantum neural networks are a combination of the principles of quantum
+    computing with the architectures of deep learning, which may provide a computational
+    benefit in pattern recognition and classification problems in the noisy intermediate-scale
+    quantum era. The chapter discusses the design, implementation and optimization
+    of quantum neural networks in applications to deep learning with special focus
+    on variational quantum circuit design and quantum-classical hybrid designs. We
+    provide the in-depth discussion of two major architecture paradigms: variational
+    quantum circuit-based quantum neural networks, a use of parameterized quantum
+    gates and entangling operations, and hybrid quantum support vector machine-based
+    neural network schemes, which make use of quantum kernel methods. The chapter
+    methodologically discusses important design-related issues such as parameter encoding
+    schemes, ansatz choice schemes, measuring protocols, and noise-sensitive optimization
+    schemes which are specific to the current quantum hardware limits. By comparing
+    the recent applications to classical benchmark datasets, we can show that quantum
+    neural networks have competitive classification rates and have rapid convergence
+    properties on certain problem sets as compared to their classical counterparts.
+    The integration methods with classical deep learning pipelines, such as convolutional
+    neural networks and autoencoders are considered as well as the methods of evaluating
+    gradients that are tailored to quantum circuits. Four case studies on image classification
+    and image optimization problems demonstrate how the deployment can be practically
+    handled, and the explanation of scalability issues, the effects of decoherence,
+    and plateau barrenness issues put the state of near-term research and long-term
+    future implications of quantum-enhanced machine learning systems into perspective.'
+  venue: CRC Press eBooks
+- title: Merging Artificial Intelligence (AI) and Machine Learning (ML) With Quantum
+    Technology
+  date: 2024-08
+  url: https://doi.org/10.1201/9781032642079-5
+  category: quantum-machine-learning
+  subcategory: method
+  authors:
+  - Tarun Kumar Vashishth
+  - Vikas Sharma
+  - Kewal Krishan Sharma
+  abstract: Quantum machine learning (QML) is an emerging interdisciplinary field
+    that combines the principles of quantum mechanics with machine learning algorithms,
+    offering promising solutions to complex computational problems. This paper provides
+    an extensive introduction to quantum machine learning, exploring the synergies
+    between artificial intelligence and quantum technology. It begins by elucidating
+    the foundational concepts of quantum computing, including quantum bits (qubits),
+    quantum gates, superposition, and entanglement. Subsequently, the paper delves
+    into the basic principles of machine learning and the challenges faced by classical
+    methods in handling large-scale data and solving computationally intensive tasks.
+    With a strong foundation in place, the focus shifts towards the integration of
+    quantum mechanics with machine learning, showcasing the advantages and potential
+    breakthroughs QML offers over classical approaches. The exploration of quantum
+    algorithms for machine learning, such as quantum support vector machines (QSVM),
+    quantum neural networks (QNN), and quantum variational algorithms, reveals the
+    power of quantum-enhanced techniques in data classification, regression, and clustering.
+  venue: CRC Press eBooks
+- title: Hybrid Quantum Key Distribution and Classical Cryptography-Based Mutual Authentication
+    Protocol for IoT Communication Systems
+  date: 2026-10
+  url: https://doi.org/10.1109/netcrypt70801.2026.11822879
+  category: quantum-cryptography
+  subcategory: method
+  authors:
+  - Taufiq Ansari
+  - Lakshay Chaudhary
+  - Vikash Kumar
+  abstract: ''
+  venue: International Conference on Networks and Cryptology (NETCRYPT)
+- title: Design and Analysis of Quantum Key Distribution Protocols
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.12728
+  category: quantum-cryptography
+  subcategory: theory
+  authors:
+  - Rashi Jain
+  abstract: Over the last decade, there has been a significant rise in online transactions,
+    e-commerce activities and digital communication. Along with these, cyber-attacks
+    have also observed a rapid increase. This has questioned the security of sensitive
+    information such as PINs, credit card numbers, etc. being exchanged over the public
+    channel using the methods of classical cryptography, ensuring the security of
+    the key responsible for secure communications. But with the recent development
+    of quantum computers, the classical community has had a shakedown, emphasizing
+    on the urgent need of new cryptographic methods that stand strong against both
+    classical and quantum attackers. The distribution of the secret key which is used
+    for secure communication over a classical channel is the one of the most challenging
+    tasks. The most developed field of quantum information theory today is quantum
+    cryptography, in particular, quantum key distribution (QKD). \\ In this thesis,
+    we investigate a few extensions and modifications of existing QKD protocols and
+    analyze their performance under different eavesdropping conditions.
+  venue: arXiv
