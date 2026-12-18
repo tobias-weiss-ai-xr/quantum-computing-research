@@ -3,25 +3,25 @@
   {
    "id": "quantum-algorithms",
    "name": "Quantum Algorithms & Complexity",
-   "count": 1136,
+   "count": 1135,
    "trajectory": {
     "2013": 1,
     "2014": 1,
     "2023": 30,
     "2024": 108,
-    "2025": 140,
+    "2025": 139,
     "2026": 856
    },
    "momentum": {
     "id": "quantum-algorithms",
     "name": "Quantum Algorithms",
-    "total": 1136,
+    "total": 1135,
     "recent": 871,
-    "prior": 134,
-    "growth_pct": 550.0,
+    "prior": 133,
+    "growth_pct": 554.9,
     "recent_share": 0.767,
     "papers_per_month": 72.6,
-    "score": 626.7
+    "score": 631.6
    }
   },
   {
@@ -119,18 +119,18 @@
   {
    "id": "quantum-machine-learning",
    "name": "Quantum Machine Learning",
-   "count": 930,
+   "count": 929,
    "trajectory": {
     "2016": 1,
     "2023": 21,
-    "2024": 125,
+    "2024": 124,
     "2025": 198,
     "2026": 585
    },
    "momentum": {
     "id": "quantum-machine-learning",
     "name": "Quantum Machine Learning",
-    "total": 930,
+    "total": 929,
     "recent": 605,
     "prior": 189,
     "growth_pct": 220.1,
@@ -234,7 +234,7 @@
   {
    "id": "method",
    "name": "Method",
-   "count": 2494
+   "count": 2492
   },
   {
    "id": "review",
@@ -2365,11 +2365,6 @@
   ],
   [
    "2024-08",
-   "quantum-machine-learning",
-   "method"
-  ],
-  [
-   "2024-08",
    "quantum-simulation",
    "method"
   ],
@@ -5946,11 +5941,6 @@
   [
    "2025-10",
    "survey",
-   "method"
-  ],
-  [
-   "2025-11",
-   "quantum-algorithms",
    "method"
   ],
   [
@@ -28996,7 +28986,7 @@
   },
   {
    "name": "Zenodo (CERN European Organization for Nuclear Research)",
-   "papers": 264
+   "papers": 263
   },
   {
    "name": "Research Square",
@@ -29125,7 +29115,7 @@
   {
    "keyword": "quantum information",
    "recent": 470,
-   "total": 535,
+   "total": 534,
    "burst_score": 1.11,
    "recent_share": 0.1035
   },

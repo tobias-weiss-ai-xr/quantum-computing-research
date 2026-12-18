@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "total_papers": 5747,
+    "total_papers": 5745,
     "generated_date": "2026-12",
     "taxonomy": {
       "categories": 9,
@@ -15,12 +15,12 @@
     }
   },
   "by_category": {
-    "quantum-algorithms": 1136,
+    "quantum-algorithms": 1135,
     "quantum-cryptography": 1462,
     "quantum-error-correction": 463,
     "quantum-hardware": 485,
     "quantum-information": 408,
-    "quantum-machine-learning": 930,
+    "quantum-machine-learning": 929,
     "quantum-simulation": 417,
     "quantum-software": 162,
     "survey": 284
@@ -29,7 +29,7 @@
     "application": 402,
     "development": 189,
     "evaluation": 5,
-    "method": 2494,
+    "method": 2492,
     "review": 248,
     "systems": 392,
     "theory": 2017
@@ -46,14 +46,14 @@
     "2021": 1,
     "2022": 4,
     "2023": 101,
-    "2024": 462,
-    "2025": 693,
+    "2024": 461,
+    "2025": 692,
     "2026": 4469
   },
   "by_cell": {
     "quantum-cryptography/theory": 686,
-    "quantum-machine-learning/method": 627,
-    "quantum-algorithms/method": 593,
+    "quantum-machine-learning/method": 626,
+    "quantum-algorithms/method": 592,
     "quantum-algorithms/theory": 531,
     "quantum-error-correction/method": 426,
     "quantum-cryptography/method": 403,
@@ -213,13 +213,13 @@
     {
       "id": "quantum-algorithms",
       "name": "Quantum Algorithms",
-      "total": 1136,
+      "total": 1135,
       "recent": 871,
-      "prior": 134,
-      "growth_pct": 550.0,
+      "prior": 133,
+      "growth_pct": 554.9,
       "recent_share": 0.767,
       "papers_per_month": 72.6,
-      "score": 626.7
+      "score": 631.6
     },
     {
       "id": "quantum-cryptography",
@@ -235,7 +235,7 @@
     {
       "id": "quantum-machine-learning",
       "name": "Quantum Machine Learning",
-      "total": 930,
+      "total": 929,
       "recent": 605,
       "prior": 189,
       "growth_pct": 220.1,
@@ -250,7 +250,7 @@
       "2014": 1,
       "2023": 30,
       "2024": 108,
-      "2025": 140,
+      "2025": 139,
       "2026": 856
     },
     "quantum-cryptography": {
@@ -284,7 +284,7 @@
     "quantum-machine-learning": {
       "2016": 1,
       "2023": 21,
-      "2024": 125,
+      "2024": 124,
       "2025": 198,
       "2026": 585
     },
@@ -390,7 +390,7 @@
     {
       "keyword": "quantum information",
       "recent": 470,
-      "total": 535,
+      "total": 534,
       "burst_score": 1.11,
       "recent_share": 0.1035
     },
@@ -425,7 +425,7 @@
   ],
   "source_breakdown": {
     "arxiv": 3794,
-    "doi": 1830,
+    "doi": 1828,
     "other": 123
   },
   "venues": [
@@ -435,7 +435,7 @@
     },
     {
       "name": "Zenodo (CERN European Organization for Nuclear Research)",
-      "papers": 264
+      "papers": 263
     },
     {
       "name": "Research Square",
