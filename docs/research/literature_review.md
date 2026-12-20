@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-18  
-**Corpus:** 5,745 papers across 9 categories
+**Generated:** 2026-12-20  
+**Corpus:** 5,756 papers across 9 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -11,17 +11,17 @@
 
 | Rank | Category | Papers |
 |------|----------|--------|
-| 1 | Quantum Cryptography & Communication | 1462 |
-| 2 | Quantum Algorithms & Complexity | 1135 |
-| 3 | Quantum Machine Learning | 929 |
-| 4 | Quantum Hardware & Architecture | 485 |
-| 5 | Quantum Error Correction | 463 |
+| 1 | Quantum Cryptography & Communication | 1463 |
+| 2 | Quantum Algorithms & Complexity | 1136 |
+| 3 | Quantum Machine Learning | 931 |
+| 4 | Quantum Hardware & Architecture | 487 |
+| 5 | Quantum Error Correction | 466 |
 | 6 | Quantum Simulation | 417 |
-| 7 | Quantum Information Theory | 408 |
-| 8 | Surveys & Taxonomies | 284 |
+| 7 | Quantum Information Theory | 409 |
+| 8 | Surveys & Taxonomies | 285 |
 
 **Time span:** 2007–2026 (median year 2020)
-**Dominant aspects:** Method (2492), Theory (2017), Application (402)
+**Dominant aspects:** Method (2496), Theory (2023), Application (402)
 
 ---
 
@@ -30,14 +30,14 @@
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
 | Quantum Software | 162 | 160 | 1 | +15900% | 99% | 13.3 |
-| Quantum Information | 408 | 391 | 9 | +4244% | 96% | 32.6 |
-| Quantum Error Correction | 463 | 436 | 16 | +2625% | 94% | 36.3 |
-| Survey | 284 | 247 | 13 | +1800% | 87% | 20.6 |
+| Quantum Information | 409 | 392 | 9 | +4256% | 96% | 32.7 |
+| Quantum Error Correction | 466 | 439 | 16 | +2644% | 94% | 36.6 |
+| Survey | 285 | 248 | 13 | +1808% | 87% | 20.7 |
 | Quantum Simulation | 417 | 369 | 25 | +1376% | 88% | 30.8 |
-| Quantum Hardware | 485 | 435 | 35 | +1143% | 90% | 36.2 |
-| Quantum Algorithms | 1135 | 871 | 133 | +555% | 77% | 72.6 |
-| Quantum Cryptography | 1462 | 1026 | 250 | +310% | 70% | 85.5 |
-| Quantum Machine Learning | 929 | 605 | 189 | +220% | 65% | 50.4 |
+| Quantum Hardware | 487 | 437 | 35 | +1149% | 90% | 36.4 |
+| Quantum Algorithms | 1136 | 871 | 134 | +550% | 77% | 72.6 |
+| Quantum Cryptography | 1463 | 1027 | 250 | +311% | 70% | 85.6 |
+| Quantum Machine Learning | 931 | 606 | 189 | +221% | 65% | 50.5 |
 
 ---
 
@@ -61,7 +61,7 @@
 
 ### Quantum Cryptography & Communication (`quantum-cryptography`)
 
-**Corpus size:** 1462 papers
+**Corpus size:** 1463 papers
 
 **Recent papers:**
 
@@ -73,7 +73,7 @@
 
 ### Quantum Algorithms & Complexity (`quantum-algorithms`)
 
-**Corpus size:** 1135 papers
+**Corpus size:** 1136 papers
 
 **Recent papers:**
 
@@ -85,7 +85,7 @@
 
 ### Quantum Machine Learning (`quantum-machine-learning`)
 
-**Corpus size:** 929 papers
+**Corpus size:** 931 papers
 
 **Recent papers:**
 
@@ -97,7 +97,7 @@
 
 ### Quantum Hardware & Architecture (`quantum-hardware`)
 
-**Corpus size:** 485 papers
+**Corpus size:** 487 papers
 
 **Recent papers:**
 
@@ -109,7 +109,7 @@
 
 ### Quantum Error Correction (`quantum-error-correction`)
 
-**Corpus size:** 463 papers
+**Corpus size:** 466 papers
 
 **Recent papers:**
 
@@ -133,7 +133,7 @@
 
 ### Quantum Information Theory (`quantum-information`)
 
-**Corpus size:** 408 papers
+**Corpus size:** 409 papers
 
 **Recent papers:**
 
@@ -145,7 +145,7 @@
 
 ### Surveys & Taxonomies (`survey`)
 
-**Corpus size:** 284 papers
+**Corpus size:** 285 papers
 
 **Recent papers:**
 

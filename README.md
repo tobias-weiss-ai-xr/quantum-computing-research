@@ -1108,6 +1108,7 @@
 - [2025] **Quantum Optimization Algorithms** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2511.12379)]
 - [2025] **Toward Efficient Quantum Circuit Simulation with Memory and I/O Reduction through Gate Block Search Algorithm** [[paper](https://doi.org/10.1145/3769002.3769982)]
 - [2025] **Quantum Algorithms for PDEs via Summation-by-Parts Discretisations** *UWSpace (University of Waterloo)* [[paper](https://hdl.handle.net/10012/22629)]
+- [2025] **Quantum Algorithms: Eve Count Quantum Workshop, Chapter 4** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25046047)]
 - [2025] **End-to-end quantum algorithms for tensor problems** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2510.07273)]
 - [2025] **Hybrid Quantum Reinforcement Learning for Sequence Alignment (QLearning)** *elib (German Aerospace Center)* [[paper](https://elib.dlr.de/222927/1/QCI_PQCSequenceAlignmentV3.pdf)]
 - [2025] **Quantum-Enhanced Greedy with QAOA (QEGQ): A Hybrid Algorithm for Set Cover with Sub-exponential Expected Runtime** [[paper](https://doi.org/10.36227/techrxiv.175977710.02783203/v1)]
@@ -1300,6 +1301,7 @@
 ##### 2026
 
 - [2026] **Stochastic Decoding of Quantum LDPC Codes** *arXiv* [[paper](https://arxiv.org/abs/2612.06457)]
+- [2026] **Lloyd-Shor-Devetak-Hamzah Quantum Capacity Equation Via the Hamzah Equation, Formally Verified in Lean 4 with Zero sorry Statements.** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25344850)]
 - [2026] **QUANTUM ERROR CORRECTION AND AUTONOMOUS COMPUTATIONAL RECOVERY FAMILY 02 · F011–F020 · Integrated Scientific Technical Notebook · Research Working Edition v1.0 White Rainbow Era · 33 × STARLI Let computation explore the unknown. Let knowledge renew its possibilities. Let technology safeguard the freedom of life. Let civilization always retain the ability to open another door. Let beauty have the ability to continue happening. Prospective scientific technical notebook. Candidate relations and synthetic examples only. No experimental quantum advantage, hardware qualification or deployed autonomous control is established. Ten flagship studies F011 | Logical-qubit engineering for quantum error correction Primary endpoint: normalized witness MAE (dimensionless). Minimum prototype: small stabilizer-code simulator with sealed fault seeds. Strong comparator: Unencoded matched logical task. Independent stop: missing reference, scope, resource or integrity; no specificity if the rival (Decoder leakage and postselection) remains indistinguishable. F012 | Surface-code thresholds and resource cost Primary endpoint: normalized witness MAE (dimensionless). Minimum prototype: public syndrome records and small code-distance sweep. Strong comparator: Finite-size surface-code simulation. Independent stop: missing reference, scope, resource or integrity; no specificity if the rival (Correlated faults and boundary effects) remains indistinguishable. F013 | Quantum low-density parity-check codes Primary endpoint: normalized witness MAE (dimensionless). Minimum prototype: small check matrices and noisy syndrome replay. Strong comparator: Surface code under matched hardware constraints. Independent stop: missing reference, scope, resource or integrity; no specificity if the rival (Nonlocal connectivity overhead) remains indistinguishable. F014 | Bosonic quantum encoding and photon-loss correction Primary endpoint: normalized witness MAE (dimensionless). Minimum prototype: truncated oscillator loss simulator with held-out trajectories. Strong comparator: Unencoded oscillator under matched energy. Independent stop: missing reference, scope, resource or integrity; no specificity if the rival (Dephasing and finite readout resolution) remains indistinguishable. F015 | Real-time quantum error syndrome identification Primary endpoint: normalized witness MAE (dimensionless). Minimum prototype: timestamped synthetic syndrome stream with secret fault labels. Strong comparator: Minimum-weight decoder with matched latency. Independent stop: missing reference, scope, resource or integrity; no specificity if the rival (Label imbalance and timing misalignment) remains indistinguishable. F016 | Spatiotemporally correlated noise and quantum fault tolerance Primary endpoint: normalized witness MAE (dimensionless). Minimum prototype: paired syndrome simulations with known spatial correlation. Strong comparator: Independent error model. Independent stop: missing reference, scope, resource or integrity; no specificity if the rival (Shared clock and calibration drift) remains indistinguishable. F017 | AI-assisted quantum error decoding Primary endpoint: normalized witness MAE (dimensionless). Minimum prototype: held-out code cycles with decoder runtime replay. Strong comparator: Optimized matching or belief-propagation decoder. Independent stop: missing reference, scope, resource or integrity; no specificity if the rival (Training leakage and slower inference) remains indistinguishable. F018 | Autonomous calibration and drift correction of quantum processors Primary endpoint: normalized witness MAE (dimensionless). Minimum prototype: archival or synthetic drift logs with hidden change points. Strong comparator: Periodic calibrated feedback. Independent stop: missing reference, scope, resource or integrity; no specificity if the rival (Slow drift mistaken for adaptation) remains indistinguishable. F019 | Task redeployment after quantum computation failure Primary endpoint: normalized witness MAE (dimensionless). Minimum prototype: sandbox job queue with injected node failures. Strong comparator: Checkpoint and retry scheduler. Independent stop: missing reference, scope, resource or integrity; no specificity if the rival (Lost work hidden by restarting clock) remains indistinguishable. F020 | Autonomous recovery architecture for long-running fault-tolerant quantum computation Primary endpoint: normalized witness MAE (dimensionless). Minimum prototype: discrete-event logical service emulator with fault scenarios. Strong comparator: Redundant fixed recovery policy. Independent stop: missing reference, scope, resource or integrity; no specificity if the rival (Common-mode faults and excluded downtime) remains indistinguishable. Zenodo research description This family develops logical-qubit engineering, finite-size surface-code scaling, quantum LDPC codes, bosonic loss correction, real-time syndrome identification, correlated noise, AI-assisted decoding, cal** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24666966)]
 - [2026] **QECTOR MEGA v2.5.1: High-Performance Quantum Error Correction Decoding Engine** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.22863432)]
 - [2026] **Fault-Tolerant Quantum Computation: Architectural Trade-Offs Between Surface Codes, Color Codes, and Quantum LDPC Codes** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21981195)]
@@ -1346,6 +1348,7 @@
 - [2026] **Finiteness of Shallow Logical Operators and a Sharp Depth Threshold** [[paper](https://arxiv.org/abs/2612.02000)]
 - [2026] **Constructive examples of superadditivity of classical communication via quantum error correcting codes** [[paper](https://arxiv.org/abs/2612.06131)]
 - [2026] **QECTOR Mega 5.0.0: Release Test Results** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25138516)]
+- [2026] **Information-Optimal Correlated Decoding of Quantum LDPC Codes** *arXiv* [[paper](https://arxiv.org/abs/2612.29412)]
 - [2026] **QECert: Formal Foundations for Quantum Error-Correction Theory in Lean** [[paper](https://arxiv.org/abs/2611.05047)]
 - [2026] **Achievability of CSS codes performance limits over Pauli channels under separate ML decoding with bounded graphical complexity** [[paper](https://arxiv.org/abs/2611.02339)]
 - [2026] **Parametric Proof-Carrying Compilation for Quantum Error-Correction** [[paper](https://arxiv.org/abs/2611.12985)]
@@ -1805,6 +1808,7 @@
 
 ##### 2026
 
+- [2026] **Clifford simulator for quantum error correction under non-Pauli device noise** *arXiv* [[paper](https://arxiv.org/abs/2612.26838)]
 - [2026] **Percolation Thresholds Unify Quantum Error Correction and Phase Transitions — E8 Intelligence Research** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.22909938)]
 - [2026] **QECTOR DECODER v0.6.6: A Source-Available Rust-Backed Python Platform for High-Performance Quantum Error Correction Decoding** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21320543)]
 
@@ -1843,6 +1847,7 @@
 - [2026] **Spectral Resonance Control: Algorithm, Statistical Theory, and Experimental Protocols for Measurement-Timing Optimization in Open Quantum Systems** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24702862)]
 - [2026] **Phase-Encoded Quantum Jumps as Neural Spikes: Expressive Spiking Neural Networks Through Open System Dynamics** *Knowledge Commons Works (Michigan State University)* [[paper](https://doi.org/10.17613/1pr81-b1106)]
 - [2026] **Macroscopic O(L) Topological Energy Barriers and Finite-Temperature Self-Correction on Four-Dimensional Z^4 and Native D_4 {3,3,4,3}/{3,4,3,3} Honeycombs** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25027514)]
+- [2026] **Is Quantum Computing Overhyped? The State of Four Major Quantum Computing Platforms and Their Readiness for Large-Scale Deployment** *E3S Web of Conferences* [[paper](https://doi.org/10.1051/e3sconf/202676700022)]
 - [2026] **Quantum Computing in 2026: A Comprehensive Architectural, Physical, and Algorithmic Analysis of the Transition from Noisy Intermediate-Scale Quantum (NISQ) Processors to Fault-Tolerant Logical Qubits, High-Rate qLDPC Codes, and Quantum-Centric Supercomputing** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.23996835)]
 - [2026] **Advances in Quantum Technology: A Comprehensive Survey of Hardware Platforms, Quantum Algorithms, Error Correction, Cryptography, and Emerging Applications Across the Quantum Computing Ecosystem** *Computer and decision making.* [[paper](https://doi.org/10.1922/comdem.v3i6s.18925)]
 - [2026] **Cosmological Computation and Neural Topology: A Unified First-Principles Analysis** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.24091073)]
@@ -1881,6 +1886,7 @@
 - [2026] **The Spectral Origin of Irreversible Quantum Thermodynamics** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.7508819)]
 - [2026] **Interface-Aware Entanglement Allocation for Energy-Efficient Heterogeneous Quantum Networks** *IEEE Transactions on Green Communications and Networking* [[paper](https://doi.org/10.1109/tgcn.2026.3759835)]
 - [2026] **How Quantum Processors Work: A Comparative Study of Architectures and Scalability Challenges** *Theseus (Ammattikorkeakoulujen)* [[paper](https://www.theseus.fi/handle/11111/411736)]
+- [2026] **Low-overhead fault-tolerant quantum computation across quantum hardware platforms** *RWTH Publications (RWTH Aachen)* [[paper](https://doi.org/10.18154/rwth-2026-09329)]
 
 ##### 2025
 
@@ -2415,6 +2421,7 @@
 - [2026] **Second-order classical capacity of entanglement-breaking quantum channels** [[paper](https://arxiv.org/abs/2612.05246)]
 - [2026] **Symmetry-sensitive quantum information measures in a model of charged black hole evaporation** [[paper](https://arxiv.org/abs/2612.04483)]
 - [2026] **Noise-Resilient Entanglement Detection via Adaptive-Purity Mutually Unbiased Measurements and Continuous-Variable Quantum Neural Networks** *arXiv* [[paper](https://arxiv.org/abs/2612.08366)]
+- [2026] **Quantum process tomography of $e^+e^-\toτ^+τ^-$ with polarized beams** *arXiv* [[paper](https://arxiv.org/abs/2612.28493)]
 - [2026] **Feedback Control and Neural-Network-Based Prediction of Quantum Entanglement in Fano-mirror cavity optomechanics** [[paper](https://arxiv.org/abs/2611.15516)]
 - [2026] **Higher-order quantum information inequalities and error-correction of non-Markovian noise** [[paper](https://arxiv.org/abs/2611.05541)]
 - [2026] **Equivalence of Correlated Catalytic and Marginal Asymptotic Transformations in Quantum Resource Theories** [[paper](https://arxiv.org/abs/2611.06573)]
@@ -3703,6 +3710,7 @@
 - [2026] **Quantum Machine Learning Assisted Drug Repurposing for Rare Disease Treatment** *International Journal of Versatile Research and Analysis* [[paper](https://doi.org/10.56975/ijvra.v4i11.712378)]
 - [2026] **QFT-Based Hybrid PointNet-Quantum Neural Networks for LiDAR Point-Cloud Classification** [[paper](https://arxiv.org/abs/2611.25578)]
 - [2026] **Noise as Pruning: Quadratic-Form Minimization for Neural Networks on Noisy Hardware** [[paper](https://arxiv.org/abs/2611.40982)]
+- [2026] **Quantum Convolutional Neural Network for Image Recognition** *Electronic Theses and Dissertations Repository (University of Pisa)* [[paper](https://etd.adm.unipi.it/theses/available/etd-11082026-135832/)]
 - [2026] **A Controlled Null Result for Per-Gate Riemannian Optimization in VQE** [[paper](https://arxiv.org/abs/2610.17395)]
 - [2026] **A Gate-Based Quantum Computing Framework for Codon Optimization** [[paper](https://arxiv.org/abs/2610.00887)]
 - [2026] **Adversarial Robustness in Fake Quantum Simulators** [[paper](https://arxiv.org/abs/2610.01574)]
@@ -4212,6 +4220,7 @@
 - [2024] **Quantum Computational Intelligence Techniques: A Scientometric Mapping** *Archives of Computational Methods in Engineering* [[paper](https://doi.org/10.1007/s11831-024-10183-7)]
 - [2024] **Specialising neural-network quantum states for the Bose Hubbard model** *Journal of Physics B Atomic Molecular and Optical Physics* [[paper](https://doi.org/10.1088/1361-6455/ad7e87)]
 - [2024] **Scalable Optimization of Binary Neural Networks Using Variational Quantum Algorithms** *The Atrium (University of Guelph)* [[paper](https://hdl.handle.net/10214/28560)]
+- [2024] **Merging Artificial Intelligence (AI) and Machine Learning (ML) With Quantum Technology** *CRC Press eBooks* [[paper](https://doi.org/10.1201/9781032642079-5)]
 - [2024] **13 Quantum-enhanced neural networks: bridging the quantum algorithm and machine learning** [[paper](https://doi.org/10.1515/9783111342276-013)]
 - [2024] **A brief review of quantum machine learning techniques for financial services** *Machine Learning Science and Technology* [[paper](https://arxiv.org/abs/2407.12618)]
 - [2024] **Enhanced power system fault detection using quantum‐AI and herd immunity quantum‐AI fault detection with herd immunity optimisation in power systems** *IET Quantum Communication* [[paper](https://doi.org/10.1049/qtc2.12106)]
@@ -4617,6 +4626,7 @@
 - [2026] **When are bosonic Gaussian states classical to learn?** [[paper](https://arxiv.org/abs/2609.26705)]
 - [2026] **Z-Sigil: A Public-Key Cryptosystem with Chained Selection over a Fiber Bundle of Module-Lattice Keys** [[paper](https://arxiv.org/abs/2609.38668)]
 - [2026] **Quantum-Resilient Cryptography for Next-Generation Networks: A Survey of Quantum Key Distribution and Post-Quantum Cryptographic Frameworks** *International Conference on Smart Electronics and Communication (ICOSEC)* [[paper](https://doi.org/10.1109/icosec70158.2026.11736128)]
+- [2026] **Post-quantum Cryptography using Quantum Key Distribution and Kyber towards 6G Communication Security** [[paper](https://doi.org/10.1109/nextgcom71649.2026.11826534)]
 - [2026] **A Lattice-Based Designated Verifier Signcryption Scheme** *Communications in computer and information science* [[paper](https://doi.org/10.1007/978-981-95-9514-3_5)]
 - [2026] **A Lower Bound Framework for Quantum Functional Estimation** [[paper](https://arxiv.org/abs/2608.02600)]
 - [2026] **Adaptive Topological Information Theory** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.22192332)]
@@ -6128,6 +6138,7 @@
 - [2026] **Pulse-based variational quantum algorithms** *Quantum Review Letters* [[paper](https://doi.org/10.1016/j.qrl.2026.06.002)]
 - [2026] **The Convergence of Quantum Computing and AI: Accelerating Next-Generation Therapeutic Discovery** [[paper](https://doi.org/10.1007/978-3-032-19536-4_3)]
 - [2026] **A Critical Review of "A Survey of Quantum Computing Algorithms for Mathematical Optimization: State-of-the-Art in Research & Exploration of Further Possibilities"** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.22993217)]
+- [2026] **Survey of Quantum Neural Networks (QNNs): Models, Training, and Challenges in the NISQ Era** *Híradástechnika/Infocommunications journal* [[paper](https://doi.org/10.36244/icj.2026.3.3)]
 
 ##### 2025
 
