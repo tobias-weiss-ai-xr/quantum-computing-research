@@ -167407,28 +167407,6 @@ papers:
     we investigate a few extensions and modifications of existing QKD protocols and
     analyze their performance under different eavesdropping conditions.
   venue: arXiv
-- title: 'Quantum Algorithms: Eve Count Quantum Workshop, Chapter 4'
-  date: 2025-11
-  url: https://doi.org/10.5281/zenodo.25046047
-  category: quantum-algorithms
-  subcategory: method
-  authors:
-  - Gwendalynn Wan Ting Lim
-  abstract: 'This chapter introduces the foundational algorithms that first demonstrated
-    quantum speedup. The Deutsch-Jozsa algorithm decides whether a promised function
-    is constant or balanced with one evaluation, against a classical worst case of
-    2^(n-1) + 1 evaluations, and Simon''s algorithm finds a hidden string with a number
-    of queries linear in n, against a classical cost exponential in n. Both rest on
-    phase kickback, the technique this chapter establishes for programming quantum
-    circuits: an oracle''s answer is written into the phase of a register, where interference
-    can act on it. The chapter then sets out two further routes to speedup: the adiabatic
-    model, which computes by slowly evolving a Hamiltonian whose ground state encodes
-    the solution, with the minimum energy gap setting the computation time; and Grover''s
-    algorithm for unstructured search, which uses amplitude amplification to find
-    a marked item in O(sqrt(N)) queries. The chapter is Chapter 4 of the Eve Count
-    Quantum Workshop, a ten-chapter synthesis of quantum computation and quantum information.
-    This is the Zenodo edition of the chapter first issued on 6 November 2025.'
-  venue: Zenodo (CERN European Organization for Nuclear Research)
 - title: Information-Optimal Correlated Decoding of Quantum LDPC Codes
   date: 2026-12
   url: https://arxiv.org/abs/2612.29412
@@ -167740,32 +167718,6 @@ papers:
     performed with PennyLane and their hardware-oriented resource requirements through
     circuit transpilation for emulated IBM quantum backends.
   venue: Electronic Theses and Dissertations Repository (University of Pisa)
-- title: Merging Artificial Intelligence (AI) and Machine Learning (ML) With Quantum
-    Technology
-  date: 2024-08
-  url: https://doi.org/10.1201/9781032642079-5
-  category: quantum-machine-learning
-  subcategory: method
-  authors:
-  - Tarun Kumar Vashishth
-  - Vikas Sharma
-  - Kewal Krishan Sharma
-  abstract: Quantum machine learning (QML) is an emerging interdisciplinary field
-    that combines the principles of quantum mechanics with machine learning algorithms,
-    offering promising solutions to complex computational problems. This paper provides
-    an extensive introduction to quantum machine learning, exploring the synergies
-    between artificial intelligence and quantum technology. It begins by elucidating
-    the foundational concepts of quantum computing, including quantum bits (qubits),
-    quantum gates, superposition, and entanglement. Subsequently, the paper delves
-    into the basic principles of machine learning and the challenges faced by classical
-    methods in handling large-scale data and solving computationally intensive tasks.
-    With a strong foundation in place, the focus shifts towards the integration of
-    quantum mechanics with machine learning, showcasing the advantages and potential
-    breakthroughs QML offers over classical approaches. The exploration of quantum
-    algorithms for machine learning, such as quantum support vector machines (QSVM),
-    quantum neural networks (QNN), and quantum variational algorithms, reveals the
-    power of quantum-enhanced techniques in data classification, regression, and clustering.
-  venue: CRC Press eBooks
 - title: Post-quantum Cryptography using Quantum Key Distribution and Kyber towards
     6G Communication Security
   date: 2026-09
