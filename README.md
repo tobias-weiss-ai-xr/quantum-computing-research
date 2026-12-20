@@ -2420,7 +2420,7 @@
 - [2026] **Second-order classical capacity of entanglement-breaking quantum channels** [[paper](https://arxiv.org/abs/2612.05246)]
 - [2026] **Symmetry-sensitive quantum information measures in a model of charged black hole evaporation** [[paper](https://arxiv.org/abs/2612.04483)]
 - [2026] **Noise-Resilient Entanglement Detection via Adaptive-Purity Mutually Unbiased Measurements and Continuous-Variable Quantum Neural Networks** *arXiv* [[paper](https://arxiv.org/abs/2612.08366)]
-- [2026] **Quantum process tomography of $e^+e^-\toτ^+τ^-$ with polarized beams** *arXiv* [[paper](https://arxiv.org/abs/2612.28493)]
+- [2026] **Quantum process tomography of e^+e^-\toτ^+τ^- with polarized beams** *arXiv* [[paper](https://arxiv.org/abs/2612.28493)]
 - [2026] **Feedback Control and Neural-Network-Based Prediction of Quantum Entanglement in Fano-mirror cavity optomechanics** [[paper](https://arxiv.org/abs/2611.15516)]
 - [2026] **Higher-order quantum information inequalities and error-correction of non-Markovian noise** [[paper](https://arxiv.org/abs/2611.05541)]
 - [2026] **Equivalence of Correlated Catalytic and Marginal Asymptotic Transformations in Quantum Resource Theories** [[paper](https://arxiv.org/abs/2611.06573)]
