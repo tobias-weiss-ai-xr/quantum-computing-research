@@ -4220,7 +4220,6 @@
 - [2024] **Quantum Computational Intelligence Techniques: A Scientometric Mapping** *Archives of Computational Methods in Engineering* [[paper](https://doi.org/10.1007/s11831-024-10183-7)]
 - [2024] **Specialising neural-network quantum states for the Bose Hubbard model** *Journal of Physics B Atomic Molecular and Optical Physics* [[paper](https://doi.org/10.1088/1361-6455/ad7e87)]
 - [2024] **Scalable Optimization of Binary Neural Networks Using Variational Quantum Algorithms** *The Atrium (University of Guelph)* [[paper](https://hdl.handle.net/10214/28560)]
-- [2024] **Merging Artificial Intelligence (AI) and Machine Learning (ML) With Quantum Technology** *CRC Press eBooks* [[paper](https://doi.org/10.1201/9781032642079-5)]
 - [2024] **13 Quantum-enhanced neural networks: bridging the quantum algorithm and machine learning** [[paper](https://doi.org/10.1515/9783111342276-013)]
 - [2024] **A brief review of quantum machine learning techniques for financial services** *Machine Learning Science and Technology* [[paper](https://arxiv.org/abs/2407.12618)]
 - [2024] **Enhanced power system fault detection using quantum‐AI and herd immunity quantum‐AI fault detection with herd immunity optimisation in power systems** *IET Quantum Communication* [[paper](https://doi.org/10.1049/qtc2.12106)]

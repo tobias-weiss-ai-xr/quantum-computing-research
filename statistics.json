@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "total_papers": 5756,
+    "total_papers": 5755,
     "generated_date": "2026-12",
     "taxonomy": {
       "categories": 9,
@@ -20,7 +20,7 @@
     "quantum-error-correction": 466,
     "quantum-hardware": 487,
     "quantum-information": 409,
-    "quantum-machine-learning": 931,
+    "quantum-machine-learning": 930,
     "quantum-simulation": 417,
     "quantum-software": 162,
     "survey": 285
@@ -29,7 +29,7 @@
     "application": 402,
     "development": 190,
     "evaluation": 5,
-    "method": 2496,
+    "method": 2495,
     "review": 248,
     "systems": 392,
     "theory": 2023
@@ -46,13 +46,13 @@
     "2021": 1,
     "2022": 4,
     "2023": 101,
-    "2024": 462,
+    "2024": 461,
     "2025": 693,
     "2026": 4478
   },
   "by_cell": {
     "quantum-cryptography/theory": 687,
-    "quantum-machine-learning/method": 628,
+    "quantum-machine-learning/method": 627,
     "quantum-algorithms/method": 593,
     "quantum-algorithms/theory": 531,
     "quantum-error-correction/method": 427,
@@ -235,13 +235,13 @@
     {
       "id": "quantum-machine-learning",
       "name": "Quantum Machine Learning",
-      "total": 931,
+      "total": 930,
       "recent": 606,
       "prior": 189,
       "growth_pct": 220.6,
-      "recent_share": 0.651,
+      "recent_share": 0.652,
       "papers_per_month": 50.5,
-      "score": 285.7
+      "score": 285.8
     }
   ],
   "category_trajectory": {
@@ -284,7 +284,7 @@
     "quantum-machine-learning": {
       "2016": 1,
       "2023": 21,
-      "2024": 125,
+      "2024": 124,
       "2025": 198,
       "2026": 586
     },
@@ -328,7 +328,7 @@
       "keyword": "photonic qubit",
       "recent": 20,
       "total": 21,
-      "burst_score": 1.21,
+      "burst_score": 1.2,
       "recent_share": 0.0044
     },
     {
@@ -425,7 +425,7 @@
   ],
   "source_breakdown": {
     "arxiv": 3797,
-    "doi": 1835,
+    "doi": 1834,
     "other": 124
   },
   "venues": [

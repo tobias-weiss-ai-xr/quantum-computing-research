@@ -119,24 +119,24 @@
   {
    "id": "quantum-machine-learning",
    "name": "Quantum Machine Learning",
-   "count": 931,
+   "count": 930,
    "trajectory": {
     "2016": 1,
     "2023": 21,
-    "2024": 125,
+    "2024": 124,
     "2025": 198,
     "2026": 586
    },
    "momentum": {
     "id": "quantum-machine-learning",
     "name": "Quantum Machine Learning",
-    "total": 931,
+    "total": 930,
     "recent": 606,
     "prior": 189,
     "growth_pct": 220.6,
-    "recent_share": 0.651,
+    "recent_share": 0.652,
     "papers_per_month": 50.5,
-    "score": 285.7
+    "score": 285.8
    }
   },
   {
@@ -234,7 +234,7 @@
   {
    "id": "method",
    "name": "Method",
-   "count": 2496
+   "count": 2495
   },
   {
    "id": "review",
@@ -2357,11 +2357,6 @@
    "2024-08",
    "quantum-information",
    "theory"
-  ],
-  [
-   "2024-08",
-   "quantum-machine-learning",
-   "method"
   ],
   [
    "2024-08",
@@ -29108,7 +29103,7 @@
    "keyword": "photonic qubit",
    "recent": 20,
    "total": 21,
-   "burst_score": 1.21,
+   "burst_score": 1.2,
    "recent_share": 0.0044
   },
   {
