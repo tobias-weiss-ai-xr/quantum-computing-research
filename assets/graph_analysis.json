@@ -3,25 +3,25 @@
   {
    "id": "quantum-algorithms",
    "name": "Quantum Algorithms & Complexity",
-   "count": 1135,
+   "count": 1136,
    "trajectory": {
     "2013": 1,
     "2014": 1,
     "2023": 30,
     "2024": 108,
-    "2025": 139,
+    "2025": 140,
     "2026": 856
    },
    "momentum": {
     "id": "quantum-algorithms",
     "name": "Quantum Algorithms",
-    "total": 1135,
+    "total": 1136,
     "recent": 871,
-    "prior": 133,
-    "growth_pct": 554.9,
+    "prior": 134,
+    "growth_pct": 550.0,
     "recent_share": 0.767,
     "papers_per_month": 72.6,
-    "score": 631.6
+    "score": 626.7
    }
   },
   {
@@ -119,24 +119,24 @@
   {
    "id": "quantum-machine-learning",
    "name": "Quantum Machine Learning",
-   "count": 930,
+   "count": 931,
    "trajectory": {
     "2016": 1,
     "2023": 21,
-    "2024": 124,
+    "2024": 125,
     "2025": 198,
     "2026": 586
    },
    "momentum": {
     "id": "quantum-machine-learning",
     "name": "Quantum Machine Learning",
-    "total": 930,
+    "total": 931,
     "recent": 606,
     "prior": 189,
     "growth_pct": 220.6,
-    "recent_share": 0.652,
+    "recent_share": 0.651,
     "papers_per_month": 50.5,
-    "score": 285.8
+    "score": 285.7
    }
   },
   {
@@ -234,7 +234,7 @@
   {
    "id": "method",
    "name": "Method",
-   "count": 2494
+   "count": 2496
   },
   {
    "id": "review",
@@ -2365,6 +2365,11 @@
   ],
   [
    "2024-08",
+   "quantum-machine-learning",
+   "method"
+  ],
+  [
+   "2024-08",
    "quantum-simulation",
    "method"
   ],
@@ -5941,6 +5946,11 @@
   [
    "2025-10",
    "survey",
+   "method"
+  ],
+  [
+   "2025-11",
+   "quantum-algorithms",
    "method"
   ],
   [
@@ -29031,7 +29041,7 @@
   },
   {
    "name": "Zenodo (CERN European Organization for Nuclear Research)",
-   "papers": 264
+   "papers": 265
   },
   {
    "name": "Research Square",
@@ -29098,7 +29108,7 @@
    "keyword": "photonic qubit",
    "recent": 20,
    "total": 21,
-   "burst_score": 1.2,
+   "burst_score": 1.21,
    "recent_share": 0.0044
   },
   {
@@ -29160,7 +29170,7 @@
   {
    "keyword": "quantum information",
    "recent": 471,
-   "total": 535,
+   "total": 536,
    "burst_score": 1.11,
    "recent_share": 0.1035
   },
