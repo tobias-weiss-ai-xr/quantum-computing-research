@@ -16,13 +16,13 @@
       "id": 2,
       "term": "Quantum Algorithms & Complexity",
       "kind": "taxonomy",
-      "df": 1135
+      "df": 1136
     },
     {
       "id": 3,
       "term": "Quantum Machine Learning",
       "kind": "taxonomy",
-      "df": 930
+      "df": 931
     },
     {
       "id": 4,
@@ -820,6 +820,6 @@
   "stats": {
     "concepts": 29,
     "edges": 128,
-    "papers": 5754
+    "papers": 5756
   }
 }

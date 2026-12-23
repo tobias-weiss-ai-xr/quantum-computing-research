@@ -42,7 +42,7 @@
       "term": "Quantum Algorithms & Complexity",
       "kind": "taxonomy",
       "seed": true,
-      "df": 1135,
+      "df": 1136,
       "match": {
         "type": "field",
         "field": "category",
@@ -54,13 +54,13 @@
         "quantum-algorithms/application",
         "quantum-algorithms/systems"
       ],
-      "papers": 1135
+      "papers": 1136
     },
     {
       "term": "Quantum Machine Learning",
       "kind": "taxonomy",
       "seed": true,
-      "df": 930,
+      "df": 931,
       "match": {
         "type": "field",
         "field": "category",
@@ -72,7 +72,7 @@
         "quantum-machine-learning/application",
         "quantum-machine-learning/development"
       ],
-      "papers": 930
+      "papers": 931
     },
     {
       "term": "Quantum Hardware & Architecture",
