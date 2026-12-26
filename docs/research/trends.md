@@ -1,46 +1,46 @@
 # Trends (12-Month View)
 
-**Generated:** 2026-12-23  
-**Window:** since 2025-12 — 4549 of 5755 papers
+**Generated:** 2026-12-26  
+**Window:** since 2025-12 — 4596 of 5812 papers
 
 ## 🔥 Keyword Bursts
 
 | Keyword | Recent | Total | Burst |
 |---------|--------|-------|-------|
-| fidelity | 498 | 546 | 1.2× |
-| stabilizer code | 110 | 114 | 1.2× |
+| fidelity | 501 | 549 | 1.2× |
+| stabilizer code | 112 | 116 | 1.2× |
 | silicon spin | 25 | 27 | 1.2× |
 | photonic qubit | 20 | 21 | 1.2× |
-| topological qubit | 10 | 11 | 1.2× |
-| entanglement | 845 | 1015 | 1.1× |
-| benchmark | 679 | 777 | 1.1× |
-| quantum information | 471 | 536 | 1.1× |
-| quantum simulation | 391 | 438 | 1.1× |
-| fault-tolerant | 391 | 461 | 1.1× |
-| quantum error correction | 369 | 407 | 1.1× |
-| quantum channel | 218 | 250 | 1.1× |
-| surface code | 174 | 196 | 1.1× |
-| tomography | 170 | 193 | 1.1× |
+| entanglement | 856 | 1027 | 1.1× |
+| benchmark | 686 | 784 | 1.1× |
+| quantum information | 476 | 541 | 1.1× |
+| quantum simulation | 400 | 448 | 1.1× |
+| fault-tolerant | 396 | 466 | 1.1× |
+| quantum error correction | 373 | 411 | 1.1× |
+| quantum channel | 220 | 252 | 1.1× |
+| surface code | 177 | 199 | 1.1× |
+| tomography | 174 | 197 | 1.1× |
 | logical qubit | 167 | 184 | 1.1× |
+| variational quantum eigensolver | 157 | 183 | 1.1× |
 
 ## 📈 Fastest-Growing Cells
 
 | Cell | Recent | Total | Recent Share |
 |------|--------|-------|--------------|
-| `quantum-algorithms/application` | 7 | 7 | 100% |
-| `quantum-information/development` | 2 | 2 | 100% |
+| `application/non-agentic` | 10 | 10 | 100% |
+| `quantum-algorithms/application` | 1 | 1 | 100% |
+| `quantum-information/development` | 3 | 3 | 100% |
 | `quantum-simulation/development` | 1 | 1 | 100% |
 | `quantum-information/systems` | 1 | 1 | 100% |
 | `quantum-simulation/systems` | 1 | 1 | 100% |
 | `quantum-error-correction/systems` | 1 | 1 | 100% |
 | `quantum-error-correction/development` | 3 | 3 | 100% |
 | `quantum-error-correction/evaluation` | 1 | 1 | 100% |
+| `survey/application` | 1 | 1 | 100% |
 | `quantum-simulation/review` | 1 | 1 | 100% |
 | `survey/systems` | 1 | 1 | 100% |
-| `quantum-software/development` | 160 | 161 | 99% |
-| `quantum-information/theory` | 379 | 387 | 98% |
+| `quantum-software/development` | 161 | 162 | 99% |
+| `quantum-information/theory` | 381 | 389 | 98% |
 | `quantum-cryptography/application` | 346 | 355 | 97% |
-| `quantum-hardware/systems` | 360 | 371 | 97% |
-| `quantum-error-correction/method` | 414 | 427 | 97% |
 
 Regenerate with `python3 tools/trend_scanner.py --months 12`.
