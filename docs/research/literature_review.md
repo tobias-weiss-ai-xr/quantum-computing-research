@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-26  
-**Corpus:** 5,812 papers across 10 categories
+**Generated:** 2026-12-27  
+**Corpus:** 5,815 papers across 10 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -13,15 +13,15 @@
 |------|----------|--------|
 | 1 | Quantum Cryptography & Communication | 1472 |
 | 2 | Quantum Algorithms & Complexity | 1139 |
-| 3 | Quantum Machine Learning | 936 |
-| 4 | Quantum Hardware & Architecture | 491 |
+| 3 | Quantum Machine Learning | 937 |
+| 4 | Quantum Hardware & Architecture | 492 |
 | 5 | Quantum Error Correction | 470 |
-| 6 | Quantum Simulation | 428 |
+| 6 | Quantum Simulation | 429 |
 | 7 | Quantum Information Theory | 414 |
 | 8 | Surveys & Taxonomies | 289 |
 
 **Time span:** 2007–2026 (median year 2020)
-**Dominant aspects:** Method (2524), Theory (2038), Systems & Technology (394)
+**Dominant aspects:** Method (2526), Theory (2039), Systems & Technology (394)
 
 ---
 
@@ -33,11 +33,11 @@
 | Quantum Information | 414 | 397 | 9 | +4311% | 96% | 33.1 |
 | Quantum Error Correction | 470 | 443 | 16 | +2669% | 94% | 36.9 |
 | Survey | 289 | 249 | 13 | +1815% | 86% | 20.8 |
-| Quantum Simulation | 428 | 379 | 26 | +1358% | 89% | 31.6 |
-| Quantum Hardware | 491 | 440 | 35 | +1157% | 90% | 36.7 |
+| Quantum Simulation | 429 | 380 | 26 | +1362% | 89% | 31.7 |
+| Quantum Hardware | 492 | 441 | 35 | +1160% | 90% | 36.8 |
 | Quantum Algorithms | 1139 | 873 | 135 | +547% | 77% | 72.8 |
 | Quantum Cryptography | 1472 | 1034 | 251 | +312% | 70% | 86.2 |
-| Quantum Machine Learning | 936 | 610 | 189 | +223% | 65% | 50.8 |
+| Quantum Machine Learning | 937 | 611 | 189 | +223% | 65% | 50.9 |
 | Application | 10 | 10 | 0 | — | 100% | 0.8 |
 
 ---
@@ -86,7 +86,7 @@
 
 ### Quantum Machine Learning (`quantum-machine-learning`)
 
-**Corpus size:** 936 papers
+**Corpus size:** 937 papers
 
 **Recent papers:**
 
@@ -98,7 +98,7 @@
 
 ### Quantum Hardware & Architecture (`quantum-hardware`)
 
-**Corpus size:** 491 papers
+**Corpus size:** 492 papers
 
 **Recent papers:**
 
@@ -122,7 +122,7 @@
 
 ### Quantum Simulation (`quantum-simulation`)
 
-**Corpus size:** 428 papers
+**Corpus size:** 429 papers
 
 **Recent papers:**
 

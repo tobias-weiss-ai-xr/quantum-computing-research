@@ -169598,3 +169598,98 @@ papers:
     classifies with classical and variational quantum models, and explains predictions
     with SHAP. The framework is a design proposal; no experimental results are claimed.'
   venue: International Journal of Innovative Research in Advanced Engineering
+- title: Wave-Node Incommensurability as a Physical Design Criterion for Suppressing
+    Parasitic Crosstalk and State Leakage in Multi-Qubit Quantum Processors
+  date: 2026-12
+  url: https://doi.org/10.5281/zenodo.25618383
+  category: quantum-hardware
+  subcategory: method
+  authors:
+  - Dongwoo Kwak
+  abstract: Mitigating parasitic crosstalk and leakage into non-computational states
+    remains a central physical bottleneck in scaling multi-qubit quantum processors.
+    In microscopic quantum architectures, spatially localized control pulses inevitably
+    spill over into neighboring qubits and higher excited manifolds, rendering perfectly
+    isolated targeted addressing physically unattainable. Here, we propose commensurate
+    harmonic phase-locking between adjacent transition beat frequencies as a candidate
+    physical mechanism contributing to multi-channel control noise. Drawing upon the
+    wave-node incommensurability criterion (δ_min > δ_tol) previously proposed in
+    atomic and nuclear spectral rigidity studies, we analyze how pairwise beat-frequency
+    ratios (R = max(Δν_A, Δν_B) / min(Δν_A, Δν_B)) approaching low-order integer harmonics
+    (k ∈ ℤ, including higher-order k ≥ 2 two-photon and subharmonic channels) within
+    the finite linewidth tolerance window (δ_min ≤ δ_tol) can enable simultaneous
+    multi-channel resonance and enhanced state leakage—sharing a common physical mechanism
+    with dual-frequency laser pumping of integer-commensurate atomic transitions.
+    Crucially, shortening gate-operation durations (τ_int) to accelerate quantum logic
+    expands the effective Fourier linewidth tolerance (δ_tol ∝ τ_int⁻¹), driving fixed
+    non-degenerate frequency offsets (such as δ_min = 0.50%) across the capture threshold
+    when pulses are compressed from 50 ns to 10 ns. To address this speed–linewidth
+    trade-off, we propose a scale-invariant frequency allocation criterion requiring
+    all active computational and leakage transition beat ratios to maintain δ_min
+    > δ_tol(τ_int), offering a falsifiable physical design rule potentially applicable
+    across superconducting, trapped-ion, and neutral-atom quantum platforms.
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: Trading qubit count for runtime in fermionic quantum computation and simulation
+  date: 2026-12
+  url: https://arxiv.org/abs/2612.41324
+  category: quantum-simulation
+  subcategory: theory
+  authors:
+  - Marc Langer
+  - Shachar Fraenkel
+  - Frank Pollmann
+  abstract: Quantum computation and many-body simulation are limited by the number
+    of qubits available in current quantum devices, making it highly desirable to
+    reduce the number of qubits that quantum algorithms require. In this work, we
+    consider circuits of matchgates (equivalent to non-interacting fermionic evolutions)
+    supplemented with non-Gaussian gates acting on the first two qubits, which constitute
+    a universal model of quantum computation. We propose two methods that remove qubits
+    from such circuits (i.e., reduce their width) with the help of efficient classical
+    processing. The first method identifies and removes all qubits that the non-Gaussianity
+    does not reach under operator spreading. The second method, which is utilized
+    to determine expectation values, eliminates $k$ further qubits at a sampling overhead
+    controlled by the robustness of non-Gaussianity. This overhead is at most exponential
+    in $k$. For local observables, this method extends to circuits with non-Gaussian
+    gates acting anywhere, at an overhead at most exponential in $k^2$. Both methods
+    can be adapted, with a rigorously bounded approximation error, to digital and
+    analog quantum simulation of quench dynamics under fermionic Hamiltonians with
+    an interacting impurity. Our scheme trades fermionic non-Gaussianity for runtime,
+    in analogy to the trading of magic in Pauli-based computation, to extend the effective
+    simulation scale reachable by near-term quantum devices.
+  venue: arXiv
+- title: Hybrid Quantum Neural Network Based Variational Quantum Classifier for Binary
+    Intrusion Detection in Controller Area Networks of Autonomous Vehicles
+  date: 2026-12
+  url: https://doi.org/10.29228/pastech.61
+  category: quantum-machine-learning
+  subcategory: method
+  authors:
+  - Venkata Sambasiva Rao Kambhampati
+  abstract: The Controller Area Network (CAN) remains the backbone of modern autonomous
+    and intelligent vehicles, enabling Electronic Control Units (ECUs) to exchange
+    safety-critical information in real time. Despite its deterministic arbitration
+    and efficiency, CAN was designed without authentication, encryption, or integrity
+    verification, exposing it to Denial-of-Service (DoS), Replay, Fuzzy, and Spoofing
+    attacks that can compromise vehicle safety and control. Classical machine learning
+    and deep learning approaches dominate intrusion detection research but are computationally
+    expensive and fail to exploit quantum representational advantages. This study
+    proposes a Hybrid Quantum Neural Network (HQNN) built around a Variational Quantum
+    Classifier (VQC) for binary intrusion detection in CAN traffic. The framework
+    combines classical preprocessing with learnable quantum encoding. CAN identifier,
+    data-length code, and eight payload bytes are normalized and mapped to quantum
+    rotation angles through trainable classical weights and biases. The encoded states
+    evolve through a variational circuit of parameterized rotations and entangling
+    gates, and measurement expectations are converted into class probabilities. All
+    classical and quantum parameters are jointly optimized using binary cross-entropy
+    loss, the parameter-shift rule, and the Adam optimizer. Experiments use the HCRL
+    Car-Hacking Dataset [24] (DoS, Fuzzy, Gear/RPM from Hyundai YF Sonata) combined
+    with the publicly released SCAN-IDS simulated dataset, giving 128,460 packets
+    spanning nine attack categories. On a held-out evaluation set of 5,900 packets,
+    the HQNN achieves 97.58% accuracy, 97.37% precision, 97.80% recall, 97.59% F1-score,
+    and 0.987 AUC, outperforming seven classical and deep baselines with far fewer
+    trainable parameters (140 for the HQNN). Ablation shows learnable encoding improves
+    accuracy by 4.4 percentage points over fixed-angle encoding, indicating that hybrid
+    quantum-classical learning is a promising direction for automotive intrusion detection;
+    the results come from noiseless classical simulation, and real-time feasibility
+    on quantum or embedded hardware remains to be validated.
+  venue: Proceedings of Automotive Science and Technology
