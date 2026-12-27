@@ -1,33 +1,33 @@
 {
   "stats": {
     "nodes": 29,
-    "edges": 128,
+    "edges": 129,
     "components": 1,
     "communities": 1,
-    "modularity": -455.4721
+    "modularity": -459.5856
   },
   "nodes": [
     {
       "id": 0,
       "term": "framework",
       "kind": "curated",
-      "df": 1520,
-      "degree": 20,
-      "weighted_degree": 1920,
-      "degree_centrality": 0.7143,
-      "pagerank": 0.250236,
-      "betweenness": 18.3664,
-      "clustering": 0.5526
+      "df": 1530,
+      "degree": 21,
+      "weighted_degree": 1939,
+      "degree_centrality": 0.75,
+      "pagerank": 0.252649,
+      "betweenness": 40.3664,
+      "clustering": 0.5
     },
     {
-      "id": 6,
+      "id": 7,
       "term": "benchmark",
       "kind": "curated",
-      "df": 423,
+      "df": 429,
       "degree": 17,
-      "weighted_degree": 680,
+      "weighted_degree": 692,
       "degree_centrality": 0.6071,
-      "pagerank": 0.091406,
+      "pagerank": 0.091143,
       "betweenness": 8.539,
       "clustering": 0.625
     },
@@ -35,23 +35,23 @@
       "id": 3,
       "term": "Quantum Machine Learning",
       "kind": "taxonomy",
-      "df": 931,
+      "df": 937,
       "degree": 13,
-      "weighted_degree": 657,
+      "weighted_degree": 665,
       "degree_centrality": 0.4643,
-      "pagerank": 0.090533,
-      "betweenness": 10.0183,
+      "pagerank": 0.089873,
+      "betweenness": 10.5183,
       "clustering": 0.5385
     },
     {
       "id": 1,
       "term": "Quantum Cryptography & Communication",
       "kind": "taxonomy",
-      "df": 1463,
+      "df": 1472,
       "degree": 11,
-      "weighted_degree": 525,
+      "weighted_degree": 527,
       "degree_centrality": 0.3929,
-      "pagerank": 0.072022,
+      "pagerank": 0.071247,
       "betweenness": 2.5266,
       "clustering": 0.6909
     },
@@ -59,23 +59,23 @@
       "id": 2,
       "term": "Quantum Algorithms & Complexity",
       "kind": "taxonomy",
-      "df": 1136,
+      "df": 1139,
       "degree": 11,
-      "weighted_degree": 460,
+      "weighted_degree": 463,
       "degree_centrality": 0.3929,
-      "pagerank": 0.06597,
-      "betweenness": 22.4326,
+      "pagerank": 0.065253,
+      "betweenness": 23.4326,
       "clustering": 0.6
     },
     {
       "id": 10,
       "term": "dataset",
       "kind": "curated",
-      "df": 190,
+      "df": 196,
       "degree": 17,
-      "weighted_degree": 324,
+      "weighted_degree": 336,
       "degree_centrality": 0.6071,
-      "pagerank": 0.045993,
+      "pagerank": 0.046461,
       "betweenness": 7.9307,
       "clustering": 0.6471
     },
@@ -83,23 +83,23 @@
       "id": 11,
       "term": "survey",
       "kind": "curated",
-      "df": 166,
+      "df": 169,
       "degree": 20,
-      "weighted_degree": 261,
+      "weighted_degree": 266,
       "degree_centrality": 0.7143,
-      "pagerank": 0.045876,
-      "betweenness": 29.708,
+      "pagerank": 0.045257,
+      "betweenness": 30.208,
       "clustering": 0.5158
     },
     {
       "id": 9,
       "term": "Surveys & Taxonomies",
       "kind": "taxonomy",
-      "df": 285,
+      "df": 289,
       "degree": 12,
-      "weighted_degree": 219,
+      "weighted_degree": 224,
       "degree_centrality": 0.4286,
-      "pagerank": 0.037593,
+      "pagerank": 0.037272,
       "betweenness": 4.0183,
       "clustering": 0.6212
     },
@@ -107,11 +107,11 @@
       "id": 4,
       "term": "Quantum Hardware & Architecture",
       "kind": "taxonomy",
-      "df": 487,
+      "df": 492,
       "degree": 9,
       "weighted_degree": 226,
       "degree_centrality": 0.3214,
-      "pagerank": 0.034035,
+      "pagerank": 0.033379,
       "betweenness": 0.6076,
       "clustering": 0.8333
     },
@@ -123,19 +123,19 @@
       "degree": 16,
       "weighted_degree": 214,
       "degree_centrality": 0.5714,
-      "pagerank": 0.03338,
+      "pagerank": 0.032629,
       "betweenness": 7.0223,
       "clustering": 0.6417
     },
     {
-      "id": 7,
+      "id": 6,
       "term": "Quantum Simulation",
       "kind": "taxonomy",
-      "df": 417,
+      "df": 429,
       "degree": 8,
-      "weighted_degree": 211,
+      "weighted_degree": 214,
       "degree_centrality": 0.2857,
-      "pagerank": 0.031582,
+      "pagerank": 0.031393,
       "betweenness": 0.4583,
       "clustering": 0.8571
     },
@@ -143,11 +143,11 @@
       "id": 14,
       "term": "quantitative",
       "kind": "curated",
-      "df": 111,
+      "df": 112,
       "degree": 15,
       "weighted_degree": 192,
       "degree_centrality": 0.5357,
-      "pagerank": 0.030791,
+      "pagerank": 0.030134,
       "betweenness": 5.9398,
       "clustering": 0.6571
     },
@@ -155,11 +155,11 @@
       "id": 5,
       "term": "Quantum Error Correction",
       "kind": "taxonomy",
-      "df": 466,
+      "df": 470,
       "degree": 9,
-      "weighted_degree": 180,
+      "weighted_degree": 181,
       "degree_centrality": 0.3214,
-      "pagerank": 0.027855,
+      "pagerank": 0.027504,
       "betweenness": 0.7992,
       "clustering": 0.8056
     },
@@ -167,11 +167,11 @@
       "id": 8,
       "term": "Quantum Information Theory",
       "kind": "taxonomy",
-      "df": 409,
+      "df": 414,
       "degree": 6,
-      "weighted_degree": 134,
+      "weighted_degree": 136,
       "degree_centrality": 0.2143,
-      "pagerank": 0.022411,
+      "pagerank": 0.022225,
       "betweenness": 0.3333,
       "clustering": 0.8
     },
@@ -179,37 +179,37 @@
       "id": 12,
       "term": "Quantum Software & Tools",
       "kind": "taxonomy",
-      "df": 162,
+      "df": 163,
       "degree": 7,
-      "weighted_degree": 117,
+      "weighted_degree": 118,
       "degree_centrality": 0.25,
-      "pagerank": 0.020596,
+      "pagerank": 0.020229,
       "betweenness": 0.0833,
       "clustering": 0.9524
-    },
-    {
-      "id": 17,
-      "term": "taxonomy",
-      "kind": "curated",
-      "df": 38,
-      "degree": 11,
-      "weighted_degree": 79,
-      "degree_centrality": 0.3929,
-      "pagerank": 0.017597,
-      "betweenness": 3.812,
-      "clustering": 0.6727
     },
     {
       "id": 15,
       "term": "reproducibility",
       "kind": "curated",
-      "df": 43,
+      "df": 44,
       "degree": 15,
-      "weighted_degree": 85,
+      "weighted_degree": 88,
       "degree_centrality": 0.5357,
-      "pagerank": 0.017334,
+      "pagerank": 0.017202,
       "betweenness": 6.7505,
       "clustering": 0.6381
+    },
+    {
+      "id": 17,
+      "term": "taxonomy",
+      "kind": "curated",
+      "df": 39,
+      "degree": 11,
+      "weighted_degree": 80,
+      "degree_centrality": 0.3929,
+      "pagerank": 0.017184,
+      "betweenness": 3.812,
+      "clustering": 0.6727
     },
     {
       "id": 16,
@@ -219,7 +219,7 @@
       "degree": 12,
       "weighted_degree": 66,
       "degree_centrality": 0.4286,
-      "pagerank": 0.014653,
+      "pagerank": 0.014237,
       "betweenness": 3.1374,
       "clustering": 0.6818
     },
@@ -231,7 +231,7 @@
       "degree": 8,
       "weighted_degree": 40,
       "degree_centrality": 0.2857,
-      "pagerank": 0.012576,
+      "pagerank": 0.012141,
       "betweenness": 0.5318,
       "clustering": 0.8214
     },
@@ -243,7 +243,7 @@
       "degree": 7,
       "weighted_degree": 37,
       "degree_centrality": 0.25,
-      "pagerank": 0.011893,
+      "pagerank": 0.011496,
       "betweenness": 0.2652,
       "clustering": 0.8571
     },
@@ -253,9 +253,9 @@
       "kind": "curated",
       "df": 26,
       "degree": 9,
-      "weighted_degree": 43,
+      "weighted_degree": 42,
       "degree_centrality": 0.3214,
-      "pagerank": 0.011847,
+      "pagerank": 0.011364,
       "betweenness": 2.7194,
       "clustering": 0.5556
     },
@@ -267,7 +267,7 @@
       "degree": 2,
       "weighted_degree": 4,
       "degree_centrality": 0.0714,
-      "pagerank": 0.007055,
+      "pagerank": 0.006769,
       "betweenness": 0.0,
       "clustering": 1.0
     },
@@ -279,12 +279,24 @@
       "degree": 1,
       "weighted_degree": 2,
       "degree_centrality": 0.0357,
-      "pagerank": 0.006766,
+      "pagerank": 0.00649,
       "betweenness": 0.0,
       "clustering": 0.0
     },
     {
       "id": 23,
+      "term": "peer review",
+      "kind": "curated",
+      "df": 3,
+      "degree": 1,
+      "weighted_degree": 2,
+      "degree_centrality": 0.0357,
+      "pagerank": 0.006472,
+      "betweenness": 0.0,
+      "clustering": 0.0
+    },
+    {
+      "id": 24,
       "term": "mixed methods",
       "kind": "curated",
       "df": 2,
@@ -296,20 +308,8 @@
       "clustering": 0.0
     },
     {
-      "id": 24,
-      "term": "open access",
-      "kind": "curated",
-      "df": 2,
-      "degree": 0,
-      "weighted_degree": 0,
-      "degree_centrality": 0.0,
-      "pagerank": 0.0,
-      "betweenness": 0.0,
-      "clustering": 0.0
-    },
-    {
       "id": 25,
-      "term": "peer review",
+      "term": "open access",
       "kind": "curated",
       "df": 2,
       "degree": 0,
@@ -358,7 +358,7 @@
   ],
   "communities": [
     {
-      "size": 23,
+      "size": 24,
       "members": [
         "Quantum Algorithms & Complexity",
         "Quantum Cryptography & Communication",
@@ -375,6 +375,7 @@
         "experiment",
         "framework",
         "literature review",
+        "peer review",
         "qualitative",
         "quantitative",
         "reproducibility",
@@ -399,9 +400,9 @@
     "experiment"
   ],
   "bridge_nodes": [
+    "framework",
     "survey",
     "Quantum Algorithms & Complexity",
-    "framework",
     "Quantum Machine Learning",
     "benchmark",
     "dataset",
@@ -415,13 +416,25 @@
       "source": "Quantum Algorithms & Complexity",
       "target": "triangulation",
       "weight": 2,
-      "edge_betweenness": 22.0
+      "edge_betweenness": 23.0
+    },
+    {
+      "source": "framework",
+      "target": "peer review",
+      "weight": 2,
+      "edge_betweenness": 23.0
     },
     {
       "source": "survey",
       "target": "research gap",
       "weight": 2,
-      "edge_betweenness": 15.0
+      "edge_betweenness": 15.5
+    },
+    {
+      "source": "Quantum Machine Learning",
+      "target": "research gap",
+      "weight": 2,
+      "edge_betweenness": 7.5
     },
     {
       "source": "Quantum Algorithms & Complexity",
@@ -430,10 +443,16 @@
       "edge_betweenness": 7.2135
     },
     {
-      "source": "Quantum Machine Learning",
-      "target": "research gap",
-      "weight": 2,
-      "edge_betweenness": 7.0
+      "source": "framework",
+      "target": "Quantum Algorithms & Complexity",
+      "weight": 314,
+      "edge_betweenness": 7.1024
+    },
+    {
+      "source": "framework",
+      "target": "systematic review",
+      "weight": 5,
+      "edge_betweenness": 6.4333
     },
     {
       "source": "Quantum Information Theory",
@@ -449,15 +468,21 @@
     },
     {
       "source": "framework",
-      "target": "systematic review",
-      "weight": 5,
-      "edge_betweenness": 5.4333
+      "target": "Quantum Information Theory",
+      "weight": 89,
+      "edge_betweenness": 5.6
     },
     {
       "source": "framework",
-      "target": "Quantum Algorithms & Complexity",
-      "weight": 312,
-      "edge_betweenness": 5.1024
+      "target": "literature review",
+      "weight": 4,
+      "edge_betweenness": 5.4024
+    },
+    {
+      "source": "framework",
+      "target": "Quantum Software & Tools",
+      "weight": 53,
+      "edge_betweenness": 5.1667
     },
     {
       "source": "survey",
@@ -466,40 +491,16 @@
       "edge_betweenness": 4.6667
     },
     {
+      "source": "framework",
+      "target": "qualitative",
+      "weight": 9,
+      "edge_betweenness": 4.6583
+    },
+    {
       "source": "Quantum Algorithms & Complexity",
       "target": "taxonomy",
       "weight": 3,
       "edge_betweenness": 4.6444
-    },
-    {
-      "source": "Quantum Simulation",
-      "target": "survey",
-      "weight": 4,
-      "edge_betweenness": 4.6385
-    },
-    {
-      "source": "framework",
-      "target": "Quantum Information Theory",
-      "weight": 88,
-      "edge_betweenness": 4.6
-    },
-    {
-      "source": "survey",
-      "target": "literature review",
-      "weight": 8,
-      "edge_betweenness": 4.569
-    },
-    {
-      "source": "Quantum Algorithms & Complexity",
-      "target": "reproducibility",
-      "weight": 7,
-      "edge_betweenness": 4.4107
-    },
-    {
-      "source": "framework",
-      "target": "literature review",
-      "weight": 4,
-      "edge_betweenness": 4.4024
     }
   ]
 }
