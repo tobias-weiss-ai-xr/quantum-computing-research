@@ -1,7 +1,7 @@
 # Trends (12-Month View)
 
-**Generated:** 2026-12-27  
-**Window:** since 2025-12 — 4599 of 5815 papers
+**Generated:** 2026-12-28  
+**Window:** since 2025-12 — 4602 of 5826 papers
 
 ## 🔥 Keyword Bursts
 
@@ -11,17 +11,17 @@
 | stabilizer code | 112 | 116 | 1.2× |
 | silicon spin | 25 | 27 | 1.2× |
 | photonic qubit | 20 | 21 | 1.2× |
-| entanglement | 856 | 1027 | 1.1× |
-| benchmark | 686 | 784 | 1.1× |
-| quantum information | 476 | 541 | 1.1× |
+| topological qubit | 10 | 11 | 1.2× |
+| entanglement | 857 | 1029 | 1.1× |
+| benchmark | 687 | 786 | 1.1× |
+| quantum information | 476 | 542 | 1.1× |
 | quantum simulation | 401 | 449 | 1.1× |
-| fault-tolerant | 396 | 466 | 1.1× |
+| fault-tolerant | 397 | 467 | 1.1× |
 | quantum error correction | 373 | 411 | 1.1× |
-| quantum channel | 220 | 252 | 1.1× |
+| quantum channel | 220 | 254 | 1.1× |
 | surface code | 177 | 199 | 1.1× |
 | tomography | 174 | 197 | 1.1× |
-| logical qubit | 167 | 184 | 1.1× |
-| variational quantum eigensolver | 157 | 183 | 1.1× |
+| logical qubit | 168 | 185 | 1.1× |
 
 ## 📈 Fastest-Growing Cells
 

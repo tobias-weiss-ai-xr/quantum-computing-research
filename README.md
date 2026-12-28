@@ -1203,6 +1203,7 @@
 - [2024] **Hamiltonian simulation for hyperbolic partial differential equations by scalable quantum circuits** *Physical Review Research* [[paper](https://doi.org/10.1103/physrevresearch.6.033246)]
 - [2024] **QueenV2: Future of Quantum Circuit Simulation** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2409.14697)]
 - [2024] **Route-Forcing: Scalable Quantum Circuit Mapping for Scalable Quantum Computing Architectures** [[paper](https://arxiv.org/abs/2407.17306)]
+- [2024] **One-Time Compilation of Device-Level Instructions for Quantum Subroutines** *IEEE International Conference on Quantum Computing and Engineering (QCE)* [[paper](https://arxiv.org/abs/2308.10787)]
 - [2024] **Deep-learning-based quantum algorithms for solving nonlinear partial differential equations** *Physical Review A* [[paper](https://doi.org/10.1103/physreva.110.022612)]
 - [2024] **Enhanced QSimon Algorithm for Attacking the Offset Two‐Round Scheme** *Advanced Quantum Technologies* [[paper](https://doi.org/10.1002/qute.202300384)]
 - [2024] **Large-Scale Classical Simulations for Development of Quantum Optimization Algorithms** *University of Chicago* [[paper](https://doi.org/10.6082/swjb9-j5f53)]
@@ -2022,6 +2023,7 @@
 - [2026] **Evaluation of Helium Cryogenic Plant Integration for Future Quantum Computing Data Centers: An Efficiency Analysis and Cost Assessment** [[paper](https://arxiv.org/abs/2612.04207v1)]
 - [2026] **An Out-of-Lamb-Dicke Optimization Scheme for Multi-Level Trapped-Ion Gates** [[paper](https://arxiv.org/abs/2612.06039v1)]
 - [2026] **Genuine advantages of coherent feedback-control in quantum metrology** [[paper](https://arxiv.org/abs/2612.04655v1)]
+- [2026] **Quantum Computing Architecture & Low-Decoherence Qubit Blueprints** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.25670063)]
 - [2026] **Differentiable Digital Twins for Optimization, Calibration, and Characterization of Neutral-Atom- and Ion-based Quantum Computers** [[paper](https://arxiv.org/abs/2611.09779v1)]
 - [2026] **Rapid high-purity loading of barium ion via relayed selectivity from naturally abundant source** [[paper](https://arxiv.org/abs/2611.11990v1)]
 - [2026] **Quantum-logic detection of rotationally inelastic collisions of single molecules** [[paper](https://arxiv.org/abs/2611.15573v1)]
@@ -3433,6 +3435,7 @@
 - [2026] **Technical White Paper: Super RTO Architecture for Resilient Infrastructure & AI Governance** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.22732259)]
 - [2026] **Technical White Paper: Super RTO Architecture for Resilient Infrastructure & AI Governance (Version 2.0)** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.22732364)]
 - [2026] **Quantum Machine Learning for Next-Generation Artificial Intelligence** [[paper](https://doi.org/10.59646/809/27)]
+- [2026] **Hybrid Quantum-Classical Machine Learning for Optimization, Simulation and Post-Quantum Digital Infrastructure** [[paper](https://doi.org/10.62311/nesx/rb-100sep-978-81-68314-00-9)]
 - [2026] **Adaptive Quantum Physics-Informed Neural Networks for Differential Equations with Applications to Fluid Dynamics** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2608.00850)]
 - [2026] **Comparing Classical and Quantum Machine Learning Approaches for Crop and Weed Detection** *Engineering Research Express* [[paper](https://doi.org/10.1088/2631-8695/ae98fa)]
 - [2026] **Evaluating Quantum Advantage in Noisy Machine Learning: A Survey of Hardware Degradation, Mitigation Overhead, and Algorithmic Resilienc** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21880331)]
@@ -3461,6 +3464,7 @@
 - [2026] **Quantum LEGO Learning: A Modular Design Principle for Hybrid Artificial Intelligence** *Research Square* [[paper](https://doi.org/10.21203/rs.3.rs-9730742/v1)]
 - [2026] **Research on the application potential and synergistic effects of quantum computing in the field of artificial intelligence: Integrative analysis centered on quantum machine learning (VQC/QNN)** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.21273096)]
 - [2026] **Title:Quantum-Geometric Intelligence for Spatial Multi-Omics, CRISPR-Screen Learning, Causal Genomics and Graph Pangenomics** [[paper](https://doi.org/10.62311/nesx/rb4jy-978-81-689653-5-5)]
+- [2026] **Quantum Machine Learning: Bridging Quantum Computing and Artificial Intelligence for Future Data-Driven Technologies: A Comprehensive Review** *International Journal of Engineering and Information Management* [[paper](https://doi.org/10.52756/ijeim.2026.v02.i03.002)]
 - [2026] **Accelerating physics-informed neural networks for full waveform inversion using a hybrid quantum-classical finite-basis architecture** *arXiv (Cornell University)* [[paper](https://arxiv.org/abs/2606.01110)]
 - [2026] **Adaptive Architecture Quantum Meta-Learning for Bayesian Binary Neural Networks** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.20608508)]
 - [2026] **Empirical Study of Quantum Machine Learning Algorithms for Accelerating Functional Materials Discovery** *Nigerian Journal of Physics* [[paper](https://doi.org/10.62292/njp.v35i3.2026.565)]
@@ -4977,6 +4981,7 @@
 - [2025] **Quantum Key Distribution in Next-Generation Networks: Protocols, Performance, and Challenges** *International Journal of Advanced Research in Science Communication and Technology* [[paper](https://doi.org/10.48175/ijarsct-28396)]
 - [2025] **Quantum Key Distribution in Optical Communication Networks** *Zenodo (CERN European Organization for Nuclear Research)* [[paper](https://doi.org/10.5281/zenodo.17637901)]
 - [2025] **QUANTUM CRYPTOGRAPHY: THE FUTURE OF SECURE COMMUNICATION** *Archives The Journal of the British Records Association* [[paper](https://archives.publishing.org.in/index.php/archives/article/view/2629)]
+- [2025] **Vernam's, Kotelnikov's, and Shannon's one-time pad and quantum cryptography** *Physics-Uspekhi* [[paper](https://doi.org/10.3367/ufne.2025.07.039972)]
 - [2025] **A comprehensive study on lattice, code, and hash-based cryptographic algorithms in post-quantum security with practical applications** *IET conference proceedings.* [[paper](https://doi.org/10.1049/icp.2025.1568)]
 - [2025] **Decentralized Quantum Networks: Blockchain Protocols for Quantum Communication Infrastructure** [[paper](https://doi.org/10.62311/nesx/rb64)]
 - [2025] **Design of an integrated model using deep reinforcement learning and Variational Autoencoders for enhanced quantum security** *MethodsX* [[paper](https://doi.org/10.1016/j.mex.2025.103445)]
@@ -5038,6 +5043,7 @@
 - [2025] **Secure Quantum Communication With Multi-Users in Quantum Networks** *IEEE Open Journal of the Communications Society* [[paper](https://doi.org/10.1109/ojcoms.2025.3556903)]
 - [2025] **Security Models and Cryptographic Protocols in a Quantum World** *Foundations and Trends® in Theoretical Computer Science* [[paper](https://doi.org/10.1561/0400000122)]
 - [2025] **The Impact of Quantum Computing on Present Cryptography** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.5017957)]
+- [2025] **A new approach to modern security via quantum cryptography** *The HKU Scholars Hub (University of Hong Kong)* [[paper](https://hdl.handle.net/10722/372656)]
 
 ##### 2024
 
@@ -5344,6 +5350,7 @@
 - [2025] **Secure Simulation of BB84 and E91 Quantum Cryptography Protocols** [[paper](https://doi.org/10.1109/icoici65217.2025.11254310)]
 - [2025] **The Quantum Key Distribution Protocol E91- A Premier Method to Secure Communication** *International Journal of Environmental Sciences* [[paper](https://doi.org/10.64252/p7zb1b61)]
 - [2025] **Understanding Classical and Post‐Quantum Cryptography and Solutions** [[paper](https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/9781394406784.ch3)]
+- [2025] **Enhanced Quantum Key Distribution Protocol to Improve Robustness and Error Minimization** *Utilitas Mathematica* [[paper](https://utilitasmathematica.com/index.php/Index/article/view/2832)]
 - [2025] **A Security- Centric Evaluation of Classical and Quantum Key Exchange Protocols for Securing the Next Generation of Communication** [[paper](https://doi.org/10.1109/icscsa66339.2025.11170802)]
 - [2025] **Adaptive and Quantum-Resilient Intrusion Detection for Wireless Sensor Networks and IoT Environments** *Engineering Technology & Applied Science Research* [[paper](https://doi.org/10.48084/etasr.10464)]
 - [2025] **All-day free-space quantum key distribution with thermal source towards quantum secure communications for unmanned vehicles** *npj Quantum Information* [[paper](https://doi.org/10.1038/s41534-025-01085-y)]
@@ -5380,6 +5387,7 @@
 - [2025] **Post-Quantum UAV Communications Encryption Tester (P-QUAVCET)*** [[paper](https://doi.org/10.1109/icuas65942.2025.11007821)]
 - [2025] **Quantum key distribution through quantum machine learning: a research review** *Frontiers in Quantum Science and Technology* [[paper](https://doi.org/10.3389/frqst.2025.1575498)]
 - [2025] **Secure Message Embedding With AES-GCM, LSB Steganography, and Quantum Key Distribution** [[paper](https://doi.org/10.1109/icdsis65355.2025.11070727)]
+- [2025] **Quantum Cryptography for Securing Information Systems Survey** *WAS Science Nature (WASSN)* [[paper](https://worldascience.com/journals/index.php/wassn/article/view/45)]
 - [2025] **1196 Quantum Cryptography in UAV Communications** [[paper](https://doi.org/10.1515/9783111619323-006)]
 - [2025] **Building Scalable and Quantum Attack Resistant Authenticated Message Delivery System for Internet of Vehicles With Blockchain Consensus Mechanism** *Concurrency and Computation Practice and Experience* [[paper](https://doi.org/10.1002/cpe.70071)]
 - [2025] **Integration of Quantum Key Distribution in 6G Passive WDM Optical Fronthaul Architecture** *Applied and Computational Engineering* [[paper](https://doi.org/10.54254/2755-2721/2025.21874)]
@@ -5399,6 +5407,7 @@
 - [2025] **Secure Image Steganography with AES Encryption and BB84 Quantum Key Exchange** [[paper](https://doi.org/10.1109/icsses64899.2025.11009387)]
 - [2025] **Securing Patient Data in Healthcare with Quantum Cryptography in the Quantum Era** *Auerbach Publications eBooks* [[paper](https://doi.org/10.1201/9781003499459-16)]
 - [2025] **THE CONCEPT OF QUANTUM CRYPTOGRAPHY TO ENSURE SECURE DATA TRANSMISSION** *Infokommunikacionnye tehnologii* [[paper](https://doi.org/10.18469/ikt.2024.22.2.07)]
+- [2025] **Quantum Entanglement and Its Applications in Modern Cryptography** *Modern Dynamics Journal of Physics* [[paper](https://physics.moderndynamics.in/index.php/mdjp/article/view/19)]
 - [2025] **A Hybrid Framework for Secure Group Communication Using Quantum-Classical Cryptography and Reinforcement Learning** [[paper](https://doi.org/10.1109/isacc65211.2025.10969302)]
 - [2025] **A Load Balancing Routing Algorithm for Quantum Key Distribution Networks** [[paper](https://doi.org/10.1145/3732945.3732985)]
 - [2025] **Converging Horizons: Synergies of 6G Wireless Communication, Machine Learning, and Embedded Systems for Intelligent Connectivity** [[paper](https://doi.org/10.1201/9781003540212-4)]
@@ -5429,6 +5438,8 @@
 - [2025] **Quantum Secure Image Transmission: A Chaos‐Assisted Quantum Key Distribution Approach Using Entanglement** *IET Quantum Communication* [[paper](https://doi.org/10.1049/qtc2.70016)]
 - [2025] **Quantum-Resilient Cryptography: A Survey on Classical and Quantum Algorithms** *IEEE Access* [[paper](https://doi.org/10.1109/access.2025.3612982)]
 - [2025] **Secure multi-party biometric verification using QKD assisted quantum oblivious transfer** *Scientific Reports* [[paper](https://arxiv.org/abs/2501.05327)]
+- [2025] **EDQKD: Enhanced-Dynamic Quantum Key Distributions with Improved Security and Key Rate** *International Conference on Security and Cryptography* [[paper](https://doi.org/10.5220/0013507900003979)]
+- [2025] **A study on the development of quantum cryptography and some challenging issues** *AIP conference proceedings* [[paper](https://doi.org/10.1063/5.0246142)]
 
 ##### 2024
 

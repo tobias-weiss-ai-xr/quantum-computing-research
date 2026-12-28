@@ -169693,3 +169693,305 @@ papers:
     the results come from noiseless classical simulation, and real-time feasibility
     on quantum or embedded hardware remains to be validated.
   venue: Proceedings of Automotive Science and Technology
+- title: One-Time Compilation of Device-Level Instructions for Quantum Subroutines
+  date: 2024-09
+  url: https://arxiv.org/abs/2308.10787
+  category: quantum-algorithms
+  subcategory: method
+  authors:
+  - Aniket S. Dalvi
+  - Jacob Whitlow
+  - Marissa D’Onofrio
+  abstract: A large class of problems in the current era of quantum devices involve
+    interfacing between the quantum and classical system. These include calibration
+    procedures, charac-terization routines, and variational algorithms. The control
+    in these routines iteratively switches between the classical and the quantum computer.
+    This results in the repeated compilation of the program that runs on the quantum
+    system, scaling directly with the number of circuits and iterations. The repeated
+    compilation results in a significant overhead throughout the routine. In practice,
+    the total runtime of the program (classical compilation plus quantum execution)
+    has an additional cost proportional to the circuit count. At practical scales,
+    this can dominate the round-trip CPU-QPU time, between 5% and 80%, depending on
+    the proportion of quantum execution time. To avoid repeated device-level compilation,
+    we identify that machine code can be parametrized corresponding to pulse/gate
+    parameters which can be dynamically adjusted during execution. Therefore, we develop
+    a device-level partial-compilation (DLPC) technique that reduces compilation overhead
+    to nearly constant, by using cheap remote procedure calls (RPC) from the QPU control
+    software to the CPU. We then demonstrate the performance speedup of this on optimal
+    pulse calibration, system characterization using randomized benchmarking (RB),
+    and variational algorithms. We execute this modified pipeline on real trapped-ion
+    quantum computers and observe significant reductions in compilation time, as much
+    as 2.7x speedup for small-scale VQE problems.
+  venue: IEEE International Conference on Quantum Computing and Engineering (QCE)
+- title: Quantum Computing Architecture & Low-Decoherence Qubit Blueprints
+  date: 2026-12
+  url: https://doi.org/10.5281/zenodo.25670063
+  category: quantum-hardware
+  subcategory: systems
+  authors:
+  - M.NIAMA YATTARA (CAMARA
+  abstract: 'Today’s quantum processors (transmon superconducting arrays, trapped
+    ions, and neutral atoms) suffer from an acute scaling bottleneck: fragile phase
+    coherence. To encode a quantum bit (qubit) in a coherent superposition () and
+    entangle adjacent qubits across a processor, the hardware must preserve an exact
+    phase angle between oscillating wave states. In current planar transmon architectures,
+    phase coherence collapses within T₂ ≈ 100–500 μs, yielding gate error rates ()
+    that force engineers to spend roughly 1,000 physical qubits to build a single
+    error-corrected logical qubit. Within Solid-State Spatial Hydraulics, decoherence
+    is not a mystical collapse of abstract probability'
+  venue: Zenodo (CERN European Organization for Nuclear Research)
+- title: 'Quantum Machine Learning: Bridging Quantum Computing and Artificial Intelligence
+    for Future Data-Driven Technologies: A Comprehensive Review'
+  date: 2026-07
+  url: https://doi.org/10.52756/ijeim.2026.v02.i03.002
+  category: quantum-machine-learning
+  subcategory: theory
+  authors:
+  - Ankita Patra
+  - Jitendra Patra
+  - Prabhat Kumar Singh
+  abstract: There has been remarkable development in the data-driven decision-making
+    domain of Artificial Intelligence (AI). However, the complexity of the AI models
+    and the amount of data have shown some drawbacks with conventional computing models.
+    One of the interdisciplinary branches of quantum computing and machine learning
+    is Quantum Machine Learning (QML), which is a combination of quantum computing
+    and machine learning and relies on the unique characteristics of quantum computing,
+    such as superposition, entanglement, and quantum parallelism, to enhance the performance
+    of the machines. This review provides a comprehensive description of theory, architectures,
+    algorithms, implementational approaches, applications, problems, and future directions
+    of QML. The core concepts of quantum computing and machine learning are introduced.
+    Different representations of quantum states, quantum data encoding, variational
+    quantum circuits, quantum kernel methods, and hybrid quantum or classical optimization
+    are discussed. Significant QML algorithms like Quantum Support Vector Machines,
+    Quantum Neural Networks, Variational Quantum Eigen solvers, Quantum Approximate
+    Optimization Algorithms, and Quantum reinforcement learning are explored and evaluated
+    for computational power and applications. The scaling up of quantum computer sizes,
+    data encoding overhead, complexity of optimizations, benchmarking, and decoherence
+    are discussed in detail, as well as recent developments in fault-tolerant quantum
+    computing and hybrid learning approaches. Finally, a conceptual framework is given
+    to demonstrate the unification of classical computation and quantum computation
+    to intelligently process data. This review demonstrates how QML could be the next-generation
+    computational method to accelerate scientific advancements and enable new advanced
+    AI technologies.
+  venue: International Journal of Engineering and Information Management
+- title: Hybrid Quantum-Classical Machine Learning for Optimization, Simulation and
+    Post-Quantum Digital Infrastructure
+  date: 2026-09
+  url: https://doi.org/10.62311/nesx/rb-100sep-978-81-68314-00-9
+  category: quantum-machine-learning
+  subcategory: theory
+  authors:
+  - Murali Krishna Pasupuleti
+  abstract: Hybrid quantum-classical machine learning joins parameterized quantum
+    computation with classical optimization, statistical inference, numerical simulation
+    and enterprise software. Its scientific importance depends on separating useful
+    quantum contributions from data preparation, measurement overhead and classical
+    computation already required to produce a feasible decision. This monograph synthesizes
+    the supplied research corpus through ten themes and five integrated chapters on
+    foundations, mathematical optimization, trustworthy learning, scalable engineering
+    and sectoral applications. Twenty-five distinct formulations address hybrid training
+    objectives, information bottlenecks, finite-shot uncertainty, causal policy effects,
+    constrained binary optimization, distributional robustness, variational differentiation,
+    quantum kernels, physical residuals, graph learning, conformal calibration, execution
+    routing and governance under technological uncertainty. Original schematics and
+    analytical tables connect methodological assumptions with measurable acceptance
+    evidence. An engineering architecture links immutable feature lineage, device
+    compilation, authenticated job execution, post-quantum-ready communication, reproducible
+    MLOps and secure fallback. Applied contexts include financial decision support,
+    telecommunications slicing, industrial safety and sovereign cloud infrastructure.
+    The analysis distinguishes theoretical possibilities, proposed experiments and
+    verified operational properties while treating negative findings and classical
+    baselines as essential evidence. The resulting framework supports researchers
+    designing controlled experiments and institutions evaluating when hybrid computation
+    contributes reliable, secure and socially useful capability. Keywords hybrid quantum-classical
+    learning, quantum machine learning, variational circuits, quantum kernels, quantum-inspired
+    optimization, QUBO, stochastic programming, causal inference, distributional robustness,
+    neural operators, digital twins, graph neural networks, simulation validation,
+    finite-shot uncertainty, error mitigation, cloud orchestration, network slicing,
+    post-quantum cryptography, cryptographic agility, MLOps, digital infrastructure,
+    governance
+  venue: ''
+- title: Vernam's, Kotelnikov's, and Shannon's one-time pad and quantum cryptography
+  date: 2025-07
+  url: https://doi.org/10.3367/ufne.2025.07.039972
+  category: quantum-cryptography
+  subcategory: theory
+  authors:
+  - Igor M. Arbekov
+  - S. N. Molotkov
+  abstract: 'Quantum cryptography Ð quantum key distribution (QKD) Ð was one of the
+    first fields of study of quantum information theory. It reached a mature scientific
+    level and has been implemented in commercial systems for secure quantum communications.
+    The key distribution problem is the central issue of symmetric cryptography. Quantum
+    cryptography solves this problem on the basis of the fundamental laws of nature:
+    the principles of quantum mechanics. Quantum key distribution is essentially matching
+    two independent random sequences on the transmitting and receiving sides by exchanging
+    quantum states. Required in addition to the quantum channel is an authentic classical
+    communication channel. Both communication channels are open and vulnerable to
+    a perpetrator''s attack. To ensure the authenticity of the classical channel at
+    initial system startup, a seed key is required, which is used to provide information-theoretic
+    authentication. In essence, quantum cryptography systems are mechanisms for expanding
+    this seed key. Subsequent sessions generate a quantum key, part of which is used
+    for authentication, while another part is employed for other cryptographic purposes,
+    such as encryption. An issue fundamental for quantum cryptography is the number
+    of quantum key distribution sessions that can be conducted from the initial system
+    launch until a new system reboot, when the cryptographic properties of the quantum
+    keys reach a critical level, after which they can no longer be used for cryptographic
+    purposes, and a new system reboot is needed. Although a number of reviews on quantum
+    cryptography are currently available, this issue has not been discussed in detail.
+    It is shown that for realistic parameters of quantum cryptography systems that
+    are currently achievable, a QKD system can operate for I.'
+  venue: Physics-Uspekhi
+- title: 'EDQKD: Enhanced-Dynamic Quantum Key Distributions with Improved Security
+    and Key Rate'
+  date: 2025-01
+  url: https://doi.org/10.5220/0013507900003979
+  category: quantum-cryptography
+  subcategory: method
+  authors:
+  - Nikhil Kumar Parida
+  - Sarath Babu
+  - Neeraj Panwar
+  abstract: Widely adopted public key cryptography algorithms such as RSA and Elliptic
+    Curve Cryptography (ECC) are susceptible to Shor’s algorithm, necessitating the
+    development of quantum-secure cryptographic solutions. Quantum Key Distribution
+    (QKD) has emerged as a potential approach for secure communication in the quantum
+    era. However, existing QKD protocols suffer from inefficiencies in key exchange
+    rates and vulnerabilities to attacks such as Photon Number Splitting (PNS) and
+    Beam Splitter attacks. This paper proposes two dynamic QKD schemes that enhances
+    security and efficiency by employing a dynamically changing control key. The unpredictability
+    of these control keys ensures stronger randomness and resistance against adversarial
+    attacks. The proposed scheme achieves a key exchange rate of 87.5%, significantly
+    surpassing the 50% rate of the widely used BB84 protocol. These improvements demonstrate
+    the potential of the proposed approach as a secure and efficient solution for
+    quantum communication networks.
+  venue: International Conference on Security and Cryptography
+- title: A study on the development of quantum cryptography and some challenging issues
+  date: 2025-01
+  url: https://doi.org/10.1063/5.0246142
+  category: quantum-cryptography
+  subcategory: method
+  authors:
+  - Malinka Ivanova
+  - Emanuil Ilchov
+  abstract: Quantum cryptography is a revolutionary field that applies the principles
+    of quantum mechanics to provide secure communication channels. One of the most
+    popular techniques in quantum cryptography is Quantum Key Distribution, which
+    uses quantum states to deliver secure keys. The main advantage of quantum cryptography
+    is that it offers protection against eavesdropping and tampering, which is not
+    possible with classical encryption methods. This is because copying data in a
+    quantum state is virtually impossible, and any attempt to intercept or manipulate
+    the data will result in its complete alteration. As a result, any third-party
+    interference can be detected quickly. Traditional cryptographic algorithms used
+    in modern cryptography are vulnerable to attacks due to the evolution of quantum
+    computers and mathematical advances in the decomposition of large integers. Therefore,
+    the solution to address this vulnerability is to apply the principles of quantum
+    physics to cryptography. The aim of the paper is to survey the current scientific
+    achievements in the field of quantum cryptography and to present some challenging
+    issues.
+  venue: AIP conference proceedings
+- title: A new approach to modern security via quantum cryptography
+  date: 2025-01
+  url: https://hdl.handle.net/10722/372656
+  category: quantum-cryptography
+  subcategory: theory
+  authors:
+  - Leran Liu
+  abstract: The impending advent of large-scale quantum computers poses a fundamental
+    threat to the security infrastructure of modern digital communication. Widely
+    deployed public-key cryptosystems, such as RSA and Elliptic Curve Cryptography
+    (ECC), are based on mathematical problems that will be efficiently solvable by
+    quantum algorithms, rendering them obsolete. This thesis addresses this critical
+    challenge by proposing a new approach to secure communication rooted in the principles
+    of quantum mechanics and computational complexity. This work begins with a comprehensive
+    analysis of the landscape of modern security, examining the theoretical underpinnings
+    and vulnerabilities of classical cryptographic systems. We establish the security
+    assumptions that are jeopardized by quantum computation and review the ongoing
+    efforts in Post-Quantum Cryptography (PQC), which seeks to develop classical algorithms
+    resistant to quantum attacks. Following this, the investigation delves into the
+    domain of quantum communication and cryptography, providing a detailed survey
+    of established and emerging protocols. This includes a thorough exploration of
+    Quantum Key Distribution (QKD), Quantum Secure Direct Communication (QSDC), Quantum
+    Identity Authentication (QIA), and Quantum Digital Signatures (QDS), analyzing
+    their theoretical frameworks, security properties, and practical limitations.
+    The primary contribution of this research is the development and analysis of a
+    novel quantum cryptographic protocol. Grounded in the theoretical principles of
+    quantum computation, this new protocol leverages the inherent computational hardness
+    of the Quantum Marginal Problem as its core security foundation. By proposing
+    a cryptographic construction based on a problem known to be difficult even for
+    quantum computers, this work introduces a distinct approach compared to traditional
+    quantum cryptographic schemes. This thesis provides the theoretical preliminaries,
+    formal description, and security analysis of the proposed protocol, demonstrating
+    its potential to serve as a robust component in future secure communication networks.
+    Ultimately, this research expands the toolbox of quantum cryptography, contributing
+    to the global effort to design and build a secure information infrastructure for
+    the quantum era.
+  venue: The HKU Scholars Hub (University of Hong Kong)
+- title: Quantum Cryptography for Securing Information Systems Survey
+  date: 2025-05
+  url: https://worldascience.com/journals/index.php/wassn/article/view/45
+  category: quantum-cryptography
+  subcategory: method
+  authors:
+  - Maryam Ali-habsi
+  - Anma Al-yaaqoubi
+  - Shama Al-zidi
+  abstract: Healthcare institutions' growing reliance on digital technology for patient
+    information management raises concerns regarding the security and privacy of sensitive
+    health data. Quantum cryptography presents a viable way to improve health data
+    security. Transmission guarantees secrecy and confidentiality. To protect the
+    transmission of health data, this study investigates the quantum of quantum cryptography
+    and how it is used in healthcare systems. It examines the benefits of quantum
+    key distribution (QKD) over traditional encryption techniques and its function
+    in supplying secure communication routes. The study also addresses quantum cryptography's
+    difficulties and possible applications in healthcare systems, emphasizing how
+    it might completely transform data security in this sector.
+  venue: WAS Science Nature (WASSN)
+- title: Quantum Entanglement and Its Applications in Modern Cryptography
+  date: 2025-03
+  url: https://physics.moderndynamics.in/index.php/mdjp/article/view/19
+  category: quantum-cryptography
+  subcategory: method
+  authors:
+  - G. Rajasekaran
+  abstract: A lot of people have been interested in quantum entanglement recently,
+    especially because of the possible uses it could have in contemporary encryption.
+    It's the phenomena wherein quantum particles stay connected no matter how far
+    apart they are. the principles and applications of quantum entanglement in creating
+    safe protocols for data transmission. The most visible use of quantum entanglement
+    is quantum key distribution (QKD), a quantum mechanically based approach to secure
+    information exchange. Concepts of QKD, with an emphasis on important protocols
+    like BB84 and E91 that use entanglement to generate cryptographically sound keys.
+    Our investigation also delves into quantum teleportation and how it could be incorporated
+    into forthcoming encryption protocols. We also go into the pros and cons of using
+    quantum entanglement in practical cryptographic contexts, including topics like
+    quantum channel security, noise mitigation, and the necessity of quantum repeaters.
+    Through a thorough examination, this work seeks to highlight the revolutionary
+    power of quantum entanglement in protecting digital communication from the impending
+    danger of classical computing power and future quantum assaults. A new age of
+    private and secure communication may be on the horizon as a result of cryptographic
+    systems that incorporate quantum entanglement.
+  venue: Modern Dynamics Journal of Physics
+- title: Enhanced Quantum Key Distribution Protocol to Improve Robustness and Error
+    Minimization
+  date: 2025-09
+  url: https://utilitasmathematica.com/index.php/Index/article/view/2832
+  category: quantum-cryptography
+  subcategory: method
+  authors:
+  - Kartheek Ravipati
+  - Srikanth Vemuru
+  abstract: Quantum cryptography represents a swiftly advancing discipline with the
+    capacity tofundamentally transform the landscape of data security. A prime application
+    in thisdomain is quantum key distribution (QKD), which facilitates secure communication
+    byleveraging the principles of quantum mechanics to generate and disseminatecryptographic
+    keys. This study is concentrated on the methodologies for safeguardingcommunication
+    and data transfer against cyber-attacks through the utilization ofquantum cryptography,
+    particularly focusing on the quantum key distribution protocolknown as BB84. BB84
+    is the first protocol for QKD in the year 1984. In this paper wesimulated a new
+    way to enhance quantum key distribution protocol BB84 by introducingmulti-basis
+    encoding, enhanced error correction, and built-in authentication. Theadditional
+    basis Y provides increased robustness against intercept resend attacks, and theauthentication
+    mechanism ensures secure classical communication and hence there willbe no loss
+    of information.
+  venue: Utilitas Mathematica
