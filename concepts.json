@@ -5,14 +5,14 @@
       "term": "framework",
       "kind": "curated",
       "seed": true,
-      "df": 1530,
+      "df": 1532,
       "match": {
         "type": "text",
         "forms": [
           "framework"
         ]
       },
-      "papers": 1530,
+      "papers": 1532,
       "top_cells": [
         "quantum-machine-learning/method",
         "quantum-cryptography/theory",
@@ -24,7 +24,7 @@
       "term": "Quantum Cryptography & Communication",
       "kind": "taxonomy",
       "seed": true,
-      "df": 1472,
+      "df": 1479,
       "match": {
         "type": "field",
         "field": "category",
@@ -36,13 +36,13 @@
         "quantum-cryptography/application",
         "quantum-cryptography/development"
       ],
-      "papers": 1472
+      "papers": 1479
     },
     {
       "term": "Quantum Algorithms & Complexity",
       "kind": "taxonomy",
       "seed": true,
-      "df": 1139,
+      "df": 1140,
       "match": {
         "type": "field",
         "field": "category",
@@ -54,13 +54,13 @@
         "quantum-algorithms/systems",
         "quantum-algorithms/application"
       ],
-      "papers": 1139
+      "papers": 1140
     },
     {
       "term": "Quantum Machine Learning",
       "kind": "taxonomy",
       "seed": true,
-      "df": 937,
+      "df": 939,
       "match": {
         "type": "field",
         "field": "category",
@@ -72,13 +72,13 @@
         "quantum-machine-learning/application",
         "quantum-machine-learning/development"
       ],
-      "papers": 937
+      "papers": 939
     },
     {
       "term": "Quantum Hardware & Architecture",
       "kind": "taxonomy",
       "seed": true,
-      "df": 492,
+      "df": 493,
       "match": {
         "type": "field",
         "field": "category",
@@ -90,7 +90,7 @@
         "quantum-hardware/method",
         "quantum-hardware/application"
       ],
-      "papers": 492
+      "papers": 493
     },
     {
       "term": "Quantum Error Correction",
@@ -206,19 +206,19 @@
       "term": "survey",
       "kind": "curated",
       "seed": true,
-      "df": 169,
+      "df": 172,
       "match": {
         "type": "text",
         "forms": [
           "survey"
         ]
       },
-      "papers": 169,
+      "papers": 172,
       "top_cells": [
         "survey/review",
         "survey/theory",
         "quantum-cryptography/theory",
-        "quantum-machine-learning/theory"
+        "quantum-cryptography/method"
       ]
     },
     {

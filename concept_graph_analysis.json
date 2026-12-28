@@ -4,18 +4,18 @@
     "edges": 129,
     "components": 1,
     "communities": 1,
-    "modularity": -459.5856
+    "modularity": -461.0136
   },
   "nodes": [
     {
       "id": 0,
       "term": "framework",
       "kind": "curated",
-      "df": 1530,
+      "df": 1532,
       "degree": 21,
-      "weighted_degree": 1939,
+      "weighted_degree": 1941,
       "degree_centrality": 0.75,
-      "pagerank": 0.252649,
+      "pagerank": 0.252559,
       "betweenness": 40.3664,
       "clustering": 0.5
     },
@@ -27,7 +27,7 @@
       "degree": 17,
       "weighted_degree": 692,
       "degree_centrality": 0.6071,
-      "pagerank": 0.091143,
+      "pagerank": 0.091026,
       "betweenness": 8.539,
       "clustering": 0.625
     },
@@ -35,11 +35,11 @@
       "id": 3,
       "term": "Quantum Machine Learning",
       "kind": "taxonomy",
-      "df": 937,
+      "df": 939,
       "degree": 13,
-      "weighted_degree": 665,
+      "weighted_degree": 667,
       "degree_centrality": 0.4643,
-      "pagerank": 0.089873,
+      "pagerank": 0.089976,
       "betweenness": 10.5183,
       "clustering": 0.5385
     },
@@ -47,11 +47,11 @@
       "id": 1,
       "term": "Quantum Cryptography & Communication",
       "kind": "taxonomy",
-      "df": 1472,
+      "df": 1479,
       "degree": 11,
-      "weighted_degree": 527,
+      "weighted_degree": 530,
       "degree_centrality": 0.3929,
-      "pagerank": 0.071247,
+      "pagerank": 0.071578,
       "betweenness": 2.5266,
       "clustering": 0.6909
     },
@@ -59,11 +59,11 @@
       "id": 2,
       "term": "Quantum Algorithms & Complexity",
       "kind": "taxonomy",
-      "df": 1139,
+      "df": 1140,
       "degree": 11,
       "weighted_degree": 463,
       "degree_centrality": 0.3929,
-      "pagerank": 0.065253,
+      "pagerank": 0.06518,
       "betweenness": 23.4326,
       "clustering": 0.6
     },
@@ -75,7 +75,7 @@
       "degree": 17,
       "weighted_degree": 336,
       "degree_centrality": 0.6071,
-      "pagerank": 0.046461,
+      "pagerank": 0.046396,
       "betweenness": 7.9307,
       "clustering": 0.6471
     },
@@ -83,11 +83,11 @@
       "id": 11,
       "term": "survey",
       "kind": "curated",
-      "df": 169,
+      "df": 172,
       "degree": 20,
-      "weighted_degree": 266,
+      "weighted_degree": 269,
       "degree_centrality": 0.7143,
-      "pagerank": 0.045257,
+      "pagerank": 0.045546,
       "betweenness": 30.208,
       "clustering": 0.5158
     },
@@ -99,7 +99,7 @@
       "degree": 12,
       "weighted_degree": 224,
       "degree_centrality": 0.4286,
-      "pagerank": 0.037272,
+      "pagerank": 0.037193,
       "betweenness": 4.0183,
       "clustering": 0.6212
     },
@@ -107,11 +107,11 @@
       "id": 4,
       "term": "Quantum Hardware & Architecture",
       "kind": "taxonomy",
-      "df": 492,
+      "df": 493,
       "degree": 9,
       "weighted_degree": 226,
       "degree_centrality": 0.3214,
-      "pagerank": 0.033379,
+      "pagerank": 0.033336,
       "betweenness": 0.6076,
       "clustering": 0.8333
     },
@@ -123,7 +123,7 @@
       "degree": 16,
       "weighted_degree": 214,
       "degree_centrality": 0.5714,
-      "pagerank": 0.032629,
+      "pagerank": 0.032593,
       "betweenness": 7.0223,
       "clustering": 0.6417
     },
@@ -135,7 +135,7 @@
       "degree": 8,
       "weighted_degree": 214,
       "degree_centrality": 0.2857,
-      "pagerank": 0.031393,
+      "pagerank": 0.031358,
       "betweenness": 0.4583,
       "clustering": 0.8571
     },
@@ -147,7 +147,7 @@
       "degree": 15,
       "weighted_degree": 192,
       "degree_centrality": 0.5357,
-      "pagerank": 0.030134,
+      "pagerank": 0.030102,
       "betweenness": 5.9398,
       "clustering": 0.6571
     },
@@ -159,7 +159,7 @@
       "degree": 9,
       "weighted_degree": 181,
       "degree_centrality": 0.3214,
-      "pagerank": 0.027504,
+      "pagerank": 0.027475,
       "betweenness": 0.7992,
       "clustering": 0.8056
     },
@@ -171,7 +171,7 @@
       "degree": 6,
       "weighted_degree": 136,
       "degree_centrality": 0.2143,
-      "pagerank": 0.022225,
+      "pagerank": 0.022203,
       "betweenness": 0.3333,
       "clustering": 0.8
     },
@@ -183,7 +183,7 @@
       "degree": 7,
       "weighted_degree": 118,
       "degree_centrality": 0.25,
-      "pagerank": 0.020229,
+      "pagerank": 0.02021,
       "betweenness": 0.0833,
       "clustering": 0.9524
     },
@@ -195,7 +195,7 @@
       "degree": 15,
       "weighted_degree": 88,
       "degree_centrality": 0.5357,
-      "pagerank": 0.017202,
+      "pagerank": 0.017185,
       "betweenness": 6.7505,
       "clustering": 0.6381
     },
@@ -207,7 +207,7 @@
       "degree": 11,
       "weighted_degree": 80,
       "degree_centrality": 0.3929,
-      "pagerank": 0.017184,
+      "pagerank": 0.01716,
       "betweenness": 3.812,
       "clustering": 0.6727
     },
@@ -219,7 +219,7 @@
       "degree": 12,
       "weighted_degree": 66,
       "degree_centrality": 0.4286,
-      "pagerank": 0.014237,
+      "pagerank": 0.014225,
       "betweenness": 3.1374,
       "clustering": 0.6818
     },
@@ -231,7 +231,7 @@
       "degree": 8,
       "weighted_degree": 40,
       "degree_centrality": 0.2857,
-      "pagerank": 0.012141,
+      "pagerank": 0.012128,
       "betweenness": 0.5318,
       "clustering": 0.8214
     },
@@ -243,7 +243,7 @@
       "degree": 7,
       "weighted_degree": 37,
       "degree_centrality": 0.25,
-      "pagerank": 0.011496,
+      "pagerank": 0.011487,
       "betweenness": 0.2652,
       "clustering": 0.8571
     },
@@ -255,7 +255,7 @@
       "degree": 9,
       "weighted_degree": 42,
       "degree_centrality": 0.3214,
-      "pagerank": 0.011364,
+      "pagerank": 0.011357,
       "betweenness": 2.7194,
       "clustering": 0.5556
     },
@@ -267,7 +267,7 @@
       "degree": 2,
       "weighted_degree": 4,
       "degree_centrality": 0.0714,
-      "pagerank": 0.006769,
+      "pagerank": 0.006767,
       "betweenness": 0.0,
       "clustering": 1.0
     },
@@ -279,7 +279,7 @@
       "degree": 1,
       "weighted_degree": 2,
       "degree_centrality": 0.0357,
-      "pagerank": 0.00649,
+      "pagerank": 0.006489,
       "betweenness": 0.0,
       "clustering": 0.0
     },
@@ -291,7 +291,7 @@
       "degree": 1,
       "weighted_degree": 2,
       "degree_centrality": 0.0357,
-      "pagerank": 0.006472,
+      "pagerank": 0.006471,
       "betweenness": 0.0,
       "clustering": 0.0
     },

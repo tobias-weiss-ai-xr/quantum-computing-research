@@ -4,31 +4,31 @@
       "id": 0,
       "term": "framework",
       "kind": "curated",
-      "df": 1530
+      "df": 1532
     },
     {
       "id": 1,
       "term": "Quantum Cryptography & Communication",
       "kind": "taxonomy",
-      "df": 1472
+      "df": 1479
     },
     {
       "id": 2,
       "term": "Quantum Algorithms & Complexity",
       "kind": "taxonomy",
-      "df": 1139
+      "df": 1140
     },
     {
       "id": 3,
       "term": "Quantum Machine Learning",
       "kind": "taxonomy",
-      "df": 937
+      "df": 939
     },
     {
       "id": 4,
       "term": "Quantum Hardware & Architecture",
       "kind": "taxonomy",
-      "df": 492
+      "df": 493
     },
     {
       "id": 5,
@@ -70,7 +70,7 @@
       "id": 11,
       "term": "survey",
       "kind": "curated",
-      "df": 169
+      "df": 172
     },
     {
       "id": 12,
@@ -199,7 +199,7 @@
     {
       "source": 0,
       "target": 3,
-      "weight": 293
+      "weight": 295
     },
     {
       "source": 0,
@@ -409,7 +409,7 @@
     {
       "source": 1,
       "target": 11,
-      "weight": 33
+      "weight": 36
     },
     {
       "source": 0,
@@ -825,6 +825,6 @@
   "stats": {
     "concepts": 29,
     "edges": 129,
-    "papers": 5815
+    "papers": 5826
   }
 }
