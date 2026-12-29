@@ -1,7 +1,7 @@
 # Trends (12-Month View)
 
 **Generated:** 2026-12-29  
-**Window:** since 2025-12 — 4603 of 5827 papers
+**Window:** since 2025-12 — 4606 of 5831 papers
 
 ## 🔥 Keyword Bursts
 
@@ -15,11 +15,11 @@
 | entanglement | 857 | 1029 | 1.1× |
 | benchmark | 687 | 786 | 1.1× |
 | quantum information | 476 | 542 | 1.1× |
-| quantum simulation | 401 | 449 | 1.1× |
+| quantum simulation | 402 | 450 | 1.1× |
 | fault-tolerant | 397 | 467 | 1.1× |
 | quantum error correction | 373 | 411 | 1.1× |
 | quantum channel | 220 | 254 | 1.1× |
-| surface code | 177 | 199 | 1.1× |
+| surface code | 178 | 200 | 1.1× |
 | tomography | 174 | 197 | 1.1× |
 | logical qubit | 168 | 185 | 1.1× |
 

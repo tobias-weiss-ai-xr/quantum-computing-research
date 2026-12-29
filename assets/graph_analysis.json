@@ -22,71 +22,71 @@
   {
    "id": "quantum-algorithms",
    "name": "Quantum Algorithms & Complexity",
-   "count": 1141,
+   "count": 1142,
    "trajectory": {
     "2013": 1,
     "2014": 1,
     "2023": 30,
-    "2024": 109,
+    "2024": 110,
     "2025": 141,
     "2026": 859
    },
    "momentum": {
     "id": "quantum-algorithms",
     "name": "Quantum Algorithms",
-    "total": 1141,
+    "total": 1142,
     "recent": 874,
     "prior": 135,
     "growth_pct": 547.4,
-    "recent_share": 0.766,
+    "recent_share": 0.765,
     "papers_per_month": 72.8,
-    "score": 624.0
+    "score": 623.9
    }
   },
   {
    "id": "quantum-cryptography",
    "name": "Quantum Cryptography & Communication",
-   "count": 1479,
+   "count": 1481,
    "trajectory": {
     "2023": 28,
     "2024": 186,
     "2025": 250,
-    "2026": 1015
+    "2026": 1017
    },
    "momentum": {
     "id": "quantum-cryptography",
     "name": "Quantum Cryptography",
-    "total": 1479,
-    "recent": 1034,
+    "total": 1481,
+    "recent": 1036,
     "prior": 258,
-    "growth_pct": 300.8,
-    "recent_share": 0.699,
-    "papers_per_month": 86.2,
-    "score": 370.7
+    "growth_pct": 301.6,
+    "recent_share": 0.7,
+    "papers_per_month": 86.3,
+    "score": 371.6
    }
   },
   {
    "id": "quantum-error-correction",
    "name": "Quantum Error Correction",
-   "count": 470,
+   "count": 471,
    "trajectory": {
     "2012": 1,
     "2014": 1,
     "2023": 2,
     "2024": 8,
     "2025": 17,
-    "2026": 441
+    "2026": 442
    },
    "momentum": {
     "id": "quantum-error-correction",
     "name": "Quantum Error Correction",
-    "total": 470,
-    "recent": 443,
+    "total": 471,
+    "recent": 444,
     "prior": 16,
-    "growth_pct": 2668.8,
+    "growth_pct": 2675.0,
     "recent_share": 0.943,
-    "papers_per_month": 36.9,
-    "score": 2763.1
+    "papers_per_month": 37.0,
+    "score": 2769.3
    }
   },
   {
@@ -258,7 +258,7 @@
   {
    "id": "method",
    "name": "Method",
-   "count": 2532
+   "count": 2534
   },
   {
    "id": "non-agentic",
@@ -278,7 +278,7 @@
   {
    "id": "theory",
    "name": "Theory",
-   "count": 2044
+   "count": 2046
   }
  ],
  "timeline": [
@@ -1689,6 +1689,11 @@
   ],
   [
    "2024-05",
+   "quantum-algorithms",
+   "theory"
+  ],
+  [
+   "2024-05",
    "quantum-cryptography",
    "method"
   ],
@@ -23145,6 +23150,11 @@
   [
    "2026-10",
    "quantum-cryptography",
+   "method"
+  ],
+  [
+   "2026-10",
+   "quantum-cryptography",
    "theory"
   ],
   [
@@ -29094,6 +29104,11 @@
   ],
   [
    "2026-12",
+   "quantum-cryptography",
+   "theory"
+  ],
+  [
+   "2026-12",
    "quantum-error-correction",
    "application"
   ],
@@ -29101,6 +29116,11 @@
    "2026-12",
    "quantum-error-correction",
    "development"
+  ],
+  [
+   "2026-12",
+   "quantum-error-correction",
+   "method"
   ],
   [
    "2026-12",
@@ -29417,7 +29437,7 @@
   },
   {
    "name": "arXiv",
-   "papers": 25
+   "papers": 26
   },
   {
    "name": "Preprints.org",
@@ -29512,17 +29532,17 @@
   },
   {
    "keyword": "quantum simulation",
-   "recent": 401,
-   "total": 449,
+   "recent": 402,
+   "total": 450,
    "burst_score": 1.13,
-   "recent_share": 0.0871
+   "recent_share": 0.0873
   },
   {
    "keyword": "surface code",
-   "recent": 177,
-   "total": 199,
+   "recent": 178,
+   "total": 200,
    "burst_score": 1.13,
-   "recent_share": 0.0385
+   "recent_share": 0.0386
   },
   {
    "keyword": "tomography",
@@ -29536,14 +29556,14 @@
    "recent": 687,
    "total": 786,
    "burst_score": 1.11,
-   "recent_share": 0.1493
+   "recent_share": 0.1492
   },
   {
    "keyword": "quantum information",
    "recent": 476,
    "total": 542,
    "burst_score": 1.11,
-   "recent_share": 0.1034
+   "recent_share": 0.1033
   },
   {
    "keyword": "magic state",

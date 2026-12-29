@@ -87661,6 +87661,56 @@
       ],
       "abstract": "In audio signal processing, there are many tasks which are currently limited by computational capability. Quantum computing is expected to enable various speedups in other fields. However, the application of quantum computing to audio signal processing has been only sparsely studied in the literature and no end-to-end computational benefits have yet been identified. This thesis examines how quantum computing could be applied to audio tasks such as physical modeling of musical instruments and room acoustics. Our approach focuses on amplitude encoding and a state-space representation of sample-based signal processing systems. These choices enable parallel processing and integration with existing methods for simulating wave propagation, but pose a challenge that all processing must be performed with unitary transformations on the signal and system state. Quantum amplitude estimation is used to extract sample values efficiently. We provide quantum circuit implementations for fundamental audio signal processing components such as delay lines and filters. We show how any finite impulse response filter can be implemented, provided that it does not increase the energy of the signal at any frequency. A grid-based quantum room acoustics simulation algorithm is considered as a potential application. With further development, exponential improvements in space complexity and polynomial improvements in time complexity over classical approaches are shown to be possible. The classic Karplus–Strong string synthesis algorithm is implemented in a quantum circuit simulator as a proof of concept. Currently available quantum computers are too noisy to run these algorithms properly, but error correction could enable quantum speedups in the future.",
       "venue": "Helda - University of Helsinki Institutional Repository"
+    },
+    {
+      "title": "Implementing quantum k-means clustering algorithm",
+      "date": "2024-05",
+      "url": "https://oulurepo.oulu.fi/handle/11111/3469",
+      "category": "quantum-algorithms",
+      "subcategory": "theory",
+      "authors": [
+        "Bùi Thị Bạch Dương"
+      ],
+      "abstract": "The thesis reviewed a previous quantum approach for k-means clustering, identified its limitations, and proposed a method to address these shortcomings. Additionally, it introduced an algorithm to calculate multiple distances simultaneously, aiming to enhance the efficiency of the quantum k-means clustering program. Through the thesis studies, the following conclusions were drawn: Firstly, employing quantum computers for computing Euclidean distances, a crucial task in the k-means clustering algorithm, is feasible. The Euclidean distances computed by quantum computers closely approximate those calculated by classical computers. Secondly, the thesis demonstrated the possibility of calculating multiple distances simultaneously in one quantum circuit, thus improving efficiency. Thirdly, the quantum k-means clustering algorithm, which utilizes this quantum circuit for Euclidean distance calculation, performs equally well with classical k-means clustering algorithms in small-scale problems. However, in large-scale problems, the quantum k-means clustering algorithm produces slightly less accurate results. Regarding quantum advantage, theoretically, quantum computers would exponentially speed up the state preparation process for calculating quantum distance, as it requires only logarithmic qubits to represent the dataset. However, since classical calculation is still needed to compute the distance from the results obtained from the quantum computer, the quantum speedup for the whole task is not significant.",
+      "venue": "University of Oulu Repository (University of Oulu)"
+    },
+    {
+      "title": "Depth-Adaptive Parallel BP (DAP-BP): Quorum-Gated Quantum LDPC Decoding",
+      "date": "2026-12",
+      "url": "https://arxiv.org/abs/2612.42362",
+      "category": "quantum-error-correction",
+      "subcategory": "method",
+      "authors": [
+        "Minghai Qin"
+      ],
+      "abstract": "Relay-BP decodes quantum low-density parity-check (LDPC) and surface codes by relaying one belief-propagation (BP) trajectory through a chain of disordered-memory legs until it has collected M syndrome-consistent corrections. Its accuracy is bought with serial depth: Relay-BP-5 is more accurate than Relay-BP-1 but needs several times the iterations, and its decode time has a heavy tail. We propose depth-adaptive parallel BP (DAP-BP), which spends the budget on width rather than serial depth and adapts the depth to each syndrome. In its fixed-depth form (M,K,Q), K independent Relay-BP trajectories each stop after M corrections, and the decoder selects the lowest-weight correction among the first Q trajectories that return one and cancels the rest. Adaptive depth decides syndromes with an early quorum at M=1 and continues late ones to a larger M without truth labels; random first-leg memory strengths diversify lanes that otherwise return the same answer on short codes. We evaluate three bivariate-bicycle (BB) codes and a surface code with separate X/Z or joint XYZ decoding. On BB144 with joint XYZ decoding at p=0.3%, a fixed-depth setting reduces Relay-BP-1's logical error rate (LER) by 51% within its mean critical-path iteration budget, and another reaches Relay-BP-5's LER with 80% fewer mean iterations; at lower LER, adaptive depth matches the fastest fixed-depth setting with 64% fewer mean iterations. On BB72 with joint XYZ decoding at p=0.2%, random first-leg strengths reduce LER by 47% relative to the best fixed setting within Relay-BP-1's budget. In a cycle-level ASAP7 model, a BB144 setting with no higher LER than Relay-BP-5 has an 82% lower 99th-percentile decode time than Relay-BP-5. On a measured batch-1 A100 kernel, a BB288 setting with separate X/Z decoding at p=0.5% reduces Relay-BP-1's LER by 75% within its GPU time.",
+      "venue": "arXiv"
+    },
+    {
+      "title": "Towards practical quantum key distribution : security and integration in modern communication systems",
+      "date": "2026-10",
+      "url": "https://oulurepo.oulu.fi/handle/11111/44954",
+      "category": "quantum-cryptography",
+      "subcategory": "method",
+      "authors": [
+        "Sara Nikula"
+      ],
+      "abstract": "Modern communication systems rely on encryption to ensure the confidentiality of transmitted information. Achieving this requires the secure establishment of cryptographic keys. Traditionally, this has been accomplished through key exchange algorithms whose security is based on mathematical problems. However, the emergence of quantum computers poses a threat to these approaches, as such devices may be capable of compromising existing key exchange mechanisms. Quantum key distribution (QKD) offers an alternative method for establishing cryptographic keys. QKD derives its security from the laws of quantum physics, and consequently its security is not vulnerable to advances in classical or quantum algorithms. Despite this advantage, QKD remains a relatively young technology. This doctoral dissertation addresses the following question: How can the quantum physics-based security guarantees of QKD be realised in modern communication network infrastructures? This question is examined through four original publications. The first part of the dissertation investigates the foundations of QKD security. The second part focuses on the integration of QKD into modern communication networks from four perspectives: network infrastructure, authentication key distribution, communication channels and end-user cryptographic systems. The results demonstrate that the security of QKD can be established through existing attack models and statistical analysis. However, integrating QKD into practical communication environments affects its security. The findings indicate that QKD can be incorporated into modern communication networks, although it faces some special challenges. These include limitations in communication distance, sensitivity to background noise, restrictions on network topology, and the requirement to distribute authentication keys outside the QKD system itself. Within these constraints, QKD can generate cryptographic key material of sufficient security for use in modern cryptographic applications.",
+      "venue": "University of Oulu Repository (University of Oulu)"
+    },
+    {
+      "title": "Numerical simulation of a quantum framework for post-quantum cryptography and secure communication",
+      "date": "2026-12",
+      "url": "https://doi.org/10.37868/sei.v8i2.id1089",
+      "category": "quantum-cryptography",
+      "subcategory": "theory",
+      "authors": [
+        "Sara AlauLdeen Abdulqader",
+        "Haroon Rashid",
+        "Zinah Tareq Nayyef"
+      ],
+      "abstract": "Quantum computing holds the potential to bring revolutionary power but also equally offers a major threat to present-day cryptographic systems. Quantum algorithms like those of Shor and Grover pose a threat to secure communication protocols, especially protocols derived from RSA and symmetric encryption. The contribution of the study is that it is a numerical simulation study that helps to answer whether quantum algorithms are feasible or not and, in connection with this, their security implications for cryptography, which have been poorly understood in the literature. Existing research has been restricted by poor empirical verification, deficient scaling of quantum simulations, as well as an insufficient evaluation of noise and hardware restrictions in practice. The main innovation of the present study is a thorough analysis of quantum algorithms using high-tech simulators, such as IBM Qiskit, Google Cirq, and Microsoft Quantum Development Kit. Theoretical advantages of quantum key distribution (QKD): As a security system, QKD is theoretically secure; that is, not even powerful adversaries can break it. Those results have highlighted the necessity of post-quantum cryptography schemes and hybrid systems that combine classical and quantum mechanisms. Current developments need to concentrate on quantum error-correcting codes, scalable hardware, and practical verification to allow large-scale quantum-safe communication systems to be built.",
+      "venue": "Sustainable Engineering and Innovation"
     }
   ]
 }
