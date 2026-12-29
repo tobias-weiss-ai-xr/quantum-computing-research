@@ -4,19 +4,19 @@
       "id": 0,
       "term": "framework",
       "kind": "curated",
-      "df": 1532
+      "df": 1533
     },
     {
       "id": 1,
       "term": "Quantum Cryptography & Communication",
       "kind": "taxonomy",
-      "df": 1479
+      "df": 1481
     },
     {
       "id": 2,
       "term": "Quantum Algorithms & Complexity",
       "kind": "taxonomy",
-      "df": 1141
+      "df": 1142
     },
     {
       "id": 3,
@@ -34,7 +34,7 @@
       "id": 5,
       "term": "Quantum Error Correction",
       "kind": "taxonomy",
-      "df": 470
+      "df": 471
     },
     {
       "id": 6,
@@ -64,7 +64,7 @@
       "id": 10,
       "term": "dataset",
       "kind": "curated",
-      "df": 196
+      "df": 197
     },
     {
       "id": 11,
@@ -179,7 +179,7 @@
     {
       "source": 0,
       "target": 1,
-      "weight": 366
+      "weight": 367
     },
     {
       "source": 0,
@@ -544,7 +544,7 @@
     {
       "source": 2,
       "target": 10,
-      "weight": 16
+      "weight": 17
     },
     {
       "source": 2,
@@ -825,6 +825,6 @@
   "stats": {
     "concepts": 29,
     "edges": 129,
-    "papers": 5827
+    "papers": 5831
   }
 }
