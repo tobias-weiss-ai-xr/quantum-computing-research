@@ -16,7 +16,7 @@
       "id": 2,
       "term": "Quantum Algorithms & Complexity",
       "kind": "taxonomy",
-      "df": 1140
+      "df": 1141
     },
     {
       "id": 3,
@@ -825,6 +825,6 @@
   "stats": {
     "concepts": 29,
     "edges": 129,
-    "papers": 5826
+    "papers": 5827
   }
 }

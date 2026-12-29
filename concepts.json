@@ -42,7 +42,7 @@
       "term": "Quantum Algorithms & Complexity",
       "kind": "taxonomy",
       "seed": true,
-      "df": 1140,
+      "df": 1141,
       "match": {
         "type": "field",
         "field": "category",
@@ -54,7 +54,7 @@
         "quantum-algorithms/systems",
         "quantum-algorithms/application"
       ],
-      "papers": 1140
+      "papers": 1141
     },
     {
       "term": "Quantum Machine Learning",
