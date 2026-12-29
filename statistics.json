@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "total_papers": 5826,
+    "total_papers": 5827,
     "generated_date": "2026-12",
     "taxonomy": {
       "categories": 10,
@@ -16,7 +16,7 @@
   },
   "by_category": {
     "application": 10,
-    "quantum-algorithms": 1140,
+    "quantum-algorithms": 1141,
     "quantum-cryptography": 1479,
     "quantum-error-correction": 470,
     "quantum-hardware": 493,
@@ -35,7 +35,7 @@
     "non-agentic": 10,
     "review": 249,
     "systems": 395,
-    "theory": 2043
+    "theory": 2044
   },
   "by_year": {
     "2007": 1,
@@ -51,13 +51,13 @@
     "2023": 102,
     "2024": 464,
     "2025": 704,
-    "2026": 4530
+    "2026": 4531
   },
   "by_cell": {
     "quantum-cryptography/theory": 696,
     "quantum-machine-learning/method": 634,
     "quantum-algorithms/method": 598,
-    "quantum-algorithms/theory": 538,
+    "quantum-algorithms/theory": 539,
     "quantum-error-correction/method": 431,
     "quantum-cryptography/method": 410,
     "quantum-information/theory": 389,
@@ -218,13 +218,13 @@
     {
       "id": "quantum-algorithms",
       "name": "Quantum Algorithms",
-      "total": 1140,
-      "recent": 873,
+      "total": 1141,
+      "recent": 874,
       "prior": 135,
-      "growth_pct": 546.7,
+      "growth_pct": 547.4,
       "recent_share": 0.766,
       "papers_per_month": 72.8,
-      "score": 623.3
+      "score": 624.0
     },
     {
       "id": "quantum-cryptography",
@@ -270,7 +270,7 @@
       "2023": 30,
       "2024": 109,
       "2025": 141,
-      "2026": 858
+      "2026": 859
     },
     "quantum-cryptography": {
       "2023": 28,
@@ -362,14 +362,14 @@
       "recent": 501,
       "total": 549,
       "burst_score": 1.16,
-      "recent_share": 0.1089
+      "recent_share": 0.1088
     },
     {
       "keyword": "quantum error correction",
       "recent": 373,
       "total": 411,
       "burst_score": 1.15,
-      "recent_share": 0.0811
+      "recent_share": 0.081
     },
     {
       "keyword": "logical qubit",
@@ -445,7 +445,7 @@
   "source_breakdown": {
     "arxiv": 3841,
     "doi": 1854,
-    "other": 131
+    "other": 132
   },
   "venues": [
     {

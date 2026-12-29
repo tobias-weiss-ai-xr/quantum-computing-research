@@ -169995,3 +169995,33 @@ papers:
     mechanism ensures secure classical communication and hence there willbe no loss
     of information.
   venue: Utilitas Mathematica
+- title: Physical Modeling Sound Synthesis Using Quantum Computing
+  date: 2026-10
+  url: https://hdl.handle.net/10138/642968
+  category: quantum-algorithms
+  subcategory: theory
+  authors:
+  - Roope Salmi
+  abstract: In audio signal processing, there are many tasks which are currently limited
+    by computational capability. Quantum computing is expected to enable various speedups
+    in other fields. However, the application of quantum computing to audio signal
+    processing has been only sparsely studied in the literature and no end-to-end
+    computational benefits have yet been identified. This thesis examines how quantum
+    computing could be applied to audio tasks such as physical modeling of musical
+    instruments and room acoustics. Our approach focuses on amplitude encoding and
+    a state-space representation of sample-based signal processing systems. These
+    choices enable parallel processing and integration with existing methods for simulating
+    wave propagation, but pose a challenge that all processing must be performed with
+    unitary transformations on the signal and system state. Quantum amplitude estimation
+    is used to extract sample values efficiently. We provide quantum circuit implementations
+    for fundamental audio signal processing components such as delay lines and filters.
+    We show how any finite impulse response filter can be implemented, provided that
+    it does not increase the energy of the signal at any frequency. A grid-based quantum
+    room acoustics simulation algorithm is considered as a potential application.
+    With further development, exponential improvements in space complexity and polynomial
+    improvements in time complexity over classical approaches are shown to be possible.
+    The classic Karplus–Strong string synthesis algorithm is implemented in a quantum
+    circuit simulator as a proof of concept. Currently available quantum computers
+    are too noisy to run these algorithms properly, but error correction could enable
+    quantum speedups in the future.
+  venue: Helda - University of Helsinki Institutional Repository

@@ -22,25 +22,25 @@
   {
    "id": "quantum-algorithms",
    "name": "Quantum Algorithms & Complexity",
-   "count": 1140,
+   "count": 1141,
    "trajectory": {
     "2013": 1,
     "2014": 1,
     "2023": 30,
     "2024": 109,
     "2025": 141,
-    "2026": 858
+    "2026": 859
    },
    "momentum": {
     "id": "quantum-algorithms",
     "name": "Quantum Algorithms",
-    "total": 1140,
-    "recent": 873,
+    "total": 1141,
+    "recent": 874,
     "prior": 135,
-    "growth_pct": 546.7,
+    "growth_pct": 547.4,
     "recent_share": 0.766,
     "papers_per_month": 72.8,
-    "score": 623.3
+    "score": 624.0
    }
   },
   {
@@ -278,7 +278,7 @@
   {
    "id": "theory",
    "name": "Theory",
-   "count": 2043
+   "count": 2044
   }
  ],
  "timeline": [
@@ -22779,6 +22779,11 @@
   ],
   [
    "2026-10",
+   "quantum-algorithms",
+   "theory"
+  ],
+  [
+   "2026-10",
    "quantum-cryptography",
    "application"
   ],
@@ -29482,14 +29487,14 @@
    "recent": 501,
    "total": 549,
    "burst_score": 1.16,
-   "recent_share": 0.1089
+   "recent_share": 0.1088
   },
   {
    "keyword": "quantum error correction",
    "recent": 373,
    "total": 411,
    "burst_score": 1.15,
-   "recent_share": 0.0811
+   "recent_share": 0.081
   },
   {
    "keyword": "logical qubit",

@@ -213,6 +213,7 @@
 - [2026] **On the Computational Complexity of Problems: Formalizing Sensitivity to Uncertainty and Parametric Complexity Classes** [[paper](https://arxiv.org/abs/2610.05385v2)]
 - [2026] **On the complexity of the single-move labeled token routing problem** [[paper](https://arxiv.org/abs/2610.09084v2)]
 - [2026] **An FPRAS for Counting Common Bases of Two Matroids** [[paper](https://arxiv.org/abs/2610.06724v2)]
+- [2026] **Physical Modeling Sound Synthesis Using Quantum Computing** *Helda - University of Helsinki Institutional Repository* [[paper](https://hdl.handle.net/10138/642968)]
 - [2026] **\mathsf{BQP} \subseteq \mathsf{IP} Does Not Relativize** [[paper](https://arxiv.org/abs/2609.25680)]
 - [2026] **A Comparative Study of QAOA and Classical Metaheuristics for Inventory Optimization** *Natural Sciences and Applied Technology* [[paper](https://doi.org/10.5281/zenodo.23000096)]
 - [2026] **A Dichotomy for Boolean Complex Holant Problems with Conjugate-Closed Signature Sets** [[paper](https://arxiv.org/abs/2609.13132)]

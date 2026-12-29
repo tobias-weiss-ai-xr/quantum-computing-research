@@ -1,7 +1,7 @@
 # Literature Review
 
-**Generated:** 2026-12-28  
-**Corpus:** 5,826 papers across 10 categories
+**Generated:** 2026-12-29  
+**Corpus:** 5,827 papers across 10 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
 
@@ -12,7 +12,7 @@
 | Rank | Category | Papers |
 |------|----------|--------|
 | 1 | Quantum Cryptography & Communication | 1479 |
-| 2 | Quantum Algorithms & Complexity | 1140 |
+| 2 | Quantum Algorithms & Complexity | 1141 |
 | 3 | Quantum Machine Learning | 939 |
 | 4 | Quantum Hardware & Architecture | 493 |
 | 5 | Quantum Error Correction | 470 |
@@ -21,7 +21,7 @@
 | 8 | Surveys & Taxonomies | 289 |
 
 **Time span:** 2007–2026 (median year 2020)
-**Dominant aspects:** Method (2532), Theory (2043), Systems & Technology (395)
+**Dominant aspects:** Method (2532), Theory (2044), Systems & Technology (395)
 
 ---
 
@@ -35,7 +35,7 @@
 | Survey | 289 | 249 | 13 | +1815% | 86% | 20.8 |
 | Quantum Simulation | 429 | 380 | 26 | +1362% | 89% | 31.7 |
 | Quantum Hardware | 493 | 442 | 35 | +1163% | 90% | 36.8 |
-| Quantum Algorithms | 1140 | 873 | 135 | +547% | 77% | 72.8 |
+| Quantum Algorithms | 1141 | 874 | 135 | +547% | 77% | 72.8 |
 | Quantum Cryptography | 1479 | 1034 | 258 | +301% | 70% | 86.2 |
 | Quantum Machine Learning | 939 | 613 | 189 | +224% | 65% | 51.1 |
 | Application | 10 | 10 | 0 | — | 100% | 0.8 |
@@ -74,7 +74,7 @@
 
 ### Quantum Algorithms & Complexity (`quantum-algorithms`)
 
-**Corpus size:** 1140 papers
+**Corpus size:** 1141 papers
 
 **Recent papers:**
 
