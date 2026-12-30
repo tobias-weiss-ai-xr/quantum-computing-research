@@ -26174,20 +26174,6 @@
       "venue": "arXiv (Cornell University)"
     },
     {
-      "title": "Higher-Dimensional Quantum Cryptography for Maritime Infrastructures",
-      "date": "2026-06",
-      "url": "https://doi.org/10.5281/zenodo.20810271>.",
-      "category": "quantum-cryptography",
-      "subcategory": "theory",
-      "authors": [
-        "Thomas Unglaub",
-        "Aaron Lye",
-        "Niklas Kostrzewa"
-      ],
-      "abstract": "Quantum cryptography has emerged as a rapidly advancing field in recent years and represents one of the first practical applications of quantum physics beyond purely theoretical research. Despite its potential, current quantum cryptographic systems remain highly sensitive to noise. High- dimensional implementations offer a promising strategy to en- hance robustness. In this work, we investigate high-dimensional quantum key distribution protocols. Particular emphasis is placed on maritime communication scenarios, where harsh environ- mental conditions, atmospheric turbulence, and platform motion introduce significant noise and instability.",
-      "venue": "elib (German Aerospace Center)"
-    },
-    {
       "title": "Higher-dimensional quantum eraser cryptography beyond the binary encoding",
       "date": "2026-09",
       "url": "https://doi.org/10.21203/rs.3.rs-10675530/v1",
@@ -27155,19 +27141,6 @@
       ],
       "abstract": "Drug repositioning is a less expensive and time-consuming method than the traditional method of drug discovery. It is a strategy for identifying new uses for approved or investigational drugs that are outside the scope of the original medical indication. A key strategy in repositioning approved or investigational drugs is determining the binding affinity of these drugs to target proteins. The large increase in available experimental data has helped deep learning methods to demonstrate superior performance compared to conventional prediction and other traditional computational methods in precise binding affinity prediction. However, these methods are complex and time-consuming, presenting a significant barrier to their development and practical application. In this context, quantum computing (QC) and quantum machine learning (QML) theoretically offer promising solutions to effectively address these challenges. In this work, we introduce a hybrid quantum–classical framework to predict binding affinity. Our approach involves, initially, the implementation of an efficient classical model using convolutional neural networks (CNNs) for feature extraction and three fully connected layers for prediction. Subsequently, retaining the classical module for feature extraction, we implement various quantum and classical modules for binding affinity prediction, which accept the concatenated features as input. Quantum predicted modules are implemented with Variational Quantum Regressions (VQRs), while classical predicted modules are implemented with various fully connected layers. Our findings clearly show that hybrid quantum–classical models accelerate the training process in terms of epochs and achieve faster stabilization. Also, these models demonstrate quantum superiority in terms of complexity, accuracy, and generalization, thereby indicating a promising direction for QML.",
       "venue": "Mathematics"
-    },
-    {
-      "title": "Hybrid Quantum Neural Network for Predicting Corrosion Inhibition Efficiency of Organic Molecules",
-      "date": "2025-12",
-      "url": "https://doi.org/10.62411/jimat.v2i2.15132",
-      "category": "quantum-machine-learning",
-      "subcategory": "method",
-      "authors": [
-        "Wise Herowati",
-        "Muhamad Akrom"
-      ],
-      "abstract": "Corrosion inhibition efficiency (IE%) prediction plays a central role in the computational discovery of high-performance organic inhibitors. Classical machine learning has shown promising results; however, its performance often deteriorates when learning non-linear interactions between quantum chemical descriptors. Meanwhile, quantum machine learning (QML) provides enhanced expressivity through quantum feature mapping but remains limited by NISQ-era hardware. In this study, we propose a Hybrid Quantum Neural Network (HQNN) integrating classical dense layers with variational quantum circuits (VQC) to predict the inhibition efficiency of organic corrosion inhibitors. Using a curated dataset of 660 molecules with DFT descriptors, the HQNN achieves an RMSE of 3.41 and R² of 0.958, outperforming classical regressors and pure VQC. The results demonstrate that hybrid quantum models offer a balanced trade-off between quantum advantage and practical feasibility in materials informatics.",
-      "venue": "Journal of Multiscale Materials Informatics"
     },
     {
       "title": "Hybrid quantum neural networks for computer-aided sex diagnosis in forensic and physical anthropology",
@@ -33080,20 +33053,6 @@
       "code_url": "",
       "project_url": "",
       "abstract": "In this paper, a mentor-initiated bidirectional asymmetric quantum teleportation protocol is proposed. Unlike existing schemes that restrict the two-qubit state transmitted from Bob to Alice to a Bell-like form α|00\\rangle+β|11\\rangle, our protocol allows an arbitrary two-qubit state to be teleported from Bob to Alice within the mentor-initiated framework. The required entangled resources are constructed using standard quantum gates, and the protocol is illustrated through its quantum-circuit implementation in Qiskit."
-    },
-    {
-      "title": "Merging Artificial Intelligence (AI) and Machine Learning (ML) With Quantum Technology",
-      "date": "2024-08",
-      "url": "https://doi.org/10.1201/9781032642079-5",
-      "category": "quantum-machine-learning",
-      "subcategory": "method",
-      "authors": [
-        "Tarun Kumar Vashishth",
-        "Vikas Sharma",
-        "Kewal Krishan Sharma"
-      ],
-      "abstract": "Quantum machine learning (QML) is an emerging interdisciplinary field that combines the principles of quantum mechanics with machine learning algorithms, offering promising solutions to complex computational problems. This paper provides an extensive introduction to quantum machine learning, exploring the synergies between artificial intelligence and quantum technology. It begins by elucidating the foundational concepts of quantum computing, including quantum bits (qubits), quantum gates, superposition, and entanglement. Subsequently, the paper delves into the basic principles of machine learning and the challenges faced by classical methods in handling large-scale data and solving computationally intensive tasks. With a strong foundation in place, the focus shifts towards the integration of quantum mechanics with machine learning, showcasing the advantages and potential breakthroughs QML offers over classical approaches. The exploration of quantum algorithms for machine learning, such as quantum support vector machines (QSVM), quantum neural networks (QNN), and quantum variational algorithms, reveals the power of quantum-enhanced techniques in data classification, regression, and clustering.",
-      "venue": ""
     },
     {
       "title": "Mesoscopic Quantum Communication via Photon-Number Moments",
@@ -45240,20 +45199,6 @@
       ],
       "abstract": "Quantum Computing Frontiers is a comprehensive academic and professional reference that advances the study of quantum computing from fundamental principles to algorithms, secure communication, error correction, quantum hardware, and emerging technological applications. The book provides an in-depth treatment of quantum gates and circuits, reversible computation, universal gate sets, circuit design and optimization, quantum simulation, measurement-based computing, and adiabatic quantum computing. It explores major quantum algorithms including Deutsch, Deutsch–Jozsa, Bernstein–Vazirani, Simon’s, Grover’s, and Shor’s algorithms, along with amplitude amplification, the Quantum Fourier Transform, and Quantum Phase Estimation. The volume further examines quantum communication and cryptography, including BB84 and E91 quantum key distribution, quantum teleportation, superdense coding, quantum random number generation, post-quantum cryptography, quantum networks, repeaters, security analysis, and the development of a quantum internet. Extensive coverage is given to quantum error correction and fault tolerance, including noise models, decoherence, Shor and Steane codes, stabilizer formalism, fault-tolerant computation, threshold theorems, surface and topological codes, and scalable error-correction architectures. The book also addresses quantum hardware platforms such as superconducting qubits, trapped ions, photonic systems, and spin-based qubits, together with quantum control, measurement, DiVincenzo criteria, quantum annealing, topological quantum computing, quantum simulation, quantum chemistry, hybrid quantum-classical systems, NISQ devices, and applications in optimization, machine learning, and drug discovery. Designed for students, researchers, educators, engineers, and professionals, this volume provides a structured foundation for understanding advanced quantum computing concepts, computational models, quantum security, fault-tolerant architectures, and future directions in quantum technology.",
       "venue": "Zenodo (CERN European Organization for Nuclear Research)"
-    },
-    {
-      "title": "Quantum Computing in Cryptographic Systems",
-      "date": "2024-01",
-      "url": "https://doi.org/10.69942/1920184/20240101/03",
-      "category": "quantum-cryptography",
-      "subcategory": "theory",
-      "authors": [
-        "Robin Cyriac",
-        "Sivaraman Eswaran",
-        "Shitharth Selvarajan"
-      ],
-      "abstract": "Quantum computing represents a transformative advancement in computational power, with profound implications for cryptographic systems. This paper explores the intersection of quantum computing and cryptography, examining the potential for quantum computers to both break traditional cryptographic algorithms and enable new forms of secure communication. Classical cryptographic systems, such as RSA and ECC, rely on the computational difficulty of problems like integer factorization and discrete logarithms. However, quantum algorithms, notably Shor's algorithm, can solve these problems exponentially faster than the best-known classical algorithms, posing a significant threat to the security of current cryptographic practices. This vulnerability necessitates the development and implementation of quantum-resistant algorithms to ensure data security in a post-quantum world. The paper reviews the state-of-the-art in quantum-resistant cryptographic algorithms, including lattice-based, hash-based, code-based, and multivariate polynomial cryptography. These algorithms are analyzed for their security properties, efficiency, and practicality for real-world deployment. Additionally, the paper discusses the ongoing standardization efforts led by organizations such as NIST, which are crucial for establishing widely accepted quantum-safe cryptographic protocols. Beyond the threat posed by quantum computing, this paper also highlights the potential benefits quantum computing can bring to cryptographic systems. Quantum Key Distribution (QKD) is one such advancement, offering theoretically unbreakable encryption by leveraging the principles of quantum mechanics. QKD enables secure communication channels that are immune to any computational advances, including those of quantum computers, by ensuring that any attempt at eavesdropping can be detected. The practical implementation challenges of QKD and other quantum cryptographic protocols are also addressed, including issues related to transmission distance, error rates, and integration with existing communication infrastructures. Experimental results from recent QKD trials are presented, showcasing significant progress in extending the viability of quantum-secure communication over long distances. Furthermore, the paper delves into the hybrid approaches combining classical and quantum cryptographic techniques. These approaches aim to leverage the strengths of both paradigms to enhance security and performance. For instance, hybrid protocols might use classical encryption for bulk data transfer, supplemented by quantum techniques for key exchange, thereby ensuring robust security even against future quantum adversaries. In conclusion, while quantum computing poses substantial risks to existing cryptographic systems, it also offers novel opportunities for creating highly secure communication protocols. The transition to quantum-safe cryptography is imperative to protect sensitive information in the quantum era. This paper underscores the urgency of advancing quantum-resistant cryptographic research, promoting international collaboration for standardization, and exploring innovative applications of quantum technologies in cryptography. Continued research and development in these areas are essential to stay ahead of the evolving threat landscape and harness the full potential of quantum computing for secure communications.",
-      "venue": ""
     },
     {
       "title": "Quantum computing in image processing: A review of applications, models, and prospects",
@@ -62562,16 +62507,6 @@
       ],
       "abstract": "Quantum support vector machines employ quantum circuits to define the kernel function. It has been shown that this approach offers a provable exponential speedup compared to any known classical algorithm for certain data sets. The training of such models corresponds to solving a convex optimization problem either via its primal or dual formulation. Due to the probabilistic nature of quantum mechanics, the training algorithms are affected by statistical uncertainty, which has a major impact on their complexity. We show that the dual problem can be solved in O ( M 4.67 / ε 2 ) quantum circuit evaluations, where M denotes the size of the data set and ε the solution accuracy compared to the ideal result from exact expectation values, which is only obtainable in theory. We prove under an empirically motivated assumption that the kernelized primal problem can alternatively be solved in O ( min { M 2 / ε 6 , 1 / ε 10 } ) evaluations by employing a generalization of a known classical algorithm called Pegasos. Accompanying empirical results demonstrate these analytical complexities to be essentially tight. In addition, we investigate a variational approximation to quantum support vector machines and show that their heuristic training achieves considerably better scaling in our experiments.",
       "venue": "Quantum"
-    },
-    {
-      "title": "THE CONCEPT OF QUANTUM CRYPTOGRAPHY TO ENSURE SECURE DATA TRANSMISSION",
-      "date": "2025-03",
-      "url": "https://doi.org/10.18469/ikt.2024.22.2.07",
-      "category": "quantum-cryptography",
-      "subcategory": "method",
-      "authors": [],
-      "abstract": "The article is devoted to the study of quantum cryptography methods and their application in modern communication systems in order to ensure the security of secret data transmission. Such methods can include quantum key distribution, quantum cryptography on continuous variables, quantum networks, quantum digital signing and quantum secret sharing. The main protocols of these methods, the steps and results of their application, as well as advantages, such as the impossibility of interception of keys, detection of interception attempts, a large volume of transmitted information, a high level of security, the use of quantum phenomena, the impossibility of forgery, a guarantee of message integrity, multi-party security are considered. The study includes an analysis of quantum cryptography methods, as well as consideration of the possibilities of applying these methods to ensure the security of confidential information transmission.",
-      "venue": "Infokommunikacionnye tehnologii"
     },
     {
       "title": "The Convergence of Quantum Computing and AI: Accelerating Next-Generation Therapeutic Discovery",

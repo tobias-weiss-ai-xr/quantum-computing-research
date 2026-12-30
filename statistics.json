@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "total_papers": 5831,
+    "total_papers": 5826,
     "generated_date": "2026-12",
     "taxonomy": {
       "categories": 10,
@@ -17,11 +17,11 @@
   "by_category": {
     "application": 10,
     "quantum-algorithms": 1142,
-    "quantum-cryptography": 1481,
+    "quantum-cryptography": 1478,
     "quantum-error-correction": 471,
     "quantum-hardware": 493,
     "quantum-information": 414,
-    "quantum-machine-learning": 939,
+    "quantum-machine-learning": 937,
     "quantum-simulation": 429,
     "quantum-software": 163,
     "survey": 289
@@ -31,11 +31,11 @@
     "development": 191,
     "evaluation": 5,
     "hybrid": 9,
-    "method": 2534,
+    "method": 2531,
     "non-agentic": 10,
     "review": 249,
     "systems": 395,
-    "theory": 2046
+    "theory": 2044
   },
   "by_year": {
     "2007": 1,
@@ -49,17 +49,17 @@
     "2021": 1,
     "2022": 4,
     "2023": 102,
-    "2024": 465,
-    "2025": 704,
-    "2026": 4534
+    "2024": 463,
+    "2025": 702,
+    "2026": 4533
   },
   "by_cell": {
-    "quantum-cryptography/theory": 697,
-    "quantum-machine-learning/method": 634,
+    "quantum-cryptography/theory": 695,
+    "quantum-machine-learning/method": 632,
     "quantum-algorithms/method": 598,
     "quantum-algorithms/theory": 540,
     "quantum-error-correction/method": 432,
-    "quantum-cryptography/method": 411,
+    "quantum-cryptography/method": 410,
     "quantum-information/theory": 389,
     "quantum-simulation/method": 387,
     "quantum-hardware/systems": 375,
@@ -229,24 +229,24 @@
     {
       "id": "quantum-cryptography",
       "name": "Quantum Cryptography",
-      "total": 1481,
-      "recent": 1036,
-      "prior": 258,
-      "growth_pct": 301.6,
+      "total": 1478,
+      "recent": 1035,
+      "prior": 257,
+      "growth_pct": 302.7,
       "recent_share": 0.7,
-      "papers_per_month": 86.3,
-      "score": 371.6
+      "papers_per_month": 86.2,
+      "score": 372.7
     },
     {
       "id": "quantum-machine-learning",
       "name": "Quantum Machine Learning",
-      "total": 939,
-      "recent": 613,
+      "total": 937,
+      "recent": 612,
       "prior": 189,
-      "growth_pct": 224.3,
+      "growth_pct": 223.8,
       "recent_share": 0.653,
-      "papers_per_month": 51.1,
-      "score": 289.6
+      "papers_per_month": 51.0,
+      "score": 289.1
     },
     {
       "id": "application",
@@ -274,9 +274,9 @@
     },
     "quantum-cryptography": {
       "2023": 28,
-      "2024": 186,
-      "2025": 250,
-      "2026": 1017
+      "2024": 185,
+      "2025": 249,
+      "2026": 1016
     },
     "quantum-error-correction": {
       "2012": 1,
@@ -303,8 +303,8 @@
     "quantum-machine-learning": {
       "2016": 1,
       "2023": 22,
-      "2024": 125,
-      "2025": 199,
+      "2024": 124,
+      "2025": 198,
       "2026": 592
     },
     "quantum-simulation": {
@@ -361,7 +361,7 @@
       "keyword": "fidelity",
       "recent": 501,
       "total": 549,
-      "burst_score": 1.16,
+      "burst_score": 1.15,
       "recent_share": 0.1088
     },
     {
@@ -397,7 +397,7 @@
       "recent": 178,
       "total": 200,
       "burst_score": 1.13,
-      "recent_share": 0.0386
+      "recent_share": 0.0387
     },
     {
       "keyword": "tomography",
@@ -418,7 +418,7 @@
       "recent": 476,
       "total": 542,
       "burst_score": 1.11,
-      "recent_share": 0.1033
+      "recent_share": 0.1034
     },
     {
       "keyword": "magic state",
@@ -444,7 +444,7 @@
   ],
   "source_breakdown": {
     "arxiv": 3842,
-    "doi": 1855,
+    "doi": 1850,
     "other": 134
   },
   "venues": [
