@@ -10,7 +10,7 @@
       "id": 1,
       "term": "Quantum Cryptography & Communication",
       "kind": "taxonomy",
-      "df": 1481
+      "df": 1479
     },
     {
       "id": 2,
@@ -22,13 +22,13 @@
       "id": 3,
       "term": "Quantum Machine Learning",
       "kind": "taxonomy",
-      "df": 939
+      "df": 938
     },
     {
       "id": 4,
       "term": "Quantum Hardware & Architecture",
       "kind": "taxonomy",
-      "df": 493
+      "df": 494
     },
     {
       "id": 5,
@@ -64,7 +64,7 @@
       "id": 10,
       "term": "dataset",
       "kind": "curated",
-      "df": 197
+      "df": 196
     },
     {
       "id": 11,
@@ -214,7 +214,7 @@
     {
       "source": 3,
       "target": 10,
-      "weight": 144
+      "weight": 143
     },
     {
       "source": 3,
@@ -825,6 +825,6 @@
   "stats": {
     "concepts": 29,
     "edges": 129,
-    "papers": 5831
+    "papers": 5829
   }
 }

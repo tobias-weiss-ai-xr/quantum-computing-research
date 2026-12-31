@@ -24,7 +24,7 @@
       "term": "Quantum Cryptography & Communication",
       "kind": "taxonomy",
       "seed": true,
-      "df": 1481,
+      "df": 1479,
       "match": {
         "type": "field",
         "field": "category",
@@ -36,7 +36,7 @@
         "quantum-cryptography/application",
         "quantum-cryptography/development"
       ],
-      "papers": 1481
+      "papers": 1479
     },
     {
       "term": "Quantum Algorithms & Complexity",
@@ -60,7 +60,7 @@
       "term": "Quantum Machine Learning",
       "kind": "taxonomy",
       "seed": true,
-      "df": 939,
+      "df": 938,
       "match": {
         "type": "field",
         "field": "category",
@@ -72,13 +72,13 @@
         "quantum-machine-learning/application",
         "quantum-machine-learning/development"
       ],
-      "papers": 939
+      "papers": 938
     },
     {
       "term": "Quantum Hardware & Architecture",
       "kind": "taxonomy",
       "seed": true,
-      "df": 493,
+      "df": 494,
       "match": {
         "type": "field",
         "field": "category",
@@ -90,7 +90,7 @@
         "quantum-hardware/method",
         "quantum-hardware/application"
       ],
-      "papers": 493
+      "papers": 494
     },
     {
       "term": "Quantum Error Correction",
@@ -187,14 +187,14 @@
       "term": "dataset",
       "kind": "curated",
       "seed": true,
-      "df": 197,
+      "df": 196,
       "match": {
         "type": "text",
         "forms": [
           "dataset"
         ]
       },
-      "papers": 197,
+      "papers": 196,
       "top_cells": [
         "quantum-machine-learning/method",
         "quantum-machine-learning/theory",
