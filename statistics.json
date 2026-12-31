@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "total_papers": 5826,
+    "total_papers": 5829,
     "generated_date": "2026-12",
     "taxonomy": {
       "categories": 10,
@@ -17,11 +17,11 @@
   "by_category": {
     "application": 10,
     "quantum-algorithms": 1142,
-    "quantum-cryptography": 1478,
+    "quantum-cryptography": 1479,
     "quantum-error-correction": 471,
-    "quantum-hardware": 493,
+    "quantum-hardware": 494,
     "quantum-information": 414,
-    "quantum-machine-learning": 937,
+    "quantum-machine-learning": 938,
     "quantum-simulation": 429,
     "quantum-software": 163,
     "survey": 289
@@ -31,7 +31,7 @@
     "development": 191,
     "evaluation": 5,
     "hybrid": 9,
-    "method": 2531,
+    "method": 2534,
     "non-agentic": 10,
     "review": 249,
     "systems": 395,
@@ -49,17 +49,17 @@
     "2021": 1,
     "2022": 4,
     "2023": 102,
-    "2024": 463,
-    "2025": 702,
-    "2026": 4533
+    "2024": 464,
+    "2025": 703,
+    "2026": 4534
   },
   "by_cell": {
     "quantum-cryptography/theory": 695,
-    "quantum-machine-learning/method": 632,
+    "quantum-machine-learning/method": 633,
     "quantum-algorithms/method": 598,
     "quantum-algorithms/theory": 540,
     "quantum-error-correction/method": 432,
-    "quantum-cryptography/method": 410,
+    "quantum-cryptography/method": 411,
     "quantum-information/theory": 389,
     "quantum-simulation/method": 387,
     "quantum-hardware/systems": 375,
@@ -68,7 +68,7 @@
     "survey/review": 241,
     "quantum-software/development": 162,
     "quantum-hardware/theory": 64,
-    "quantum-hardware/method": 40,
+    "quantum-hardware/method": 41,
     "quantum-simulation/theory": 36,
     "quantum-error-correction/theory": 28,
     "survey/theory": 24,
@@ -129,7 +129,7 @@
     },
     {
       "keyword": "logical qubit",
-      "papers": 168
+      "papers": 169
     },
     {
       "keyword": "topological qubit",
@@ -207,13 +207,13 @@
     {
       "id": "quantum-hardware",
       "name": "Quantum Hardware",
-      "total": 493,
-      "recent": 442,
+      "total": 494,
+      "recent": 443,
       "prior": 35,
-      "growth_pct": 1162.9,
+      "growth_pct": 1165.7,
       "recent_share": 0.897,
-      "papers_per_month": 36.8,
-      "score": 1252.6
+      "papers_per_month": 36.9,
+      "score": 1255.4
     },
     {
       "id": "quantum-algorithms",
@@ -229,24 +229,24 @@
     {
       "id": "quantum-cryptography",
       "name": "Quantum Cryptography",
-      "total": 1478,
+      "total": 1479,
       "recent": 1035,
-      "prior": 257,
-      "growth_pct": 302.7,
+      "prior": 258,
+      "growth_pct": 301.2,
       "recent_share": 0.7,
       "papers_per_month": 86.2,
-      "score": 372.7
+      "score": 371.2
     },
     {
       "id": "quantum-machine-learning",
       "name": "Quantum Machine Learning",
-      "total": 937,
+      "total": 938,
       "recent": 612,
       "prior": 189,
       "growth_pct": 223.8,
-      "recent_share": 0.653,
+      "recent_share": 0.652,
       "papers_per_month": 51.0,
-      "score": 289.1
+      "score": 289.0
     },
     {
       "id": "application",
@@ -275,7 +275,7 @@
     "quantum-cryptography": {
       "2023": 28,
       "2024": 185,
-      "2025": 249,
+      "2025": 250,
       "2026": 1016
     },
     "quantum-error-correction": {
@@ -292,7 +292,7 @@
       "2023": 6,
       "2024": 7,
       "2025": 43,
-      "2026": 434
+      "2026": 435
     },
     "quantum-information": {
       "2023": 3,
@@ -303,7 +303,7 @@
     "quantum-machine-learning": {
       "2016": 1,
       "2023": 22,
-      "2024": 124,
+      "2024": 125,
       "2025": 198,
       "2026": 592
     },
@@ -361,7 +361,7 @@
       "keyword": "fidelity",
       "recent": 501,
       "total": 549,
-      "burst_score": 1.15,
+      "burst_score": 1.16,
       "recent_share": 0.1088
     },
     {
@@ -373,10 +373,10 @@
     },
     {
       "keyword": "logical qubit",
-      "recent": 168,
-      "total": 185,
+      "recent": 169,
+      "total": 186,
       "burst_score": 1.15,
-      "recent_share": 0.0365
+      "recent_share": 0.0367
     },
     {
       "keyword": "topological qubit",
@@ -443,8 +443,8 @@
     }
   ],
   "source_breakdown": {
-    "arxiv": 3842,
-    "doi": 1850,
+    "arxiv": 3843,
+    "doi": 1852,
     "other": 134
   },
   "venues": [
@@ -466,7 +466,7 @@
     },
     {
       "name": "arXiv",
-      "papers": 26
+      "papers": 27
     },
     {
       "name": "Preprints.org",
