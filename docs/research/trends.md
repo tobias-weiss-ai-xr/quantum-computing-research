@@ -1,19 +1,18 @@
 # Trends (12-Month View)
 
 **Generated:** 2026-12-31  
-**Window:** since 2025-12 — 4605 of 5829 papers
+**Window:** since 2025-12 — 4605 of 5827 papers
 
 ## 🔥 Keyword Bursts
 
 | Keyword | Recent | Total | Burst |
 |---------|--------|-------|-------|
 | fidelity | 501 | 549 | 1.2× |
-| logical qubit | 169 | 186 | 1.2× |
 | stabilizer code | 112 | 116 | 1.2× |
 | silicon spin | 25 | 27 | 1.2× |
 | photonic qubit | 20 | 21 | 1.2× |
 | topological qubit | 10 | 11 | 1.2× |
-| entanglement | 857 | 1029 | 1.1× |
+| entanglement | 857 | 1028 | 1.1× |
 | benchmark | 687 | 786 | 1.1× |
 | quantum information | 476 | 542 | 1.1× |
 | quantum simulation | 402 | 450 | 1.1× |
@@ -22,6 +21,7 @@
 | quantum channel | 220 | 254 | 1.1× |
 | surface code | 178 | 200 | 1.1× |
 | tomography | 174 | 197 | 1.1× |
+| logical qubit | 169 | 186 | 1.1× |
 
 ## 📈 Fastest-Growing Cells
 

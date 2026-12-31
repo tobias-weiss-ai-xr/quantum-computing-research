@@ -46,23 +46,23 @@
   {
    "id": "quantum-cryptography",
    "name": "Quantum Cryptography & Communication",
-   "count": 1479,
+   "count": 1478,
    "trajectory": {
     "2023": 28,
     "2024": 185,
-    "2025": 250,
+    "2025": 249,
     "2026": 1016
    },
    "momentum": {
     "id": "quantum-cryptography",
     "name": "Quantum Cryptography",
-    "total": 1479,
+    "total": 1478,
     "recent": 1035,
-    "prior": 258,
-    "growth_pct": 301.2,
+    "prior": 257,
+    "growth_pct": 302.7,
     "recent_share": 0.7,
     "papers_per_month": 86.2,
-    "score": 371.2
+    "score": 372.7
    }
   },
   {
@@ -138,24 +138,24 @@
   {
    "id": "quantum-machine-learning",
    "name": "Quantum Machine Learning",
-   "count": 938,
+   "count": 937,
    "trajectory": {
     "2016": 1,
     "2023": 22,
-    "2024": 125,
+    "2024": 124,
     "2025": 198,
     "2026": 592
    },
    "momentum": {
     "id": "quantum-machine-learning",
     "name": "Quantum Machine Learning",
-    "total": 938,
+    "total": 937,
     "recent": 612,
     "prior": 189,
     "growth_pct": 223.8,
-    "recent_share": 0.652,
+    "recent_share": 0.653,
     "papers_per_month": 51.0,
-    "score": 289.0
+    "score": 289.1
    }
   },
   {
@@ -258,7 +258,7 @@
   {
    "id": "method",
    "name": "Method",
-   "count": 2534
+   "count": 2532
   },
   {
    "id": "non-agentic",
@@ -2404,11 +2404,6 @@
   ],
   [
    "2024-08",
-   "quantum-machine-learning",
-   "method"
-  ],
-  [
-   "2024-08",
    "quantum-simulation",
    "method"
   ],
@@ -4171,11 +4166,6 @@
    "2025-03",
    "quantum-algorithms",
    "theory"
-  ],
-  [
-   "2025-03",
-   "quantum-cryptography",
-   "method"
   ],
   [
    "2025-03",
@@ -29496,7 +29486,7 @@
    "keyword": "fidelity",
    "recent": 501,
    "total": 549,
-   "burst_score": 1.16,
+   "burst_score": 1.15,
    "recent_share": 0.1088
   },
   {

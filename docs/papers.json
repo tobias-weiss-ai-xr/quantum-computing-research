@@ -87658,30 +87658,6 @@
       ],
       "abstract": "A quantum compiler may need to preserve a layout chosen upstream, assign logical qubits to ions, or track moving atoms. Each choice changes what a later pass can assume about the program. We present MLIRQ, a compiler infrastructure in which extensions register program representations, hardware capabilities and passes separately. A planner checks their composition before execution. At run time the host checks each proposed output and can also check what changed relative to its input. This distinction lets a native MLIR pass reorder an already mapped Qiskit circuit without remapping it, then pass the result to a scheduler that enforces device specific exclusions. We added superconducting, trapped ion and neutral atom models without editing the planner. All 72 primary outputs on 24 small circuits passed model, operator and readout checks. Snapshots isolated 72 of 72 injected writes by analyses, but did not detect incorrect counts. Median paired execution times were 2.59 to 4.61 times those of a custom Qiskit adapter running the same algorithms. On five fixed inputs, switching the target reversed which 31 pattern occurrences the compiler removed. A second pass eliminated the specified timing conflicts while retaining those rewrites. On IBM Fez and Marrakesh, however, eliminating the selected patterns did not consistently reduce output error. The experiments distinguish the compilers ability to enforce a device policy from the evidence needed to deploy it.",
       "venue": "arXiv"
-    },
-    {
-      "title": "Merging Artificial Intelligence (AI) and Machine Learning (ML) With Quantum Technology",
-      "date": "2024-08",
-      "url": "https://doi.org/10.1201/9781032642079-5",
-      "category": "quantum-machine-learning",
-      "subcategory": "method",
-      "authors": [
-        "Tarun Kumar Vashishth",
-        "Vikas Sharma",
-        "Kewal Krishan Sharma"
-      ],
-      "abstract": "Quantum machine learning (QML) is an emerging interdisciplinary field that combines the principles of quantum mechanics with machine learning algorithms, offering promising solutions to complex computational problems. This paper provides an extensive introduction to quantum machine learning, exploring the synergies between artificial intelligence and quantum technology. It begins by elucidating the foundational concepts of quantum computing, including quantum bits (qubits), quantum gates, superposition, and entanglement. Subsequently, the paper delves into the basic principles of machine learning and the challenges faced by classical methods in handling large-scale data and solving computationally intensive tasks. With a strong foundation in place, the focus shifts towards the integration of quantum mechanics with machine learning, showcasing the advantages and potential breakthroughs QML offers over classical approaches. The exploration of quantum algorithms for machine learning, such as quantum support vector machines (QSVM), quantum neural networks (QNN), and quantum variational algorithms, reveals the power of quantum-enhanced techniques in data classification, regression, and clustering.",
-      "venue": "CRC Press eBooks"
-    },
-    {
-      "title": "THE CONCEPT OF QUANTUM CRYPTOGRAPHY TO ENSURE SECURE DATA TRANSMISSION",
-      "date": "2025-03",
-      "url": "https://doi.org/10.18469/ikt.2024.22.2.07",
-      "category": "quantum-cryptography",
-      "subcategory": "method",
-      "authors": [],
-      "abstract": "The article is devoted to the study of quantum cryptography methods and their application in modern communication systems in order to ensure the security of secret data transmission. Such methods can include quantum key distribution, quantum cryptography on continuous variables, quantum networks, quantum digital signing and quantum secret sharing. The main protocols of these methods, the steps and results of their application, as well as advantages, such as the impossibility of interception of keys, detection of interception attempts, a large volume of transmitted information, a high level of security, the use of quantum phenomena, the impossibility of forgery, a guarantee of message integrity, multi-party security are considered. The study includes an analysis of quantum cryptography methods, as well as consideration of the possibilities of applying these methods to ensure the security of confidential information transmission.",
-      "venue": "Infokommunikacionnye tehnologii"
     }
   ]
 }
