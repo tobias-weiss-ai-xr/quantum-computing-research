@@ -24,7 +24,7 @@
       "term": "Quantum Cryptography & Communication",
       "kind": "taxonomy",
       "seed": true,
-      "df": 1479,
+      "df": 1478,
       "match": {
         "type": "field",
         "field": "category",
@@ -36,7 +36,7 @@
         "quantum-cryptography/application",
         "quantum-cryptography/development"
       ],
-      "papers": 1479
+      "papers": 1478
     },
     {
       "term": "Quantum Algorithms & Complexity",
@@ -60,7 +60,7 @@
       "term": "Quantum Machine Learning",
       "kind": "taxonomy",
       "seed": true,
-      "df": 938,
+      "df": 937,
       "match": {
         "type": "field",
         "field": "category",
@@ -72,7 +72,7 @@
         "quantum-machine-learning/application",
         "quantum-machine-learning/development"
       ],
-      "papers": 938
+      "papers": 937
     },
     {
       "term": "Quantum Hardware & Architecture",

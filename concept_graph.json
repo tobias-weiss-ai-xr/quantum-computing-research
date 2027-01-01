@@ -10,7 +10,7 @@
       "id": 1,
       "term": "Quantum Cryptography & Communication",
       "kind": "taxonomy",
-      "df": 1479
+      "df": 1478
     },
     {
       "id": 2,
@@ -22,7 +22,7 @@
       "id": 3,
       "term": "Quantum Machine Learning",
       "kind": "taxonomy",
-      "df": 938
+      "df": 937
     },
     {
       "id": 4,
@@ -825,6 +825,6 @@
   "stats": {
     "concepts": 29,
     "edges": 129,
-    "papers": 5829
+    "papers": 5827
   }
 }
