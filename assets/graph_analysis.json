@@ -35,12 +35,12 @@
     "id": "quantum-algorithms",
     "name": "Quantum Algorithms",
     "total": 1142,
-    "recent": 874,
-    "prior": 135,
-    "growth_pct": 547.4,
-    "recent_share": 0.765,
-    "papers_per_month": 72.8,
-    "score": 623.9
+    "recent": 859,
+    "prior": 141,
+    "growth_pct": 509.2,
+    "recent_share": 0.752,
+    "papers_per_month": 71.6,
+    "score": 584.4
    }
   },
   {
@@ -57,12 +57,12 @@
     "id": "quantum-cryptography",
     "name": "Quantum Cryptography",
     "total": 1478,
-    "recent": 1035,
-    "prior": 257,
-    "growth_pct": 302.7,
-    "recent_share": 0.7,
-    "papers_per_month": 86.2,
-    "score": 372.7
+    "recent": 1016,
+    "prior": 249,
+    "growth_pct": 308.0,
+    "recent_share": 0.687,
+    "papers_per_month": 84.7,
+    "score": 376.7
    }
   },
   {
@@ -81,12 +81,12 @@
     "id": "quantum-error-correction",
     "name": "Quantum Error Correction",
     "total": 471,
-    "recent": 444,
-    "prior": 16,
-    "growth_pct": 2675.0,
-    "recent_share": 0.943,
-    "papers_per_month": 37.0,
-    "score": 2769.3
+    "recent": 442,
+    "prior": 17,
+    "growth_pct": 2500.0,
+    "recent_share": 0.938,
+    "papers_per_month": 36.8,
+    "score": 2593.8
    }
   },
   {
@@ -105,12 +105,12 @@
     "id": "quantum-hardware",
     "name": "Quantum Hardware",
     "total": 494,
-    "recent": 443,
-    "prior": 35,
-    "growth_pct": 1165.7,
-    "recent_share": 0.897,
-    "papers_per_month": 36.9,
-    "score": 1255.4
+    "recent": 435,
+    "prior": 43,
+    "growth_pct": 911.6,
+    "recent_share": 0.881,
+    "papers_per_month": 36.2,
+    "score": 999.7
    }
   },
   {
@@ -127,12 +127,12 @@
     "id": "quantum-information",
     "name": "Quantum Information",
     "total": 414,
-    "recent": 397,
-    "prior": 9,
-    "growth_pct": 4311.1,
-    "recent_share": 0.959,
-    "papers_per_month": 33.1,
-    "score": 4407.0
+    "recent": 396,
+    "prior": 10,
+    "growth_pct": 3860.0,
+    "recent_share": 0.957,
+    "papers_per_month": 33.0,
+    "score": 3955.7
    }
   },
   {
@@ -150,12 +150,12 @@
     "id": "quantum-machine-learning",
     "name": "Quantum Machine Learning",
     "total": 937,
-    "recent": 612,
-    "prior": 189,
-    "growth_pct": 223.8,
-    "recent_share": 0.653,
-    "papers_per_month": 51.0,
-    "score": 289.1
+    "recent": 592,
+    "prior": 198,
+    "growth_pct": 199.0,
+    "recent_share": 0.632,
+    "papers_per_month": 49.3,
+    "score": 262.2
    }
   },
   {
@@ -176,12 +176,12 @@
     "id": "quantum-simulation",
     "name": "Quantum Simulation",
     "total": 429,
-    "recent": 380,
-    "prior": 26,
-    "growth_pct": 1361.5,
-    "recent_share": 0.886,
-    "papers_per_month": 31.7,
-    "score": 1450.1
+    "recent": 374,
+    "prior": 31,
+    "growth_pct": 1106.5,
+    "recent_share": 0.872,
+    "papers_per_month": 31.2,
+    "score": 1193.7
    }
   },
   {
@@ -226,11 +226,11 @@
     "name": "Survey",
     "total": 289,
     "recent": 249,
-    "prior": 13,
-    "growth_pct": 1815.4,
+    "prior": 12,
+    "growth_pct": 1975.0,
     "recent_share": 0.862,
     "papers_per_month": 20.8,
-    "score": 1901.6
+    "score": 2061.2
    }
   }
  ],
@@ -29463,108 +29463,108 @@
  "keyword_bursts": [
   {
    "keyword": "stabilizer code",
-   "recent": 112,
+   "recent": 111,
    "total": 116,
-   "burst_score": 1.22,
-   "recent_share": 0.0243
-  },
-  {
-   "keyword": "photonic qubit",
-   "recent": 20,
-   "total": 21,
-   "burst_score": 1.21,
-   "recent_share": 0.0043
+   "burst_score": 1.23,
+   "recent_share": 0.0245
   },
   {
    "keyword": "silicon spin",
    "recent": 25,
    "total": 27,
-   "burst_score": 1.17,
-   "recent_share": 0.0054
-  },
-  {
-   "keyword": "fidelity",
-   "recent": 501,
-   "total": 549,
-   "burst_score": 1.15,
-   "recent_share": 0.1088
-  },
-  {
-   "keyword": "quantum error correction",
-   "recent": 373,
-   "total": 411,
-   "burst_score": 1.15,
-   "recent_share": 0.081
-  },
-  {
-   "keyword": "logical qubit",
-   "recent": 169,
-   "total": 186,
-   "burst_score": 1.15,
-   "recent_share": 0.0367
+   "burst_score": 1.19,
+   "recent_share": 0.0055
   },
   {
    "keyword": "topological qubit",
    "recent": 10,
    "total": 11,
-   "burst_score": 1.15,
+   "burst_score": 1.17,
    "recent_share": 0.0022
   },
   {
-   "keyword": "quantum simulation",
-   "recent": 402,
-   "total": 450,
-   "burst_score": 1.13,
-   "recent_share": 0.0873
+   "keyword": "quantum error correction",
+   "recent": 371,
+   "total": 411,
+   "burst_score": 1.16,
+   "recent_share": 0.0818
+  },
+  {
+   "keyword": "photonic qubit",
+   "recent": 19,
+   "total": 21,
+   "burst_score": 1.16,
+   "recent_share": 0.0042
+  },
+  {
+   "keyword": "fidelity",
+   "recent": 493,
+   "total": 549,
+   "burst_score": 1.15,
+   "recent_share": 0.1087
+  },
+  {
+   "keyword": "logical qubit",
+   "recent": 167,
+   "total": 186,
+   "burst_score": 1.15,
+   "recent_share": 0.0368
   },
   {
    "keyword": "surface code",
    "recent": 178,
    "total": 200,
+   "burst_score": 1.14,
+   "recent_share": 0.0393
+  },
+  {
+   "keyword": "quantum simulation",
+   "recent": 395,
+   "total": 450,
    "burst_score": 1.13,
-   "recent_share": 0.0387
+   "recent_share": 0.0871
   },
   {
    "keyword": "tomography",
-   "recent": 174,
+   "recent": 173,
    "total": 197,
-   "burst_score": 1.12,
-   "recent_share": 0.0378
-  },
-  {
-   "keyword": "benchmark",
-   "recent": 687,
-   "total": 786,
-   "burst_score": 1.11,
-   "recent_share": 0.1492
-  },
-  {
-   "keyword": "quantum information",
-   "recent": 476,
-   "total": 542,
-   "burst_score": 1.11,
-   "recent_share": 0.1034
+   "burst_score": 1.13,
+   "recent_share": 0.0382
   },
   {
    "keyword": "magic state",
    "recent": 43,
    "total": 49,
+   "burst_score": 1.13,
+   "recent_share": 0.0095
+  },
+  {
+   "keyword": "quantum information",
+   "recent": 472,
+   "total": 542,
+   "burst_score": 1.12,
+   "recent_share": 0.1041
+  },
+  {
+   "keyword": "benchmark",
+   "recent": 679,
+   "total": 786,
    "burst_score": 1.11,
-   "recent_share": 0.0093
+   "recent_share": 0.1498
+  },
+  {
+   "keyword": "quantum compiler",
+   "recent": 31,
+   "total": 36,
+   "burst_score": 1.11,
+   "recent_share": 0.0068
   },
   {
    "keyword": "quantum channel",
-   "recent": 220,
+   "recent": 216,
    "total": 254,
-   "burst_score": 1.1,
-   "recent_share": 0.0478
-  },
-  {
-   "keyword": "variational quantum eigensolver",
-   "recent": 157,
-   "total": 183,
    "burst_score": 1.09,
-   "recent_share": 0.0341
+   "recent_share": 0.0476
   }
  ]
 }

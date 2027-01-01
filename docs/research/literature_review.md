@@ -1,6 +1,6 @@
 # Literature Review
 
-**Generated:** 2026-12-31  
+**Generated:** 2027-01-01  
 **Corpus:** 5,827 papers across 10 categories
 
 > Synthesis of the corpus. Category insights are grounded in title/abstract analysis of the papers themselves.
@@ -30,14 +30,14 @@
 | Category | Total | Last 12m | Prior 12m | Growth | 12-m share | Papers/mo |
 |----------|------:|---------:|----------:|-------:|----------:|----------:|
 | Quantum Software | 163 | 161 | 1 | +16000% | 99% | 13.4 |
-| Quantum Information | 414 | 397 | 9 | +4311% | 96% | 33.1 |
-| Quantum Error Correction | 471 | 444 | 16 | +2675% | 94% | 37.0 |
-| Survey | 289 | 249 | 13 | +1815% | 86% | 20.8 |
-| Quantum Simulation | 429 | 380 | 26 | +1362% | 89% | 31.7 |
-| Quantum Hardware | 494 | 443 | 35 | +1166% | 90% | 36.9 |
-| Quantum Algorithms | 1142 | 874 | 135 | +547% | 76% | 72.8 |
-| Quantum Cryptography | 1478 | 1035 | 257 | +303% | 70% | 86.2 |
-| Quantum Machine Learning | 937 | 612 | 189 | +224% | 65% | 51.0 |
+| Quantum Information | 414 | 396 | 10 | +3860% | 96% | 33.0 |
+| Quantum Error Correction | 471 | 442 | 17 | +2500% | 94% | 36.8 |
+| Survey | 289 | 249 | 12 | +1975% | 86% | 20.8 |
+| Quantum Simulation | 429 | 374 | 31 | +1106% | 87% | 31.2 |
+| Quantum Hardware | 494 | 435 | 43 | +912% | 88% | 36.2 |
+| Quantum Algorithms | 1142 | 859 | 141 | +509% | 75% | 71.6 |
+| Quantum Cryptography | 1478 | 1016 | 249 | +308% | 69% | 84.7 |
+| Quantum Machine Learning | 937 | 592 | 198 | +199% | 63% | 49.3 |
 | Application | 10 | 10 | 0 | — | 100% | 0.8 |
 
 ---
