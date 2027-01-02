@@ -1893,6 +1893,7 @@
 - [2026] **How Quantum Processors Work: A Comparative Study of Architectures and Scalability Challenges** *Theseus (Ammattikorkeakoulujen)* [[paper](https://www.theseus.fi/handle/11111/411736)]
 - [2026] **Low-overhead fault-tolerant quantum computation across quantum hardware platforms** *RWTH Publications (RWTH Aachen)* [[paper](https://publications.rwth-aachen.de/search?p=id:%22RWTH-2026-09329%22)]
 - [2026] **Interface-Aware Entanglement Allocation for Energy-Efficient Heterogeneous Quantum Networks** *IEEE Transactions on Green Communications and Networking* [[paper](https://doi.org/10.1109/tgcn.2026.3759835)]
+- [2026] **Quantum Computing Today and Scenarios for Personal Access** *SSRN Electronic Journal* [[paper](https://doi.org/10.2139/ssrn.7836538)]
 
 ##### 2025
 
@@ -3810,6 +3811,7 @@
 - [2026] **Квантово-гибридное моделирование нелинейных взаимосвязей цифровизации и маркетинговой эффективности в агропромышленном комплексе Арктической зоны** *ЖУРНАЛ ПРАВОВЫХ И ЭКОНОМИЧЕСКИХ ИССЛЕДОВАНИЙ* [[paper](https://doi.org/10.26163/gief.2026.22.81.025)]
 - [2026] **Expressivity of IQP Feature-Map Quantum Kernels via Reproducing Kernel Hilbert Spaces** [[paper](https://arxiv.org/abs/2610.23692v1)]
 - [2026] **Metrology-Driven Quantum Machine Learning: Quantized Variational Classifiers** *IEEE International Conference on Metrology for eXtended Reality, Artificial Intelligence and Neural Engineering (MetroXRAINE)* [[paper](https://doi.org/10.1109/metroxraine70721.2026.11808228)]
+- [2026] **A HYBRID QUANTUM-CLASSICAL MACHINE LEARNING FRAMEWORK FOR IMPROVED CLASSIFICATION ACCURACY** *International Journal of Engineering Applied Sciences and Technology* [[paper](https://doi.org/10.33564/ijeast.2026.v11i06.005)]
 - [2026] **A Hybrid Quantum–Classical Framework for Synthetic Data-Driven Railway Defect Prediction and Safety Enhancement** *Journal of Transportation Engineering Part A Systems* [[paper](https://doi.org/10.1061/jtepbs.teeng-9650)]
 - [2026] **A Quantum-Inspired Dequantization Method for Diagonally Weighted Matrix Functions: Application to Learning with Optimized Random Features** [[paper](https://arxiv.org/abs/2609.10729)]
 - [2026] **A VARIATIONAL QUANTUM ALGORITHM FOR SOLVING LINEAR SYSTEMS FOR DECISION SUPPORT SYSTEMS** *Telecommunication and information technologies* [[paper](https://doi.org/10.31673/2412-4338.2026.039705)]
@@ -4257,6 +4259,7 @@
 - [2024] **Quantum Computational Intelligence Techniques: A Scientometric Mapping** *Archives of Computational Methods in Engineering* [[paper](https://doi.org/10.1007/s11831-024-10183-7)]
 - [2024] **Specialising neural-network quantum states for the Bose Hubbard model** *Journal of Physics B Atomic Molecular and Optical Physics* [[paper](https://doi.org/10.1088/1361-6455/ad7e87)]
 - [2024] **Scalable Optimization of Binary Neural Networks Using Variational Quantum Algorithms** *The Atrium (University of Guelph)* [[paper](https://hdl.handle.net/10214/28560)]
+- [2024] **Merging Artificial Intelligence (AI) and Machine Learning (ML) With Quantum Technology** *CRC Press eBooks* [[paper](https://doi.org/10.1201/9781032642079-5)]
 - [2024] **13 Quantum-enhanced neural networks: bridging the quantum algorithm and machine learning** [[paper](https://doi.org/10.1515/9783111342276-013)]
 - [2024] **A brief review of quantum machine learning techniques for financial services** *Machine Learning Science and Technology* [[paper](https://arxiv.org/abs/2407.12618)]
 - [2024] **Enhanced power system fault detection using quantum‐AI and herd immunity quantum‐AI fault detection with herd immunity optimisation in power systems** *IET Quantum Communication* [[paper](https://doi.org/10.1049/qtc2.12106)]
@@ -5409,6 +5412,7 @@
 - [2025] **Secure Image Steganography with AES Encryption and BB84 Quantum Key Exchange** [[paper](https://doi.org/10.1109/icsses64899.2025.11009387)]
 - [2025] **Securing Patient Data in Healthcare with Quantum Cryptography in the Quantum Era** *Auerbach Publications eBooks* [[paper](https://doi.org/10.1201/9781003499459-16)]
 - [2025] **Quantum Entanglement and Its Applications in Modern Cryptography** *Modern Dynamics Journal of Physics* [[paper](https://physics.moderndynamics.in/index.php/mdjp/article/view/19)]
+- [2025] **THE CONCEPT OF QUANTUM CRYPTOGRAPHY TO ENSURE SECURE DATA TRANSMISSION** *Infokommunikacionnye tehnologii* [[paper](https://doi.org/10.18469/ikt.2024.22.2.07)]
 - [2025] **A Hybrid Framework for Secure Group Communication Using Quantum-Classical Cryptography and Reinforcement Learning** [[paper](https://doi.org/10.1109/isacc65211.2025.10969302)]
 - [2025] **A Load Balancing Routing Algorithm for Quantum Key Distribution Networks** [[paper](https://doi.org/10.1145/3732945.3732985)]
 - [2025] **Converging Horizons: Synergies of 6G Wireless Communication, Machine Learning, and Embedded Systems for Intelligent Connectivity** [[paper](https://doi.org/10.1201/9781003540212-4)]

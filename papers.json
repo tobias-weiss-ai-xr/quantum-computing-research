@@ -20697,6 +20697,19 @@
   "venue": "University of Oulu Repository (University of Oulu)"
  },
  {
+  "title": "A HYBRID QUANTUM-CLASSICAL MACHINE LEARNING FRAMEWORK FOR IMPROVED CLASSIFICATION ACCURACY",
+  "date": "2026-10",
+  "url": "https://doi.org/10.33564/ijeast.2026.v11i06.005",
+  "category": "quantum-machine-learning",
+  "subcategory": "method",
+  "authors": [
+   "Shweta Narayan Bamne",
+   "M.S Shegokar"
+  ],
+  "abstract": "Quantum computing has emerged as a promising technology for solving complex computational problems by leveraging the principles of quantum mechanics, including superposition and entanglement. Integrating quantum computing with classical machine learning offers a potential approach to improving learning capabilities and classification performance. This research proposes a Hybrid Quantum-Classical Machine Learning Framework that combines classical data preprocessing techniques with parameterized quantum circuits to perform classification tasks. The framework uses classical machine learning components for feature preprocessing and data encoding, while a variational quantum circuit extracts quantum representations of the input data. A classical optimizer updates the quantum circuit parameters iteratively to minimize a predefined classification loss function. The proposed framework is evaluated using benchmark classification datasets and compared with conventional machine learning models, including Support Vector Machines, Logistic Regression, and classical Neural Networks. Performance is assessed using accuracy, precision, recall, F1-score, computational cost, and training time. Experiments also investigate the effects of circuit depth, feature selection, and simulated quantum noise on classification performance. The framework is implemented using the PennyLane quantum simulation library alongside standard machine learning libraries. The study identifies the conditions under which hybrid quantum-classical learning can provide competitive classification performance and determines the practical limitations of current quantum machine learning approaches. The findings contribute to a better understanding of the effectiveness, scalability, and feasibility of hybrid quantum classical models for realworld classification problems.",
+  "venue": "International Journal of Engineering Applied Sciences and Technology"
+ },
+ {
   "title": "##\u57fa\u4e8e\u91cf\u5b50\u529b\u5b66\u539f\u7406\u7684\u52a0\u5bc6\u7b97\u6cd5\u8bbe\u8ba1",
   "date": "2026-09",
   "url": "https://doi.org/10.5281/zenodo.22246204",
@@ -63358,6 +63371,18 @@
   "venue": "H\u00edrad\u00e1stechnika/Infocommunications journal"
  },
  {
+  "title": "Quantum Computing Today and Scenarios for Personal Access",
+  "date": "2026-01",
+  "url": "https://doi.org/10.2139/ssrn.7836538",
+  "category": "quantum-hardware",
+  "subcategory": "theory",
+  "authors": [
+   "Osama A. Marzouk"
+  ],
+  "abstract": "",
+  "venue": "SSRN Electronic Journal"
+ },
+ {
   "title": "A Comprehensive Exploration of the Convergence That Will Define the Next Century of Technology",
   "date": "2025-12",
   "url": "https://doi.org/10.22541/au.176463858.80867931/v1",
@@ -70326,6 +70351,16 @@
   "venue": "Modern Dynamics Journal of Physics"
  },
  {
+  "title": "THE CONCEPT OF QUANTUM CRYPTOGRAPHY TO ENSURE SECURE DATA TRANSMISSION",
+  "date": "2025-03",
+  "url": "https://doi.org/10.18469/ikt.2024.22.2.07",
+  "category": "quantum-cryptography",
+  "subcategory": "method",
+  "authors": [],
+  "abstract": "The article is devoted to the study of quantum cryptography methods and their application in modern communication systems in order to ensure the security of secret data transmission. Such methods can include quantum key distribution, quantum cryptography on continuous variables, quantum networks, quantum digital signing and quantum secret sharing. The main protocols of these methods, the steps and results of their application, as well as advantages, such as the impossibility of interception of keys, detection of interception attempts, a large volume of transmitted information, a high level of security, the use of quantum phenomena, the impossibility of forgery, a guarantee of message integrity, multi-party security are considered. The study includes an analysis of quantum cryptography methods, as well as consideration of the possibilities of applying these methods to ensure the security of confidential information transmission.",
+  "venue": "Infokommunikacionnye tehnologii"
+ },
+ {
   "title": "A Hybrid Framework for Secure Group Communication Using Quantum-Classical Cryptography and Reinforcement Learning",
   "date": "2025-02",
   "url": "https://doi.org/10.1109/isacc65211.2025.10969302",
@@ -75299,6 +75334,20 @@
   ],
   "abstract": "This thesis is composed of two projects \u2013 a quantum algorithm for clustering based on CERN\u2019s event reconstruction algorithm, and a scheme to hide Shor\u2019s algorithm in Hamiltonian Simulation and Ground State Estimation circuits. Clustering algorithms are at the basis of several technological applications, and are fueling the development of rapidly evolving fields such as machine learning. In the recent past, however, it has become apparent that they face challenges stemming from datasets spanning several spatial dimensions. In fact, the best-performing clustering algorithms scale linearly in the number of points, but quadratically with respect to the local density of points. In this work, we introduce qLUE, a quantum clustering algorithm that scales linearly in both the number of points and their density. qLUE is inspired by CLUE, CERN's algorithm developed to address the challenging time and memory budgets of Event Reconstruction (ER) in future High-Energy Physics experiments. As such, qLUE marries decades of development with the quadratic speedup provided by quantum computers. We numerically test qLUE in several scenarios, demonstrating its effectiveness and proving it to be a promising route to handle complex data analysis tasks \u2013 especially in high-dimensional datasets with high densities of points. The code we developed for these simulations is available at: https://github.com/godspeed5/QLUE. The advent of large-scale quantum computers promises transformative advances across various fields including optimization, materials science, and cryptography. However, this also poses a threat to traditional cryptography, due to Shor\u2019s algorithm, which efficiently factors large integers. The existence of this algorithm undermines widely-used cryptographic protocols based on integer factorization and discrete logarithms. Even with Post-Quantum Cryptography, attacks of the \u201csave now, decrypt later\u201d type can compromise the security of critical systems. Keeping this mind, we would like to develop quantum systems that are designed specifically for benign applications such as Hamiltonian Simulation or Ground State Estimation \u2013 which could be of importance to the pharmaceutical industry. However, it cannot be taken for granted that even such a system is secure from malicious users attempting to run Shor\u2019s Algorithm. In this note we propose the idea of using known circuit-to-Hamiltonian mappings to hide Shor\u2019s algorithm in Hamiltonian simulation and Ground state estimation circuits. We provide the resource estimates for these mappings, and also propose some methods to potentially reduce these overhead costs.",
   "venue": "UWSpace (University of Waterloo)"
+ },
+ {
+  "title": "Merging Artificial Intelligence (AI) and Machine Learning (ML) With Quantum Technology",
+  "date": "2024-08",
+  "url": "https://doi.org/10.1201/9781032642079-5",
+  "category": "quantum-machine-learning",
+  "subcategory": "method",
+  "authors": [
+   "Tarun Kumar Vashishth",
+   "Vikas Sharma",
+   "Kewal Krishan Sharma"
+  ],
+  "abstract": "Quantum machine learning (QML) is an emerging interdisciplinary field that combines the principles of quantum mechanics with machine learning algorithms, offering promising solutions to complex computational problems. This paper provides an extensive introduction to quantum machine learning, exploring the synergies between artificial intelligence and quantum technology. It begins by elucidating the foundational concepts of quantum computing, including quantum bits (qubits), quantum gates, superposition, and entanglement. Subsequently, the paper delves into the basic principles of machine learning and the challenges faced by classical methods in handling large-scale data and solving computationally intensive tasks. With a strong foundation in place, the focus shifts towards the integration of quantum mechanics with machine learning, showcasing the advantages and potential breakthroughs QML offers over classical approaches. The exploration of quantum algorithms for machine learning, such as quantum support vector machines (QSVM), quantum neural networks (QNN), and quantum variational algorithms, reveals the power of quantum-enhanced techniques in data classification, regression, and clustering.",
+  "venue": "CRC Press eBooks"
  },
  {
   "title": "13 Quantum-enhanced neural networks: bridging the quantum algorithm and machine learning",
