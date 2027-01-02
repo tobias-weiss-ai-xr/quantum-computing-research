@@ -5,14 +5,14 @@
       "term": "framework",
       "kind": "curated",
       "seed": true,
-      "df": 1533,
+      "df": 1534,
       "match": {
         "type": "text",
         "forms": [
           "framework"
         ]
       },
-      "papers": 1533,
+      "papers": 1534,
       "top_cells": [
         "quantum-machine-learning/method",
         "quantum-cryptography/theory",
@@ -24,7 +24,7 @@
       "term": "Quantum Cryptography & Communication",
       "kind": "taxonomy",
       "seed": true,
-      "df": 1478,
+      "df": 1479,
       "match": {
         "type": "field",
         "field": "category",
@@ -36,7 +36,7 @@
         "quantum-cryptography/application",
         "quantum-cryptography/development"
       ],
-      "papers": 1478
+      "papers": 1479
     },
     {
       "term": "Quantum Algorithms & Complexity",
@@ -60,7 +60,7 @@
       "term": "Quantum Machine Learning",
       "kind": "taxonomy",
       "seed": true,
-      "df": 937,
+      "df": 939,
       "match": {
         "type": "field",
         "field": "category",
@@ -72,13 +72,13 @@
         "quantum-machine-learning/application",
         "quantum-machine-learning/development"
       ],
-      "papers": 937
+      "papers": 939
     },
     {
       "term": "Quantum Hardware & Architecture",
       "kind": "taxonomy",
       "seed": true,
-      "df": 494,
+      "df": 495,
       "match": {
         "type": "field",
         "field": "category",
@@ -90,7 +90,7 @@
         "quantum-hardware/method",
         "quantum-hardware/application"
       ],
-      "papers": 494
+      "papers": 495
     },
     {
       "term": "Quantum Error Correction",
@@ -111,6 +111,25 @@
       "papers": 471
     },
     {
+      "term": "benchmark",
+      "kind": "curated",
+      "seed": true,
+      "df": 430,
+      "match": {
+        "type": "text",
+        "forms": [
+          "benchmark"
+        ]
+      },
+      "papers": 430,
+      "top_cells": [
+        "quantum-machine-learning/method",
+        "quantum-algorithms/method",
+        "quantum-simulation/method",
+        "quantum-hardware/systems"
+      ]
+    },
+    {
       "term": "Quantum Simulation",
       "kind": "taxonomy",
       "seed": true,
@@ -127,25 +146,6 @@
         "quantum-simulation/development"
       ],
       "papers": 429
-    },
-    {
-      "term": "benchmark",
-      "kind": "curated",
-      "seed": true,
-      "df": 429,
-      "match": {
-        "type": "text",
-        "forms": [
-          "benchmark"
-        ]
-      },
-      "papers": 429,
-      "top_cells": [
-        "quantum-machine-learning/method",
-        "quantum-algorithms/method",
-        "quantum-simulation/method",
-        "quantum-hardware/systems"
-      ]
     },
     {
       "term": "Quantum Information Theory",
