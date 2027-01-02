@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "total_papers": 5831,
+    "total_papers": 5829,
     "generated_date": "2026-12",
     "taxonomy": {
       "categories": 10,
@@ -17,11 +17,11 @@
   "by_category": {
     "application": 10,
     "quantum-algorithms": 1142,
-    "quantum-cryptography": 1479,
+    "quantum-cryptography": 1478,
     "quantum-error-correction": 471,
     "quantum-hardware": 495,
     "quantum-information": 414,
-    "quantum-machine-learning": 939,
+    "quantum-machine-learning": 938,
     "quantum-simulation": 429,
     "quantum-software": 163,
     "survey": 289
@@ -31,7 +31,7 @@
     "development": 191,
     "evaluation": 5,
     "hybrid": 9,
-    "method": 2535,
+    "method": 2533,
     "non-agentic": 10,
     "review": 249,
     "systems": 395,
@@ -49,17 +49,17 @@
     "2021": 1,
     "2022": 4,
     "2023": 102,
-    "2024": 464,
-    "2025": 703,
+    "2024": 463,
+    "2025": 702,
     "2026": 4536
   },
   "by_cell": {
     "quantum-cryptography/theory": 695,
-    "quantum-machine-learning/method": 634,
+    "quantum-machine-learning/method": 633,
     "quantum-algorithms/method": 598,
     "quantum-algorithms/theory": 540,
     "quantum-error-correction/method": 432,
-    "quantum-cryptography/method": 411,
+    "quantum-cryptography/method": 410,
     "quantum-information/theory": 389,
     "quantum-simulation/method": 387,
     "quantum-hardware/systems": 375,
@@ -229,18 +229,18 @@
     {
       "id": "quantum-cryptography",
       "name": "Quantum Cryptography",
-      "total": 1479,
+      "total": 1478,
       "recent": 1016,
-      "prior": 250,
-      "growth_pct": 306.4,
+      "prior": 249,
+      "growth_pct": 308.0,
       "recent_share": 0.687,
       "papers_per_month": 84.7,
-      "score": 375.1
+      "score": 376.7
     },
     {
       "id": "quantum-machine-learning",
       "name": "Quantum Machine Learning",
-      "total": 939,
+      "total": 938,
       "recent": 593,
       "prior": 198,
       "growth_pct": 199.5,
@@ -275,7 +275,7 @@
     "quantum-cryptography": {
       "2023": 28,
       "2024": 185,
-      "2025": 250,
+      "2025": 249,
       "2026": 1016
     },
     "quantum-error-correction": {
@@ -303,7 +303,7 @@
     "quantum-machine-learning": {
       "2016": 1,
       "2023": 22,
-      "2024": 125,
+      "2024": 124,
       "2025": 198,
       "2026": 593
     },
@@ -444,7 +444,7 @@
   ],
   "source_breakdown": {
     "arxiv": 3843,
-    "doi": 1854,
+    "doi": 1852,
     "other": 134
   },
   "venues": [
